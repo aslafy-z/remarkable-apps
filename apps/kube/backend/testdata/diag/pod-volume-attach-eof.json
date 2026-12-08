@@ -1,0 +1,53 @@
+{
+ "resource": "pods",
+ "status": "ContainerCreating",
+ "object": {
+  "kind": "Pod",
+  "metadata": {
+   "name": "web-1",
+   "namespace": "media"
+  },
+  "spec": {
+   "nodeName": "orion",
+   "containers": [
+    {
+     "name": "app",
+     "image": "ghcr.io/acme/web:1.2",
+     "resources": {
+      "limits": {
+       "memory": "256Mi"
+      }
+     }
+    }
+   ]
+  },
+  "status": {
+   "containerStatuses": [
+    {
+     "name": "loki",
+     "image": "grafana/loki:3",
+     "state": {
+      "waiting": {
+       "reason": "ContainerCreating"
+      }
+     }
+    }
+   ],
+   "phase": "Running"
+  }
+ },
+ "events": [
+  {
+   "type": "Warning",
+   "reason": "FailedAttachVolume",
+   "message": "AttachVolume.Attach failed for volume \"pvc-16daf122-4c7b-4c9b-a3bc-627c545cea9d\" : rpc error: code = Unavailable desc = error reading from server: EOF",
+   "count": 6452,
+   "lastTimestamp": "2026-12-04T09:58:00Z",
+   "involvedObject": {
+    "kind": "Pod"
+   }
+  }
+ ],
+ "want": "Volume non attaché (pvc-16daf122-4c7b-4c9b-a3bc-627c545cea9d) : error reading from server: EOF (6452×)",
+ "log": ""
+}

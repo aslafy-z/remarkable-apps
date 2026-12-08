@@ -1,0 +1,33 @@
+{
+ "resource": "pods",
+ "status": "Evicted",
+ "object": {
+  "kind": "Pod",
+  "metadata": {
+   "name": "web-1",
+   "namespace": "media"
+  },
+  "spec": {
+   "nodeName": "orion",
+   "containers": [
+    {
+     "name": "app",
+     "image": "ghcr.io/acme/web:1.2",
+     "resources": {
+      "limits": {
+       "memory": "256Mi"
+      }
+     }
+    }
+   ]
+  },
+  "status": {
+   "phase": "Failed",
+   "reason": "Evicted",
+   "message": "The node was low on resource: memory. Threshold quantity: 100Mi, available: 9Mi."
+  }
+ },
+ "want": "Évincé de orion : mémoire basse sur le nœud",
+ "events": [],
+ "log": ""
+}

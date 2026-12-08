@@ -1,0 +1,14 @@
+<RCC>
+    <qresource>
+        <file>ui/Main.qml</file>
+        <file>ui/Rail.qml</file>
+        <file>ui/Detail.qml</file>
+        <file>ui/Btn.qml</file>
+        <file>ui/Bar.qml</file>
+        <file>ui/Tag.qml</file>
+        <file>ui/Touch.qml</file>
+        <file>ui/EdgeClose.qml</file>
+        <file>ui/SearchKeys.qml</file>
+        <file>ui/qrcode.js</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,125 @@
+[tools]
+go = "1.27"
+
+[tasks.pair]
+description = "Sign in to Spotify once in the PC's browser; the token is kept in ~/.config/spotify-rm until push-token"
+dir = "backend"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+dir="$HOME/.config/spotify-rm"
+mkdir -p "$dir" && chmod 700 "$dir"
+client_id="${SPOTIFY_CLIENT_ID:-$(tr -d '[:space:]' < ../client-id 2>/dev/null || true)}"
+token="$(go run -ldflags "-X main.clientID=$client_id" . pair)"
+( umask 077; printf '%s\\n' "$token" > "$dir/token.json" )
+echo "Signed in. Token kept in $dir/token.json until 'mise run push-token'."
+"""
+
+[tasks.push-token]
+description = "Move the PC's token to the tablet (RM_HOST, default root@10.11.99.1), then delete the PC copy"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+src="$HOME/.config/spotify-rm/token.json"
+[ -s "$src" ] || { echo "No token on the PC: run 'mise run pair' first." >&2; exit 2; }
+ssh -o BatchMode=yes -o ConnectTimeout=5 "$host" true || { echo "Tablet unreachable at $host (USB cable, or RM_HOST=root@<wifi ip>)." >&2; exit 2; }
+ssh "$host" 'umask 077; mkdir -p /home/root/.config/spotify-rm && cat > /home/root/.config/spotify-rm/token.json.new && mv /home/root/.config/spotify-rm/token.json.new /home/root/.config/spotify-rm/token.json' < "$src"
+# Spotify rotates refresh tokens: one copy only, or the two drift apart.
+rm -f "$src"
+echo "Token moved to the tablet."
+"""
+
+[tasks.test]
+description = "Run the backend and both frontends' tests"
+depends = ["test:backend", "test:frontend", "test:app"]
+
+[tasks."test:backend"]
+description = "Run the Go tests (a local fake plays Spotify; nothing reaches the real account)"
+dir = "backend"
+run = "go vet ./... && go test ./..."
+
+[tasks."test:frontend"]
+description = "Lint the QML and run its tests against the AppLoad mock"
+env = { QT_QPA_PLATFORM = "offscreen" }
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+bins="$(qmake6 -query QT_INSTALL_BINS)"
+"$bins/qmllint" -I tests/mock ui/*.qml
+"$bins/qmltestrunner" -import tests/mock -input tests/tst_app.qml
+"""
+
+[tasks.shots]
+description = "Render every view to build/shots/*.png"
+env = { QT_QPA_PLATFORM = "offscreen" }
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p build/shots
+"$(qmake6 -query QT_INSTALL_BINS)/qmltestrunner" -import tests/mock -input tests/shots
+"""
+
+[tasks."test:app"]
+description = "Lint and test the Spotify-style frontend (variants/app)"
+env = { QT_QPA_PLATFORM = "offscreen" }
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+# Gesture and tap handling are shared with the first variant.
+for f in TapArea.qml SwipeArea.qml; do
+    cmp ui/$f variants/app/ui/$f || { echo "variants/app/ui/$f differs from ui/$f" >&2; exit 1; }
+done
+bins="$(qmake6 -query QT_INSTALL_BINS)"
+cd variants/app
+"$bins/qmllint" -I tests/mock ui/*.qml
+"$bins/qmltestrunner" -import tests/mock -input tests/tst_app.qml
+"""
+
+[tasks."shots:app"]
+description = "Render every screen of the Spotify-style frontend to build/shots-app/*.png"
+env = { QT_QPA_PLATFORM = "offscreen" }
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+scripts/shot-fixtures.sh >/dev/null
+mkdir -p build/shots-app
+cd variants/app
+"$(qmake6 -query QT_INSTALL_BINS)/qmltestrunner" -import tests/mock -input tests/shots
+"""
+
+[tasks.build]
+description = "Build build/spotify (v1), or build/spotify-app with RM_APP=spotify-app"
+run = "scripts/build.sh"
+
+[tasks.deploy]
+description = "Install on the tablet (RM_APP, RM_HOST default root@10.11.99.1; RESTART=1 restarts the UI)"
+depends = ["build"]
+run = "scripts/deploy.sh"
+
+[tasks."build:app"]
+description = "Build the Spotify-style variant in build/spotify-app"
+env = { RM_APP = "spotify-app" }
+run = "scripts/build.sh"
+
+[tasks."deploy:app"]
+description = "Install the Spotify-style variant on the tablet (RESTART=1 restarts the UI)"
+env = { RM_APP = "spotify-app" }
+depends = ["build:app"]
+run = "scripts/deploy.sh"
+
+[tasks.probe]
+description = "Print the player, devices and queue as the tablet sees them (read-only)"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+ssh "${RM_HOST:-root@10.11.99.1}" /home/root/xovi/exthome/appload/spotify/backend/entry state
+"""
+
+[tasks.logs]
+description = "Follow the AppLoad and backend logs of the tablet"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+ssh "${RM_HOST:-root@10.11.99.1}" journalctl -u xochitl -f -n 200 | grep --line-buffered -iE 'spotify|appload|qml'
+"""

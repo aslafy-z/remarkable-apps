@@ -1,0 +1,10 @@
+{
+ "kind": "goalert",
+ "input": {
+  "alertID": 1,
+  "status": "StatusClosed",
+  "summary": "x",
+  "createdAt": "2026-12-01T10:00:00Z"
+ },
+ "want": ""
+}

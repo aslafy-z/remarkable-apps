@@ -1,0 +1,27 @@
+{
+ "resource": "nodes",
+ "status": "Ready",
+ "object": {
+  "kind": "Node",
+  "metadata": {
+   "name": "orion"
+  },
+  "spec": {},
+  "status": {
+   "conditions": [
+    {
+     "type": "MemoryPressure",
+     "status": "True",
+     "lastTransitionTime": "2026-12-04T07:00:00Z"
+    },
+    {
+     "type": "Ready",
+     "status": "True"
+    }
+   ]
+  }
+ },
+ "want": "MemoryPressure depuis 3 h",
+ "events": [],
+ "log": ""
+}

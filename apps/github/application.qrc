@@ -1,0 +1,23 @@
+<RCC>
+    <qresource>
+        <file>ui/Badge.qml</file>
+        <file>ui/Compose.qml</file>
+        <file>ui/DraftList.qml</file>
+        <file>ui/EntryRow.qml</file>
+        <file>ui/HeadCard.qml</file>
+        <file>ui/Home.qml</file>
+        <file>ui/KButton.qml</file>
+        <file>ui/Login.qml</file>
+        <file>ui/Look.js</file>
+        <file>ui/main.qml</file>
+        <file>ui/qrcode.js</file>
+        <file>ui/RailButton.qml</file>
+        <file>ui/Rail.qml</file>
+        <file>ui/Reader.qml</file>
+        <file>ui/RowList.qml</file>
+        <file>ui/Sheet.qml</file>
+        <file>ui/SwipeArea.qml</file>
+        <file>ui/TapArea.qml</file>
+        <file>ui/TitleBar.qml</file>
+    </qresource>
+</RCC>

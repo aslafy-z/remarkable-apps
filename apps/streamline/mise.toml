@@ -1,0 +1,55 @@
+[tools]
+go = "1.27"
+
+[tasks.test]
+description = "Run the companion's and the frontend's tests"
+depends = ["test:backend", "test:frontend"]
+
+[tasks."test:backend"]
+description = "Run the Go tests"
+dir = "backend"
+run = "go vet ./... && go test ./..."
+
+[tasks."test:frontend"]
+description = "Run the QML tests against both companions and the mock server"
+run = "scripts/test-frontend.sh"
+
+[tasks.shots]
+description = "Render every screen on the PC against the mock server (build/shots)"
+run = "scripts/shots.sh"
+
+[tasks.build]
+description = "Build the AppLoad application directory in build/streamline"
+run = "scripts/build.sh"
+
+[tasks.deploy]
+description = "Copy build/streamline to the tablet (RM_HOST, RM_APP, STREAMLINE_URL)"
+depends = ["build"]
+run = "scripts/deploy.sh"
+
+[tasks.probe]
+description = "Check from the tablet that the server answers (STREAMLINE_URL)"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+ssh "$host" /home/root/xovi/exthome/appload/streamline/backend/entry probe "${STREAMLINE_URL:?set STREAMLINE_URL}"
+"""
+
+[tasks.pair]
+description = "Pair over SSH without the phone: the API key is read from standard input (STREAMLINE_URL)"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+ssh "$host" /home/root/xovi/exthome/appload/streamline/backend/entry pair "${STREAMLINE_URL:?set STREAMLINE_URL}"
+"""
+
+[tasks.logs]
+description = "Follow the AppLoad and companion logs of the tablet"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+ssh "$host" journalctl -u xochitl -f -n 200 | grep --line-buffered -iE 'streamline|appload|qml'
+"""

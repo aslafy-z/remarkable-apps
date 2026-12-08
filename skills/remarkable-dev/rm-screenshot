@@ -1,0 +1,101 @@
+#!/usr/bin/env bash
+# Saves what the reMarkable 2 screen shows as a PNG, without installing
+# anything on the tablet.
+#
+# Usage: rm-screenshot [out.png] [host]
+#   out.png  default ./rm-screen.png
+#   host     default $RM_HOST, then root@10.11.99.1
+#
+# xochitl draws the screen into a malloc'ed 1404 x 1872 ARGB32 image
+# (firmware 3.24): an anonymous mapping of exactly that size plus the
+# allocator's slack, with the pixels 8 bytes in and every 4th byte (alpha)
+# at 0xff. Its address changes at every xochitl start, so it is looked up
+# each time. RM_FB_ADDR (hex mapping start) skips the lookup. The script
+# reads /proc/<pid>/mem, so it shows AppLoad QML apps too; qtfb apps
+# (chessmarkable...) draw elsewhere, in /dev/shm/qtfb_<id>.
+set -euo pipefail
+
+out="${1:-rm-screen.png}"
+host="${2:-${RM_HOST:-root@10.11.99.1}}"
+case "$host" in
+*@*) ;;
+*) host="root@$host" ;;
+esac
+
+W=1404
+H=1872
+
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+
+rssh() { ssh -o BatchMode=yes "$host" "$@"; }
+
+# Reads count pages from address addr (hex) of xochitl's memory, gzipped.
+read_mem() {
+    rssh "p=\$(pidof xochitl); dd if=/proc/\$p/mem bs=4096 skip=\$((0x$1 / 4096)) count=$2 2>/dev/null | gzip -1"
+}
+
+addr="${RM_FB_ADDR:-}"
+off="${RM_FB_OFFSET:-}"
+if [ -z "$addr" ]; then
+    rssh 'cat /proc/$(pidof xochitl)/maps' > "$tmp/maps"
+    candidates=$(python3 - "$tmp/maps" "$W" "$H" <<'EOF2'
+import sys
+maps, w, h = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
+need = w * h * 4
+fb_end, found = 0, []
+for line in open(maps):
+    f = line.split()
+    s, e = (int(x, 16) for x in f[0].split("-"))
+    if f[-1] == "/dev/fb0":
+        fb_end = e
+    if f[1].startswith("rw-p") and len(f) == 5 and need <= e - s <= 64 << 20:
+        found.append((s, e))
+# Several images of screen size exist (a page cache among them); the one
+# on screen is in the first mapping after /dev/fb0.
+found.sort(key=lambda m: (m[0] < fb_end, abs(m[0] - fb_end)))
+for s, e in found:
+    print(f"{s:x}:{(e - s) // 4096}")
+EOF2
+)
+    for c in $candidates; do
+        read_mem "${c%%:*}" "${c##*:}" > "$tmp/cand.gz"
+        # The frame is the first run of w*h pixels whose alpha byte is 0xff.
+        if o=$(python3 - "$tmp/cand.gz" "$W" "$H" <<'EOF2'
+import gzip, sys
+import numpy as np
+d = np.frombuffer(gzip.open(sys.argv[1]).read(), dtype=np.uint8)
+n = int(sys.argv[2]) * int(sys.argv[3])
+for phase in (3, 0, 1, 2):
+    a = (d[phase::4] == 255).astype(np.int8)
+    edges = np.flatnonzero(np.diff(np.concatenate(([0], a, [0]))))
+    for s, e in edges.reshape(-1, 2):
+        if e - s >= n:
+            print(s * 4 + phase - 3)
+            sys.exit(0)
+sys.exit(1)
+EOF2
+); then
+            addr=${c%%:*}
+            off=$o
+            break
+        fi
+    done
+    [ -n "$addr" ] || { echo "screen buffer not found in xochitl's memory" >&2; exit 1; }
+fi
+off=${off:-8}
+
+pages=$(((off + W * H * 4 + 4095) / 4096))
+read_mem "$addr" "$pages" > "$tmp/frame.gz"
+python3 - "$tmp/frame.gz" "$out" "$off" "$W" "$H" <<'EOF2'
+import gzip, sys
+from PIL import Image
+src, out, off, w, h = sys.argv[1], sys.argv[2], *map(int, sys.argv[3:])
+data = gzip.open(src).read()
+frame = data[off:off + w * h * 4]
+if len(frame) != w * h * 4:
+    sys.exit(f"short read: {len(frame)} bytes")
+# Bytes are B, G, R, A; the screen is grey, so B and R swapping is harmless.
+Image.frombuffer("RGBA", (w, h), frame, "raw", "RGBA", 0, 1).convert("RGB").save(out)
+EOF2
+echo "$out"

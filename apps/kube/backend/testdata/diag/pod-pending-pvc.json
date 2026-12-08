@@ -1,0 +1,40 @@
+{
+ "resource": "pods",
+ "status": "Pending",
+ "object": {
+  "kind": "Pod",
+  "metadata": {
+   "name": "web-1",
+   "namespace": "media"
+  },
+  "spec": {
+   "nodeName": "orion",
+   "containers": [
+    {
+     "name": "app",
+     "image": "ghcr.io/acme/web:1.2",
+     "resources": {
+      "limits": {
+       "memory": "256Mi"
+      }
+     }
+    }
+   ]
+  },
+  "status": {
+   "phase": "Pending",
+   "conditions": [
+    {
+     "type": "PodScheduled",
+     "status": "False",
+     "reason": "Unschedulable",
+     "lastTransitionTime": "2026-12-04T09:00:00Z",
+     "message": "0/3 nodes are available: pod has unbound immediate PersistentVolumeClaims. preemption: not eligible"
+    }
+   ]
+  }
+ },
+ "want": "Pending depuis 60 min : PVC non lié",
+ "events": [],
+ "log": ""
+}

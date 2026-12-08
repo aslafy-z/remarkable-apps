@@ -1,0 +1,20 @@
+{
+ "resource": "statefulsets",
+ "object": {
+  "kind": "StatefulSet",
+  "metadata": {
+   "name": "vmstorage",
+   "namespace": "monitoring"
+  },
+  "spec": {
+   "replicas": 3
+  },
+  "status": {
+   "readyReplicas": 2
+  }
+ },
+ "want": "2/3 prêts",
+ "events": [],
+ "log": "",
+ "status": ""
+}

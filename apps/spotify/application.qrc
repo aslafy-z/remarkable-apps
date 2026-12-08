@@ -1,0 +1,13 @@
+<RCC>
+    <qresource>
+        <file>ui/DetailPanel.qml</file>
+        <file>ui/main.qml</file>
+        <file>ui/NowPlaying.qml</file>
+        <file>ui/RailButton.qml</file>
+        <file>ui/Rail.qml</file>
+        <file>ui/RowList.qml</file>
+        <file>ui/SwipeArea.qml</file>
+        <file>ui/TapArea.qml</file>
+        <file>ui/TitleBar.qml</file>
+    </qresource>
+</RCC>

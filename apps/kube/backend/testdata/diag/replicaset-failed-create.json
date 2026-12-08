@@ -1,0 +1,31 @@
+{
+ "resource": "replicasets",
+ "status": "",
+ "events": [
+  {
+   "type": "Warning",
+   "reason": "FailedCreate",
+   "message": "Error creating: pods \"web-7f9-x\" is forbidden: violates PodSecurity \"restricted:latest\"",
+   "count": 40,
+   "lastTimestamp": "2026-12-04T09:58:00Z",
+   "involvedObject": {
+    "kind": "ReplicaSet"
+   }
+  }
+ ],
+ "log": "",
+ "object": {
+  "kind": "ReplicaSet",
+  "metadata": {
+   "name": "web-7f9",
+   "namespace": "media"
+  },
+  "spec": {
+   "replicas": 2
+  },
+  "status": {
+   "readyReplicas": 0
+  }
+ },
+ "want": "0/2 prêts, création de pod refusée : Error creating: pods \"web-7f9-x\" is forbidden: violates PodSecurity \"restricted:latest\" (40×)"
+}

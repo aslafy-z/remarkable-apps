@@ -1,0 +1,40 @@
+{
+ "resource": "pods",
+ "status": "Pending",
+ "object": {
+  "kind": "Pod",
+  "metadata": {
+   "name": "web-1",
+   "namespace": "media"
+  },
+  "spec": {
+   "nodeName": "orion",
+   "containers": [
+    {
+     "name": "app",
+     "image": "ghcr.io/acme/web:1.2",
+     "resources": {
+      "limits": {
+       "memory": "256Mi"
+      }
+     }
+    }
+   ]
+  },
+  "status": {
+   "phase": "Pending",
+   "conditions": [
+    {
+     "type": "PodScheduled",
+     "status": "False",
+     "reason": "Unschedulable",
+     "lastTransitionTime": "2026-12-04T09:48:00Z",
+     "message": "0/3 nodes are available: 3 Insufficient cpu. preemption: 0/3 nodes are available: 3 No preemption victims found for incoming pod."
+    }
+   ]
+  }
+ },
+ "want": "Pending depuis 12 min : 0/3 nœuds : 3 CPU insuffisant",
+ "events": [],
+ "log": ""
+}

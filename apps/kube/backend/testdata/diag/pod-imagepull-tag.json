@@ -1,0 +1,55 @@
+{
+ "resource": "pods",
+ "status": "ImagePullBackOff",
+ "object": {
+  "kind": "Pod",
+  "metadata": {
+   "name": "web-1",
+   "namespace": "media"
+  },
+  "spec": {
+   "nodeName": "orion",
+   "containers": [
+    {
+     "name": "app",
+     "image": "ghcr.io/acme/web:1.2",
+     "resources": {
+      "limits": {
+       "memory": "256Mi"
+      }
+     }
+    }
+   ]
+  },
+  "status": {
+   "containerStatuses": [
+    {
+     "name": "app",
+     "image": "ghcr.io/acme/web:9.9",
+     "restartCount": 0,
+     "state": {
+      "waiting": {
+       "reason": "ImagePullBackOff",
+       "message": "Back-off pulling image \"ghcr.io/acme/web:9.9\""
+      }
+     }
+    }
+   ],
+   "phase": "Running"
+  }
+ },
+ "events": [
+  {
+   "type": "Warning",
+   "reason": "Failed",
+   "message": "Failed to pull image \"ghcr.io/acme/web:9.9\": rpc error: code = NotFound desc = failed to pull and unpack image: ghcr.io/acme/web:9.9: not found",
+   "count": 4,
+   "lastTimestamp": "2026-12-04T09:58:00Z",
+   "involvedObject": {
+    "kind": "Pod"
+   }
+  }
+ ],
+ "want": "ImagePullBackOff : tag absent (ghcr.io/acme/web:9.9)",
+ "log": ""
+}

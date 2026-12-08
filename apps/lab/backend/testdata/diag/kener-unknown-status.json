@@ -1,0 +1,9 @@
+{
+ "kind": "kener",
+ "input": {
+  "name": "VPN",
+  "currentStatus": "NO_DATA",
+  "uptimeData": []
+ },
+ "want": "no data"
+}

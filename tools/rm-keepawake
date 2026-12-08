@@ -1,0 +1,61 @@
+#!/usr/bin/env bash
+# Keeps the reMarkable 2 awake while agents work on it: light sleep
+# (LightSleepEnabled in xochitl.conf) otherwise drops the USB network after
+# some idle minutes. A loop on the tablet sends a pen hover (proximity in,
+# then out, in the top left corner, no touch, nothing drawn) every 45 s.
+#
+# Usage: rm-keepawake [minutes]   start or extend, default 60
+#        rm-keepawake stop
+#        rm-keepawake status
+# Host: $RM_HOST, then root@10.11.99.1. Stops by itself at the deadline
+# and at any reboot (state in /tmp).
+set -euo pipefail
+
+host="${RM_HOST:-root@10.11.99.1}"
+case "$host" in
+*@*) ;;
+*) host="root@$host" ;;
+esac
+rssh() { ssh -o BatchMode=yes "$host" "$@"; }
+
+case "${1:-60}" in
+stop)
+    rssh 'kill $(cat /tmp/rm-keepawake.pid 2>/dev/null) 2>/dev/null; rm -f /tmp/rm-keepawake.pid /tmp/rm-keepawake.until; echo stopped'
+    exit 0
+    ;;
+status)
+    rssh 'p=$(cat /tmp/rm-keepawake.pid 2>/dev/null); if [ -n "$p" ] && kill -0 "$p" 2>/dev/null; then echo "running until $(date -d @$(cat /tmp/rm-keepawake.until) +%H:%M)"; else echo "not running"; fi'
+    exit 0
+    ;;
+*[!0-9]*) sed -n '7,9p' "$0"; exit 2 ;;
+esac
+minutes=$1
+
+# struct input_event on armv7: 32-bit timeval, type, code, value.
+# EV_ABS X/Y near the origin, EV_KEY BTN_TOOL_PEN 1, SYN, then 0, SYN.
+python3 - <<'EOF' | rssh 'cat > /tmp/rm-keepawake.bin'
+import struct, sys
+ev = lambda t, c, v: struct.pack("<IIHHi", 0, 0, t, c, v)
+out = (ev(3, 0, 200) + ev(3, 1, 200) + ev(1, 0x140, 1) + ev(0, 0, 0)
+       + ev(1, 0x140, 0) + ev(0, 0, 0))
+sys.stdout.buffer.write(out)
+EOF
+
+rssh "sh -s $minutes" <<'EOF'
+until=$(( $(date +%s) + $1 * 60 ))
+echo "$until" > /tmp/rm-keepawake.until
+p=$(cat /tmp/rm-keepawake.pid 2>/dev/null)
+if [ -n "$p" ] && kill -0 "$p" 2>/dev/null; then
+    echo "extended until $(date -d @$until +%H:%M)"
+    exit 0
+fi
+nohup sh -c '
+while [ "$(date +%s)" -lt "$(cat /tmp/rm-keepawake.until 2>/dev/null || echo 0)" ]; do
+    cat /tmp/rm-keepawake.bin > /dev/input/event1
+    sleep 45
+done
+rm -f /tmp/rm-keepawake.pid /tmp/rm-keepawake.until
+' >/dev/null 2>&1 &
+echo $! > /tmp/rm-keepawake.pid
+echo "keeping awake until $(date -d @$until +%H:%M)"
+EOF

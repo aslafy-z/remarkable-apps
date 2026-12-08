@@ -1,0 +1,8 @@
+{
+    "name": "Kube",
+    "id": "kube",
+    "entry": "/ui/main.qml",
+    "loadsBackend": true,
+    "supportsScaling": true,
+    "canHaveMultipleFrontends": false
+}

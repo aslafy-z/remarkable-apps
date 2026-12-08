@@ -1,0 +1,73 @@
+[tools]
+go = "1.27"
+
+[tasks.test]
+description = "Run the backend and frontend tests"
+depends = ["test:backend", "test:frontend"]
+
+[tasks."test:backend"]
+description = "Run the Go tests"
+dir = "backend"
+run = "go vet ./... && go test ./..."
+
+[tasks."test:frontend"]
+description = "Lint the QML and run its tests against the AppLoad mock"
+env = { QT_QPA_PLATFORM = "offscreen" }
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+bins="$(qmake6 -query QT_INSTALL_BINS)"
+"$bins/qmllint" -I tests/mock ui/*.qml
+"$bins/qmltestrunner" -import tests/mock -input tests/tst_app.qml
+"""
+
+[tasks.shots]
+description = "Render every view to build/shots/*.png"
+env = { QT_QPA_PLATFORM = "offscreen" }
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p build/shots
+"$(qmake6 -query QT_INSTALL_BINS)/qmltestrunner" -import tests/mock -input tests/shots
+"""
+
+[tasks.build]
+description = "Build the AppLoad application directory in build/agenda"
+run = "scripts/build.sh"
+
+[tasks.deploy]
+description = "Install on the tablet (RM_HOST, default root@10.11.99.1; RESTART=1 restarts the UI)"
+depends = ["build"]
+run = "scripts/deploy.sh"
+
+[tasks.probe]
+description = "Print the coming week from the tablet's cache (read-only)"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+ssh "${RM_HOST:-root@10.11.99.1}" /home/root/xovi/exthome/appload/agenda/backend/entry list 7
+"""
+
+[tasks.sync]
+description = "Download every calendar on the tablet, then print the coming week"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+ssh "${RM_HOST:-root@10.11.99.1}" /home/root/xovi/exthome/appload/agenda/backend/entry sync
+"""
+
+[tasks.add]
+description = "Subscribe the tablet to iCal addresses read from stdin, over SSH (no phone)"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+ssh "${RM_HOST:-root@10.11.99.1}" /home/root/xovi/exthome/appload/agenda/backend/entry add
+"""
+
+[tasks.logs]
+description = "Follow the AppLoad and backend logs of the tablet"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+ssh "${RM_HOST:-root@10.11.99.1}" journalctl -u xochitl -f -n 200 | grep --line-buffered -iE 'agenda|appload|qml'
+"""

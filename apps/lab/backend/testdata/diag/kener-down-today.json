@@ -1,0 +1,24 @@
+{
+ "kind": "kener",
+ "input": {
+  "name": "Git",
+  "currentStatus": "DOWN",
+  "uptimeData": [
+   {
+    "ts": 1796256000,
+    "countOfUp": 1440,
+    "countOfDown": 0,
+    "countOfDegraded": 0,
+    "countOfMaintenance": 0
+   },
+   {
+    "ts": 1796342400,
+    "countOfUp": 500,
+    "countOfDown": 47,
+    "countOfDegraded": 12,
+    "countOfMaintenance": 0
+   }
+  ]
+ },
+ "want": "En panne, sur les dernières 24 h 47 min en panne et 12 min dégradé"
+}

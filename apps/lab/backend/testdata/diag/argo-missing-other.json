@@ -1,0 +1,32 @@
+{
+ "kind": "argocd",
+ "input": {
+  "metadata": {
+   "name": "media",
+   "namespace": "argo-system"
+  },
+  "spec": {},
+  "status": {
+   "sync": {
+    "status": "Synced"
+   },
+   "health": {
+    "status": "Missing",
+    "message": ""
+   },
+   "resources": [
+    {
+     "kind": "Deployment",
+     "namespace": "media",
+     "name": "jellyfin",
+     "status": "Synced",
+     "health": {
+      "status": "Degraded",
+      "message": "Deployment exceeded its progress deadline"
+     }
+    }
+   ]
+  }
+ },
+ "want": "Missing : Deployment media/jellyfin Degraded : Deployment exceeded its progress deadline"
+}

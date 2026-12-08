@@ -1,0 +1,20 @@
+<RCC>
+    <qresource>
+        <file>ui/main.qml</file>
+        <file>ui/util.js</file>
+        <file>ui/Header.qml</file>
+        <file>ui/Rail.qml</file>
+        <file>ui/RailButton.qml</file>
+        <file>ui/PageButtons.qml</file>
+        <file>ui/KButton.qml</file>
+        <file>ui/TapArea.qml</file>
+        <file>ui/SwipeArea.qml</file>
+        <file>ui/LibraryView.qml</file>
+        <file>ui/SearchView.qml</file>
+        <file>ui/Reader.qml</file>
+        <file>ui/TocView.qml</file>
+        <file>ui/VisitsView.qml</file>
+        <file>ui/BrowseView.qml</file>
+        <file>ui/SummaryView.qml</file>
+    </qresource>
+</RCC>

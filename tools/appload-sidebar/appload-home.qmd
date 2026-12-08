@@ -1,0 +1,76 @@
+; Shows the AppLoad applications on the navigator home screen.
+;
+; The view itself is Home.qml, installed at the path used below: either
+; HomeStrip.qml (a row of applications above the documents) or HomeGrid.qml
+; (a full-size application grid in front of the documents). This patch only
+; hosts that file and feeds it navigator state, so a missing or broken
+; Home.qml leaves the stock home screen untouched.
+;
+; Requires the appload and qt-resource-rebuilder xovi extensions, and
+; appload-sidebar.qmd for the appLibrary alias.
+
+AFFECT /qml/device/view/navigator/Navigator.qml
+    TRAVERSE FocusScope
+        LOCATE AFTER Loader#explorerLoader
+        INSERT {
+            Loader {
+                id: appLoadHome
+                objectName: "appLoadHome"
+
+                // State read by Home.qml through its host property.
+                readonly property var applications: navigator.appLoadView && navigator.appLoadView.item
+                                                    ? navigator.appLoadView.item.appLibrary.applications : []
+                readonly property bool inMyFiles: ViewManager.activeView === ViewManager.View.MyFiles
+                readonly property bool inRoot: {
+                    // isInRoot() is a plain function: reading currentFolderId
+                    // makes the binding follow folder changes.
+                    const folder = navigator.explorer.currentFolderId;
+                    return navigator.explorer.isInRoot();
+                }
+                readonly property bool busy: navigator.movingEntities || navigator.explorer.selection.size > 0
+                signal logoClicked
+
+                function launch(application) {
+                    const view = navigator.appLoadView ? navigator.appLoadView.item : null;
+                    if (!view) {
+                        return;
+                    }
+                    // launchWindow returns nothing when a single-instance
+                    // application is already running.
+                    const appWindow = view.launchWindow(application);
+                    if (appWindow) {
+                        appWindow.maximize();
+                    }
+                }
+
+                x: 0
+                y: _actionHeader.height
+                width: navigator.width
+                height: navigator.height - y
+                source: "file:///home/root/xovi/exthome/appload-home/Home.qml"
+                onLoaded: item.host = appLoadHome
+                onStatusChanged: {
+                    if (status === Loader.Error) {
+                        console.log("[appload-home] Home.qml failed to load, stock home screen kept");
+                    }
+                }
+            }
+
+            // Moves the documents below the space Home.qml reserves.
+            Binding {
+                target: explorerLoader
+                property: "anchors.topMargin"
+                value: _actionHeader.height + (appLoadHome.item ? appLoadHome.item.reservedHeight : 0)
+                when: appLoadHome.status === Loader.Ready && appLoadHome.item.reservedHeight > 0
+            }
+
+            Connections {
+                target: contentHeader
+
+                function onLogoClicked() {
+                    appLoadHome.logoClicked();
+                }
+            }
+        }
+    END TRAVERSE
+END AFFECT

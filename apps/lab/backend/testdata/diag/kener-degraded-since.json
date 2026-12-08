@@ -1,0 +1,38 @@
+{
+ "kind": "kener",
+ "input": {
+  "name": "Photos",
+  "currentStatus": "DEGRADED",
+  "uptimeData": [
+   {
+    "ts": 1796083200,
+    "countOfUp": 1400,
+    "countOfDown": 40,
+    "countOfDegraded": 0,
+    "countOfMaintenance": 0
+   },
+   {
+    "ts": 1796169600,
+    "countOfUp": 0,
+    "countOfDown": 0,
+    "countOfDegraded": 1440,
+    "countOfMaintenance": 0
+   },
+   {
+    "ts": 1796256000,
+    "countOfUp": 0,
+    "countOfDown": 0,
+    "countOfDegraded": 1440,
+    "countOfMaintenance": 0
+   },
+   {
+    "ts": 1796342400,
+    "countOfUp": 0,
+    "countOfDown": 0,
+    "countOfDegraded": 600,
+    "countOfMaintenance": 0
+   }
+  ]
+ },
+ "want": "Dégradé depuis le 2 déc., aucune minute en service"
+}

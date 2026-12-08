@@ -1,0 +1,40 @@
+{
+ "resource": "pods",
+ "status": "Pending",
+ "object": {
+  "kind": "Pod",
+  "metadata": {
+   "name": "web-1",
+   "namespace": "media"
+  },
+  "spec": {
+   "nodeName": "orion",
+   "containers": [
+    {
+     "name": "app",
+     "image": "ghcr.io/acme/web:1.2",
+     "resources": {
+      "limits": {
+       "memory": "256Mi"
+      }
+     }
+    }
+   ]
+  },
+  "status": {
+   "phase": "Pending",
+   "conditions": [
+    {
+     "type": "PodScheduled",
+     "status": "False",
+     "reason": "Unschedulable",
+     "lastTransitionTime": "2026-12-02T14:02:59Z",
+     "message": "0/6 nodes are available: 1 node(s) had untolerated taint {node.kubernetes.io/unreachable: }, 5 node(s) didn't match Pod's node affinity/selector. no new claims to deallocate, preemption: 0/6 nodes are available: 6 Preemption is not helpful for scheduling."
+    }
+   ]
+  }
+ },
+ "want": "Pending depuis 43 h : 0/6 nœuds : 1 taint non tolérée (node.kubernetes.io/unreachable), 5 affinité ou sélecteur de nœud",
+ "events": [],
+ "log": ""
+}

@@ -1,0 +1,44 @@
+{
+ "resource": "pods",
+ "status": "Running",
+ "log": "",
+ "object": {
+  "kind": "Pod",
+  "metadata": {
+   "name": "vmselect-0",
+   "namespace": "monitoring"
+  },
+  "spec": {},
+  "status": {
+   "phase": "Running",
+   "conditions": [
+    {
+     "type": "Ready",
+     "status": "False"
+    }
+   ],
+   "containerStatuses": [
+    {
+     "name": "vmselect",
+     "image": "x",
+     "state": {
+      "running": {}
+     }
+    }
+   ]
+  }
+ },
+ "events": [
+  {
+   "type": "Warning",
+   "reason": "Unhealthy",
+   "message": "Readiness probe failed: Get \"http://10.244.3.74:8482/health\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)",
+   "count": 900,
+   "lastTimestamp": "2026-12-04T09:58:00Z",
+   "involvedObject": {
+    "kind": "Pod"
+   }
+  }
+ ],
+ "want": "Pas prêt : sonde readiness en échec, délai dépassé (900×)"
+}

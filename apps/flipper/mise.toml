@@ -1,0 +1,15 @@
+[tasks.test]
+description = "Physics and input checks plus screenshots in output/shots"
+run = "scripts/test.sh"
+
+[tasks.build]
+description = "Build output/resources.rcc"
+run = "scripts/build.sh"
+
+[tasks.deploy]
+description = "Copy to the tablet over USB and restart its UI"
+run = "scripts/deploy.sh"
+
+[tasks.logs]
+description = "Follow the tablet UI log"
+run = "ssh root@10.11.99.1 journalctl -u xochitl -f"

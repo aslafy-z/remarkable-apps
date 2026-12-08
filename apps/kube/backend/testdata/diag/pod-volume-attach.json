@@ -1,0 +1,53 @@
+{
+ "resource": "pods",
+ "status": "ContainerCreating",
+ "object": {
+  "kind": "Pod",
+  "metadata": {
+   "name": "web-1",
+   "namespace": "media"
+  },
+  "spec": {
+   "nodeName": "orion",
+   "containers": [
+    {
+     "name": "app",
+     "image": "ghcr.io/acme/web:1.2",
+     "resources": {
+      "limits": {
+       "memory": "256Mi"
+      }
+     }
+    }
+   ]
+  },
+  "status": {
+   "containerStatuses": [
+    {
+     "name": "loki",
+     "image": "grafana/loki:3",
+     "state": {
+      "waiting": {
+       "reason": "ContainerCreating"
+      }
+     }
+    }
+   ],
+   "phase": "Running"
+  }
+ },
+ "events": [
+  {
+   "type": "Warning",
+   "reason": "FailedAttachVolume",
+   "message": "AttachVolume.Attach failed for volume \"pvc-5b39a78c-78e6-43ef-8f1e-0280f6e2da22\" : rpc error: code = DeadlineExceeded desc = context deadline exceeded",
+   "count": 13704,
+   "lastTimestamp": "2026-12-04T09:58:00Z",
+   "involvedObject": {
+    "kind": "Pod"
+   }
+  }
+ ],
+ "want": "Volume non attaché (pvc-5b39a78c-78e6-43ef-8f1e-0280f6e2da22) : context deadline exceeded (13704×)",
+ "log": ""
+}

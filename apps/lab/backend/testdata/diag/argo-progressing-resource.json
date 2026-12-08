@@ -1,0 +1,32 @@
+{
+ "kind": "argocd",
+ "input": {
+  "metadata": {
+   "name": "victoria-metrics",
+   "namespace": "argo-system"
+  },
+  "spec": {},
+  "status": {
+   "sync": {
+    "status": "Synced"
+   },
+   "health": {
+    "status": "Progressing",
+    "message": ""
+   },
+   "resources": [
+    {
+     "kind": "StatefulSet",
+     "namespace": "monitoring",
+     "name": "vmstorage",
+     "status": "Synced",
+     "health": {
+      "status": "Progressing",
+      "message": "Waiting for 1 pods to be ready..."
+     }
+    }
+   ]
+  }
+ },
+ "want": "Progressing : StatefulSet monitoring/vmstorage : Waiting for 1 pods to be ready..."
+}

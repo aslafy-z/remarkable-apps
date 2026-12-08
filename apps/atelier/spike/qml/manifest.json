@@ -1,0 +1,8 @@
+{
+    "id": "atelier-spike-qml",
+    "name": "Atelier QML spike",
+    "loadsBackend": false,
+    "entry": "/ui/Main.qml",
+    "supportsScaling": true,
+    "canHaveMultipleFrontends": false
+}

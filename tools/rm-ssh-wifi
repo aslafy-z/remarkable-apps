@@ -1,0 +1,114 @@
+#!/usr/bin/env bash
+# SSH to the tablet over Wi-Fi, only on the networks of a list.
+#
+# Usage: rm-ssh-wifi install | uninstall | status
+#        rm-ssh-wifi add <network> | remove <network> | list
+#   RM_HOST  default root@10.11.99.1 (USB); install needs a link that works
+#
+# install puts three units in /etc/systemd/system and a guard script in
+# /home/root/ssh-wifi. The guard opens port 22 on wlan0 while the tablet is
+# on a listed network and closes it elsewhere, within 10 seconds. The stock
+# rm-ssh-over-wlan switch is left off: it opens SSH on every network.
+# A firmware update replaces /etc: SSH over Wi-Fi is then closed until the
+# next install. uninstall removes everything but the list.
+set -euo pipefail
+
+here="$(dirname "$(readlink -f "$0")")"
+host="${RM_HOST:-root@10.11.99.1}"
+case "$host" in
+*@*) ;;
+*) host="root@$host" ;;
+esac
+
+dir=/home/root/ssh-wifi
+list=/home/root/.config/ssh-wifi/networks
+units=/etc/systemd/system
+
+remote() {
+    ssh -o BatchMode=yes "$host" "$@"
+}
+
+# A network name travels on standard input, so that spaces and quotes in it
+# never meet the remote shell.
+with_name() {
+    printf '%s\n' "$1" | remote "IFS= read -r n; $2"
+}
+
+case "${1:-}" in
+install)
+    remote "mkdir -p $dir $(dirname "$list") && touch $list"
+    remote "cat > $dir/guard.sh && chmod 755 $dir/guard.sh" < "$here/ssh-wifi-guard.sh"
+    remote "cat > $units/ssh-wifi.socket" <<'EOF'
+[Unit]
+Description=SSH over Wi-Fi, started by ssh-wifi-guard on listed networks
+
+[Socket]
+ListenStream=22
+BindToDevice=wlan0
+Accept=yes
+EOF
+    remote "cat > $units/ssh-wifi@.service" <<'EOF'
+[Unit]
+Description=SSH connection over Wi-Fi
+Wants=dropbearkey.service
+After=dropbearkey.service
+
+[Service]
+ExecStart=-/usr/sbin/dropbear -G root -i -r /etc/dropbear/dropbear_ed25519_host_key
+StandardInput=socket
+KillMode=process
+EOF
+    remote "cat > $units/ssh-wifi-guard.service" <<EOF
+[Unit]
+Description=Open SSH over Wi-Fi on listed networks only
+Requires=home.mount
+After=home.mount
+
+[Service]
+ExecStart=$dir/guard.sh
+ExecStopPost=/bin/systemctl stop ssh-wifi.socket
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+EOF
+    remote "systemctl daemon-reload && systemctl enable -q ssh-wifi-guard.service && systemctl restart ssh-wifi-guard.service"
+    echo "Installed. Listed networks:"
+    remote "cat $list"
+    ;;
+uninstall)
+    remote "
+        systemctl disable -q --now ssh-wifi-guard.service 2>/dev/null
+        systemctl stop ssh-wifi.socket 'ssh-wifi@*.service' 2>/dev/null
+        rm -f $units/ssh-wifi.socket $units/ssh-wifi@.service $units/ssh-wifi-guard.service
+        rm -rf $dir
+        systemctl daemon-reload
+    "
+    echo "Removed. The list is kept in $list."
+    ;;
+add)
+    [ -n "${2:-}" ] || { echo "Usage: rm-ssh-wifi add <network>" >&2; exit 2; }
+    with_name "$2" "mkdir -p $(dirname "$list"); grep -Fxq -- \"\$n\" $list 2>/dev/null || printf '%s\n' \"\$n\" >> $list; cat $list"
+    ;;
+remove)
+    [ -n "${2:-}" ] || { echo "Usage: rm-ssh-wifi remove <network>" >&2; exit 2; }
+    with_name "$2" "grep -Fxv -- \"\$n\" $list > $list.new; mv $list.new $list; cat $list"
+    ;;
+list)
+    remote "cat $list 2>/dev/null"
+    ;;
+status)
+    remote "
+        echo \"guard: \$(systemctl is-active ssh-wifi-guard.service 2>/dev/null)\"
+        echo \"port 22 on Wi-Fi: \$(systemctl is-active ssh-wifi.socket 2>/dev/null)\"
+        echo \"network: \$(wpa_cli -i wlan0 status 2>/dev/null | sed -n 's/^ssid=//p')\"
+        echo \"address: \$(ip -4 addr show wlan0 | sed -n 's/.*inet \\([0-9.]*\\).*/\\1/p')\"
+        echo \"listed: \$(tr '\\n' ',' < $list 2>/dev/null)\"
+    "
+    ;;
+*)
+    sed -n '2,13p' "$0"
+    exit 2
+    ;;
+esac

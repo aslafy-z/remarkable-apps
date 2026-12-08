@@ -1,0 +1,60 @@
+[tools]
+go = "1.27"
+
+[tasks.test]
+description = "Run the backend and frontend tests"
+depends = ["test:backend", "test:frontend"]
+
+[tasks."test:backend"]
+description = "Run the Go tests (writes go to a fake API server, never to a cluster)"
+dir = "backend"
+run = "go vet ./... && go test ./..."
+
+[tasks."test:frontend"]
+description = "Lint the QML and run its tests against the AppLoad mock"
+env = { QT_QPA_PLATFORM = "offscreen" }
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+bins="$(qmake6 -query QT_INSTALL_BINS)"
+"$bins/qmllint" -I tests/mock ui/*.qml
+"$bins/qmltestrunner" -import tests/mock -input tests/tst_app.qml
+"""
+
+[tasks.screens]
+description = "Render every view to PNG from saved backend answers: mise run screens -- <fixtures dir> <out dir>"
+env = { QT_QPA_PLATFORM = "offscreen", QML_XHR_ALLOW_FILE_READ = "1" }
+run = '"$(qmake6 -query QT_INSTALL_BINS)/qml" -I tests/mock tests/screens.qml --'
+
+[tasks.build]
+description = "Build the AppLoad application directory in build/lookout"
+run = "scripts/build.sh"
+
+[tasks.deploy]
+description = "Install the application on the tablet (RM_HOST, default root@10.11.99.1)"
+depends = ["build"]
+run = "scripts/deploy.sh"
+
+[tasks.kubeconfig]
+description = "Copy a kubeconfig to the tablet: mise run kubeconfig [file]"
+run = "scripts/push-kubeconfig.sh"
+
+[tasks.talosconfig]
+description = "Sign a talosconfig locally and copy it to the tablet: mise run talosconfig [role], default os:reader"
+run = "scripts/push-talosconfig.sh"
+
+[tasks.probe]
+description = "Read the home summary from the tablet, to check its paths to the cluster"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+ssh "${RM_HOST:-root@10.11.99.1}" /home/root/xovi/exthome/appload/lookout/backend/entry cli home
+"""
+
+[tasks.logs]
+description = "Follow the AppLoad and backend logs of the tablet"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+ssh "${RM_HOST:-root@10.11.99.1}" journalctl -u xochitl -f -n 200 | grep --line-buffered -iE 'lookout|appload|qml'
+"""

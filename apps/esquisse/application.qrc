@@ -1,0 +1,9 @@
+<RCC>
+    <qresource>
+        <file>ui/main.qml</file>
+        <file>ui/Page.qml</file>
+        <file>ui/InkChunk.qml</file>
+        <file>ui/RailButton.qml</file>
+        <file>ui/SessionPicker.qml</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,8 @@
+{
+    "name": "Spotify v1",
+    "id": "spotify",
+    "entry": "/ui/main.qml",
+    "loadsBackend": true,
+    "supportsScaling": true,
+    "canHaveMultipleFrontends": false
+}

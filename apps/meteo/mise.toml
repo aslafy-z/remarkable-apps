@@ -1,0 +1,50 @@
+[tasks.test]
+description = "Lint the QML and run the QML tests"
+env = { QT_QPA_PLATFORM = "offscreen", QML_XHR_ALLOW_FILE_READ = "1" }
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+bins="$(qmake6 -query QT_INSTALL_BINS)"
+"$bins/qmllint" ui/*.qml
+rm -rf build/test-settings && mkdir -p build/test-settings
+FONTCONFIG_FILE="$(scripts/fonts.sh)" "$bins/qmltestrunner" -input tests
+"""
+
+[tasks.shots]
+description = "Render every screen on the PC (build/shots); SHOTS_LIVE=1 for real data"
+run = "scripts/shots.sh"
+
+[tasks.build]
+description = "Build the AppLoad application directory in build/meteo"
+run = "scripts/build.sh"
+
+[tasks.deploy]
+description = "Install on the tablet and restart its UI (RM_HOST, RM_RESTART=0 to skip)"
+depends = ["build"]
+run = "scripts/deploy.sh"
+
+[tasks.probe]
+description = "Check from the tablet that Open-Meteo answers"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+ssh "$host" 'wget -q -O - "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&current=temperature_2m,weather_code" && echo'
+"""
+
+[tasks.cache]
+description = "Show what the app saved on the tablet: places and cached forecasts"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+ssh "${RM_HOST:-root@10.11.99.1}" cat /home/root/.config/meteo.ini | scripts/cache.py
+"""
+
+[tasks.logs]
+description = "Follow the AppLoad and app logs of the tablet"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+ssh "$host" journalctl -u xochitl -f -n 200 | grep --line-buffered -iE 'meteo|appload|qml'
+"""

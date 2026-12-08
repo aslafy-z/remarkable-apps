@@ -1,0 +1,31 @@
+{
+ "kind": "argocd",
+ "input": {
+  "metadata": {
+   "name": "coredns-north",
+   "namespace": "argo-system"
+  },
+  "spec": {},
+  "status": {
+   "sync": {
+    "status": "Unknown"
+   },
+   "health": {
+    "status": "Healthy",
+    "message": ""
+   },
+   "resources": [],
+   "conditions": [
+    {
+     "type": "SharedResourceWarning",
+     "message": "Namespace shared"
+    },
+    {
+     "type": "ComparisonError",
+     "message": "failed to load target state: oci://ghcr.io/x: manifest unknown"
+    }
+   ]
+  }
+ },
+ "want": "ComparisonError : failed to load target state: oci://ghcr.io/x: manifest unknown"
+}

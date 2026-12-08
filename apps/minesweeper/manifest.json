@@ -1,0 +1,8 @@
+{
+    "name": "Démineur",
+    "id": "minesweeper",
+    "entry": "/ui/Main.qml",
+    "loadsBackend": false,
+    "supportsScaling": true,
+    "canHaveMultipleFrontends": false
+}

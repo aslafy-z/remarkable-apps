@@ -1,0 +1,8 @@
+{
+    "name": "Wiki",
+    "id": "wiki",
+    "entry": "/ui/main.qml",
+    "loadsBackend": true,
+    "supportsScaling": true,
+    "canHaveMultipleFrontends": false
+}

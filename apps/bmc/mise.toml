@@ -1,0 +1,61 @@
+[tools]
+go = "1.27"
+
+[tasks.test]
+description = "Run the companion's and the frontend's tests"
+depends = ["test:backend", "test:frontend"]
+
+[tasks."test:backend"]
+description = "Run the Go tests (against the fake BMC)"
+dir = "backend"
+run = "go vet ./... && go test ./..."
+
+[tasks."test:frontend"]
+description = "Run the QML tests"
+env = { QT_QPA_PLATFORM = "offscreen" }
+run = '"$(qmake6 -query QT_INSTALL_BINS)/qmltestrunner" -input tests'
+
+[tasks.fake]
+description = "Serve the fake Supermicro BMC on https://127.0.0.1:18443 (ADMIN / fakepass)"
+dir = "backend"
+run = "go run . fake 127.0.0.1:18443"
+
+[tasks.shots]
+description = "Render every screen on the PC against the fake BMC (build/shots)"
+run = "scripts/shots.sh"
+
+[tasks.build]
+description = "Build the AppLoad application directory in build/bmc"
+run = "scripts/build.sh"
+
+[tasks.deploy]
+description = "Install on the tablet (RM_HOST, BMC_URL, BMC_ROUTE, RM_RESTART=1)"
+depends = ["build"]
+run = "scripts/deploy.sh"
+
+[tasks.probe]
+description = "Check from the tablet that the BMC answers, and by which route (BMC_URL)"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+ssh "$host" BMC_RM_HOME=/home/root/.config/bmc-rm /home/root/xovi/exthome/appload/bmc/backend/entry probe "${BMC_URL:-https://192.0.2.8}"
+"""
+
+[tasks.pair]
+description = "Pair over SSH without the phone: user and password on two lines of standard input (BMC_URL)"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+ssh "$host" BMC_RM_HOME=/home/root/.config/bmc-rm /home/root/xovi/exthome/appload/bmc/backend/entry pair "${BMC_URL:-https://192.0.2.8}"
+"""
+
+[tasks.logs]
+description = "Follow the AppLoad and companion logs of the tablet"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+ssh "$host" journalctl -u xochitl -f -n 200 | grep --line-buffered -iE 'bmc|appload|qml'
+"""

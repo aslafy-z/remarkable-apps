@@ -1,0 +1,15 @@
+{
+ "kind": "goalert",
+ "input": {
+  "alertID": 412,
+  "status": "StatusUnacknowledged",
+  "summary": "CephOSDDown: osd.3 is down",
+  "createdAt": "2026-12-04T07:50:00Z",
+  "state": {
+   "lastEscalation": "2026-12-04T08:20:00Z",
+   "stepNumber": 1,
+   "repeatCount": 1
+  }
+ },
+ "want": "Non acquittée, ouverte depuis 2 h 10 min, étape 2 d'escalade (2e passage), dernière escalade 09:20"
+}

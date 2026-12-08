@@ -1,0 +1,8 @@
+{
+    "name": "Météo",
+    "id": "meteo",
+    "entry": "/ui/Main.qml",
+    "loadsBackend": false,
+    "supportsScaling": true,
+    "canHaveMultipleFrontends": false
+}

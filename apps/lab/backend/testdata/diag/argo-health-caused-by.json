@@ -1,0 +1,21 @@
+{
+ "kind": "argocd",
+ "input": {
+  "metadata": {
+   "name": "musicbrainz",
+   "namespace": "argo-system"
+  },
+  "spec": {},
+  "status": {
+   "sync": {
+    "status": "Synced"
+   },
+   "health": {
+    "status": "Degraded",
+    "message": "Caused by batch/CronJob:musicbrainz/musicbrainz-reindex, batch/CronJob:musicbrainz/musicbrainz-replication"
+   },
+   "resources": []
+  }
+ },
+ "want": "Degraded : CronJob musicbrainz/musicbrainz-reindex, CronJob musicbrainz/musicbrainz-replication"
+}

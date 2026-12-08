@@ -1,0 +1,9 @@
+{
+ "kind": "kener",
+ "input": {
+  "name": "Media",
+  "currentStatus": "UP",
+  "uptimeData": []
+ },
+ "want": ""
+}

@@ -1,0 +1,43 @@
+{
+ "resource": "pods",
+ "status": "ErrImagePull",
+ "object": {
+  "kind": "Pod",
+  "metadata": {
+   "name": "web-1",
+   "namespace": "media"
+  },
+  "spec": {
+   "nodeName": "orion",
+   "containers": [
+    {
+     "name": "app",
+     "image": "ghcr.io/acme/web:1.2",
+     "resources": {
+      "limits": {
+       "memory": "256Mi"
+      }
+     }
+    }
+   ]
+  },
+  "status": {
+   "containerStatuses": [
+    {
+     "name": "app",
+     "image": "registry.lab/private:1",
+     "state": {
+      "waiting": {
+       "reason": "ErrImagePull",
+       "message": "failed to authorize: 401 Unauthorized"
+      }
+     }
+    }
+   ],
+   "phase": "Running"
+  }
+ },
+ "want": "ErrImagePull : accès refusé par le registre (registry.lab/private:1)",
+ "events": [],
+ "log": ""
+}

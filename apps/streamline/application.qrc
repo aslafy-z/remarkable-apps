@@ -1,0 +1,14 @@
+<RCC>
+    <qresource>
+        <file>ui/Main.qml</file>
+        <file>ui/Home.qml</file>
+        <file>ui/Btn.qml</file>
+        <file>ui/Chip.qml</file>
+        <file>ui/Meter.qml</file>
+        <file>ui/SearchKeys.qml</file>
+        <file>ui/Touch.qml</file>
+        <file>ui/EdgeClose.qml</file>
+        <file>ui/Screens.js</file>
+        <file>ui/qrcode.js</file>
+    </qresource>
+</RCC>

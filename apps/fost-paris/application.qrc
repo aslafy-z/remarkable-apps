@@ -1,0 +1,9 @@
+<RCC>
+    <qresource>
+        <file>ui/Main.qml</file>
+        <file>ui/Plan.qml</file>
+        <file>ui/Btn.qml</file>
+        <file>ui/events.js</file>
+        <file>ui/qrcode.js</file>
+    </qresource>
+</RCC>

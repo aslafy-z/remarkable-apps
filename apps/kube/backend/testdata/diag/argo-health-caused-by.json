@@ -1,0 +1,30 @@
+{
+ "resource": "applications",
+ "status": "",
+ "events": [],
+ "log": "",
+ "object": {
+  "kind": "Application",
+  "metadata": {
+   "name": "loki",
+   "namespace": "argo-system"
+  },
+  "status": {
+   "sync": {
+    "status": "Synced"
+   },
+   "health": {
+    "status": "Progressing",
+    "message": "Caused by apps/StatefulSet:monitoring/loki-backend, apps/Deployment:monitoring/loki-read"
+   },
+   "resources": [
+    {
+     "kind": "ConfigMap",
+     "name": "loki",
+     "status": "Synced"
+    }
+   ]
+  }
+ },
+ "want": "Progressing : StatefulSet monitoring/loki-backend, Deployment monitoring/loki-read"
+}

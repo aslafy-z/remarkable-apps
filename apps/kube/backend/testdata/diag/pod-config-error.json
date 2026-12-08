@@ -1,0 +1,43 @@
+{
+ "resource": "pods",
+ "status": "CreateContainerConfigError",
+ "object": {
+  "kind": "Pod",
+  "metadata": {
+   "name": "web-1",
+   "namespace": "media"
+  },
+  "spec": {
+   "nodeName": "orion",
+   "containers": [
+    {
+     "name": "app",
+     "image": "ghcr.io/acme/web:1.2",
+     "resources": {
+      "limits": {
+       "memory": "256Mi"
+      }
+     }
+    }
+   ]
+  },
+  "status": {
+   "containerStatuses": [
+    {
+     "name": "app",
+     "image": "x",
+     "state": {
+      "waiting": {
+       "reason": "CreateContainerConfigError",
+       "message": "configmap \"web-config\" not found"
+      }
+     }
+    }
+   ],
+   "phase": "Running"
+  }
+ },
+ "want": "CreateContainerConfigError : configmap web-config absent",
+ "events": [],
+ "log": ""
+}

@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Veille : sources vérifiées</title>
+  </head>
+  <body>
+    <outline text="Infra · SRE · Kubernetes" section="infra">
+      <outline text="Aphyr (Jepsen)" type="rss" xmlUrl="https://aphyr.com/posts.atom" tier="1" kind="blog"></outline>
+      <outline text="Charity Majors" type="rss" xmlUrl="https://charity.wtf/feed/" tier="1" kind="blog"></outline>
+      <outline text="Cloudflare Blog" type="rss" xmlUrl="https://blog.cloudflare.com/rss/" tier="1" kind="blog"></outline>
+      <outline text="Fly.io Blog" type="rss" xmlUrl="https://fly.io/feed.xml" tier="1" kind="blog"></outline>
+      <outline text="Ivan Pepelnjak (ipSpace)" type="rss" xmlUrl="https://blog.ipspace.net/atom.xml" tier="1" kind="blog"></outline>
+      <outline text="Ivan Velichko (iximiuz)" type="rss" xmlUrl="https://labs.iximiuz.com/feed.atom" tier="1" kind="blog"></outline>
+      <outline text="Jeff Geerling" type="rss" xmlUrl="https://www.jeffgeerling.com/blog.xml" tier="1" kind="blog"></outline>
+      <outline text="Kubernetes Blog" type="rss" xmlUrl="https://kubernetes.io/feed.xml" tier="1" kind="blog"></outline>
+      <outline text="Last Week in Kubernetes Development" type="rss" xmlUrl="https://lwkd.info/feed.xml" tier="1" kind="newsletter"></outline>
+      <outline text="Lorin Hochstein (Surfing Complexity)" type="rss" xmlUrl="https://surfingcomplexity.blog/atom.xml" tier="1" kind="blog"></outline>
+      <outline text="Marc Brooker" type="rss" xmlUrl="https://brooker.co.za/blog/rss.xml" tier="1" kind="blog"></outline>
+      <outline text="Martin Kleppmann" type="rss" xmlUrl="https://feeds.feedburner.com/martinkl?format=xml" tier="1" kind="blog"></outline>
+      <outline text="Mitchell Hashimoto" type="rss" xmlUrl="https://mitchellh.com/feed.xml" tier="1" kind="blog"></outline>
+      <outline text="Murat Demirbas (Metadata)" type="rss" xmlUrl="https://muratbuffalo.blogspot.com/feeds/posts/default" tier="1" kind="blog"></outline>
+      <outline text="Phil Eaton" type="rss" xmlUrl="https://notes.eatonphil.com/rss.xml" tier="1" kind="blog"></outline>
+      <outline text="SRE Weekly" type="rss" xmlUrl="https://sreweekly.com/feed/" tier="1" kind="newsletter"></outline>
+      <outline text="Stéphane Bortzmeyer" type="rss" xmlUrl="https://www.bortzmeyer.org/feed-full.atom" tier="1" kind="blog" lang="fr"></outline>
+      <outline text="Vincent Bernat" type="rss" xmlUrl="https://vincent.bernat.ch/fr/blog/atom.xml" tier="1" kind="blog" lang="fr"></outline>
+      <outline text="Xe Iaso" type="rss" xmlUrl="https://xeiaso.net/blog.rss" tier="1" kind="blog"></outline>
+      <outline text="Zwindler" type="rss" xmlUrl="https://blog.zwindler.fr/index.xml" tier="1" kind="blog" lang="fr"></outline>
+      <outline text="APNIC Blog" type="rss" xmlUrl="https://blog.apnic.net/feed/" tier="2" kind="blog"></outline>
+      <outline text="Argo Project Blog" type="rss" xmlUrl="https://blog.argoproj.io/feed" tier="2" kind="blog"></outline>
+      <outline text="Ben Cartwright-Cox" type="rss" xmlUrl="https://blog.benjojo.co.uk/rss.xml" tier="2" kind="blog"></outline>
+      <outline text="Bert Hubert" type="rss" xmlUrl="https://berthub.eu/articles/index.xml" tier="2" kind="blog"></outline>
+      <outline text="Ceph Blog" type="rss" xmlUrl="https://ceph.io/en/news/blog/feed.xml" tier="2" kind="blog"></outline>
+      <outline text="Cilium Blog" type="rss" xmlUrl="https://cilium.io/blog/rss.xml" tier="2" kind="blog"></outline>
+      <outline text="computer.rip" type="rss" xmlUrl="https://computer.rip/rss.xml" tier="2" kind="blog"></outline>
+      <outline text="Dropbox Tech" type="rss" xmlUrl="https://dropbox.tech/feed" tier="2" kind="blog"></outline>
+      <outline text="Flux Blog" type="rss" xmlUrl="https://fluxcd.io/blog/index.xml" tier="2" kind="blog"></outline>
+      <outline text="Geoff Huston (APNIC)" type="rss" xmlUrl="https://blog.apnic.net/author/geoff-huston/feed/" tier="2" kind="blog"></outline>
+      <outline text="GitHub Engineering" type="rss" xmlUrl="https://github.blog/engineering/feed/" tier="2" kind="blog"></outline>
+      <outline text="ISC (BIND, Kea)" type="rss" xmlUrl="https://www.isc.org/blogs/index.xml" tier="2" kind="blog"></outline>
+      <outline text="IT-Connect" type="rss" xmlUrl="https://www.it-connect.fr/feed/" tier="2" kind="blog" lang="fr"></outline>
+      <outline text="Meta Engineering" type="rss" xmlUrl="https://engineering.fb.com/feed/" tier="2" kind="blog"></outline>
+      <outline text="Netflix TechBlog" type="rss" xmlUrl="https://netflixtechblog.com/feed" tier="2" kind="blog"></outline>
+      <outline text="NLnet Labs" type="rss" xmlUrl="https://blog.nlnetlabs.nl/rss/" tier="2" kind="blog"></outline>
+      <outline text="Oxide Computer" type="rss" xmlUrl="https://oxide.computer/blog/feed" tier="2" kind="blog"></outline>
+      <outline text="Planet PostgreSQL" type="rss" xmlUrl="https://planet.postgresql.org/rss20.xml" tier="2" kind="blog"></outline>
+      <outline text="Proxmox announcements" type="rss" xmlUrl="https://forum.proxmox.com/forums/announcements.7/index.rss" tier="2" kind="news"></outline>
+      <outline text="RIPE Labs" type="rss" xmlUrl="https://labs.ripe.net/atom.xml" tier="2" kind="blog"></outline>
+      <outline text="Sidero Labs (Talos)" type="rss" xmlUrl="https://www.siderolabs.com/feed" tier="2" kind="blog"></outline>
+      <outline text="Slack Engineering" type="rss" xmlUrl="https://slack.engineering/feed/" tier="2" kind="blog"></outline>
+      <outline text="Stéphane Robert" type="rss" xmlUrl="https://blog.stephane-robert.info/index.xml" tier="2" kind="blog" lang="fr"></outline>
+      <outline text="T. Ferdinand" type="rss" xmlUrl="https://tferdinand.net/rss/" tier="2" kind="blog" lang="fr"></outline>
+      <outline text="Tailscale Blog" type="rss" xmlUrl="https://tailscale.com/blog/index.xml" tier="2" kind="blog"></outline>
+      <outline text="VictoriaMetrics Blog" type="rss" xmlUrl="https://victoriametrics.com/index.xml" tier="2" kind="blog"></outline>
+      <outline text="WeScale" type="rss" xmlUrl="https://blog.wescale.fr/rss.xml" tier="2" kind="blog" lang="fr"></outline>
+      <outline text="Grafana Labs Blog" type="rss" xmlUrl="https://grafana.com/blog/index.xml" tier="3" kind="blog"></outline>
+      <outline text="OVHcloud" type="rss" xmlUrl="https://blog.ovhcloud.com/feed/" tier="3" kind="blog" lang="fr"></outline>
+    </outline>
+    <outline text="Linux · systèmes" section="linux">
+      <outline text="Asahi Linux" type="rss" xmlUrl="https://asahilinux.org/blog/index.xml" tier="1" kind="blog"></outline>
+      <outline text="Bootlin" type="rss" xmlUrl="https://bootlin.com/feed/" tier="1" kind="blog" lang="fr"></outline>
+      <outline text="Brendan Gregg" type="rss" xmlUrl="https://www.brendangregg.com/blog/rss.xml" tier="1" kind="blog"></outline>
+      <outline text="Daniel Stenberg" type="rss" xmlUrl="https://daniel.haxx.se/blog/feed/" tier="1" kind="blog"></outline>
+      <outline text="Drew DeVault" type="rss" xmlUrl="https://drewdevault.com/blog/index.xml" tier="1" kind="blog"></outline>
+      <outline text="Fabien Sanglard" type="rss" xmlUrl="https://fabiensanglard.net/rss.xml" tier="1" kind="blog"></outline>
+      <outline text="Greg Kroah-Hartman" type="rss" xmlUrl="http://www.kroah.com/log/index.rss" tier="1" kind="blog"></outline>
+      <outline text="Julia Evans" type="rss" xmlUrl="https://jvns.ca/atom.xml" tier="1" kind="blog"></outline>
+      <outline text="Julio Merino (jmmv.dev)" type="rss" xmlUrl="https://jmmv.dev/feed.xml" tier="1" kind="blog"></outline>
+      <outline text="Lennart Poettering" type="rss" xmlUrl="https://0pointer.net/blog/index.rss20" tier="1" kind="blog"></outline>
+      <outline text="LinuxFr.org" type="rss" xmlUrl="https://linuxfr.org/news.atom" tier="1" kind="news" lang="fr"></outline>
+      <outline text="LWN.net" type="rss" xmlUrl="https://lwn.net/headlines/rss" tier="1" kind="news"></outline>
+      <outline text="LWN.net (articles)" type="rss" xmlUrl="https://lwn.net/headlines/Features" tier="1" kind="news"></outline>
+      <outline text="Matthew Garrett" type="rss" xmlUrl="https://mjg59.dreamwidth.org/data/rss" tier="1" kind="blog"></outline>
+      <outline text="Michael Stapelberg" type="rss" xmlUrl="https://michael.stapelberg.ch/feed.xml" tier="1" kind="blog"></outline>
+      <outline text="Arch Linux news" type="rss" xmlUrl="https://archlinux.org/feeds/news/" tier="2" kind="news"></outline>
+      <outline text="Bits from Debian" type="rss" xmlUrl="https://bits.debian.org/feeds/atom.xml" tier="2" kind="news"></outline>
+      <outline text="Chris Siebenmann (Wandering Thoughts)" type="rss" xmlUrl="https://utcc.utoronto.ca/~cks/space/blog/?atom" tier="2" kind="blog"></outline>
+      <outline text="Collabora News" type="rss" xmlUrl="https://www.collabora.com/feed" tier="2" kind="blog"></outline>
+      <outline text="Dave Airlie" type="rss" xmlUrl="https://airlied.blogspot.com/feeds/posts/default" tier="2" kind="blog"></outline>
+      <outline text="eBPF.io Blog" type="rss" xmlUrl="https://ebpf.io/blog/rss.xml" tier="2" kind="blog"></outline>
+      <outline text="FreeBSD news" type="rss" xmlUrl="https://www.freebsd.org/news/feed.xml" tier="2" kind="news"></outline>
+      <outline text="Igalia" type="rss" xmlUrl="https://www.igalia.com/feed.xml" tier="2" kind="blog"></outline>
+      <outline text="OpenBSD Journal" type="rss" xmlUrl="https://undeadly.org/cgi?action=rss" tier="2" kind="news"></outline>
+      <outline text="people.kernel.org" type="rss" xmlUrl="https://people.kernel.org/read/feed/" tier="2" kind="blog"></outline>
+      <outline text="Planet Kernel" type="rss" xmlUrl="https://planet.kernel.org/rss20.xml" tier="2" kind="news"></outline>
+      <outline text="Ploum" type="rss" xmlUrl="https://ploum.net/atom_fr.xml" tier="2" kind="blog" lang="fr"></outline>
+      <outline text="QEMU" type="rss" xmlUrl="https://www.qemu.org/feed.xml" tier="2" kind="blog"></outline>
+      <outline text="Simon Ser" type="rss" xmlUrl="https://emersion.fr/blog/atom.xml" tier="2" kind="blog"></outline>
+      <outline text="kernel.org releases" type="rss" xmlUrl="https://www.kernel.org/feeds/all.atom.xml" tier="3" kind="news"></outline>
+      <outline text="LinuxFr journaux" type="rss" xmlUrl="https://linuxfr.org/journaux.atom" tier="3" kind="news" lang="fr"></outline>
+      <outline text="NixOS announcements" type="rss" xmlUrl="https://discourse.nixos.org/c/announcements/8.rss" tier="3" kind="news"></outline>
+      <outline text="The Old New Thing" type="rss" xmlUrl="https://devblogs.microsoft.com/oldnewthing/feed" tier="3" kind="blog"></outline>
+      <outline text="vermaden" type="rss" xmlUrl="https://vermaden.wordpress.com/feed/" tier="3" kind="newsletter"></outline>
+    </outline>
+    <outline text="Sécurité" section="secu">
+      <outline text="Adam Langley (ImperialViolet)" type="rss" xmlUrl="https://www.imperialviolet.org/iv-rss.xml" tier="1" kind="blog"></outline>
+      <outline text="Andrew Nesbitt" type="rss" xmlUrl="https://nesbitt.io/feed.xml" tier="1" kind="blog"></outline>
+      <outline text="Doyensec" type="rss" xmlUrl="https://blog.doyensec.com/atom.xml" tier="1" kind="research"></outline>
+      <outline text="Embrace The Red" type="rss" xmlUrl="https://embracethered.com/blog/index.xml" tier="1" kind="research"></outline>
+      <outline text="Filippo Valsorda" type="rss" xmlUrl="https://words.filippo.io/rss/" tier="1" kind="blog"></outline>
+      <outline text="GitHub Security Lab" type="rss" xmlUrl="https://github.blog/security/vulnerability-research/feed/" tier="1" kind="research"></outline>
+      <outline text="Google Project Zero" type="rss" xmlUrl="https://googleprojectzero.blogspot.com/feeds/posts/default" tier="1" kind="research"></outline>
+      <outline text="Halvar Flake" type="rss" xmlUrl="https://addxorrol.blogspot.com/feeds/posts/default" tier="1" kind="blog"></outline>
+      <outline text="Latacora" type="rss" xmlUrl="https://www.latacora.com/blog/index.xml" tier="1" kind="blog"></outline>
+      <outline text="Matthew Green" type="rss" xmlUrl="https://blog.cryptographyengineering.com/atom.xml" tier="1" kind="blog"></outline>
+      <outline text="PortSwigger Research" type="rss" xmlUrl="https://portswigger.net/research/rss" tier="1" kind="research"></outline>
+      <outline text="Quarkslab" type="rss" xmlUrl="https://blog.quarkslab.com/feeds/all.atom.xml" tier="1" kind="research"></outline>
+      <outline text="Risky Bulletin" type="rss" xmlUrl="https://news.risky.biz/rss/" tier="1" kind="newsletter"></outline>
+      <outline text="Rory McCune" type="rss" xmlUrl="https://raesene.github.io/feed.xml" tier="1" kind="blog"></outline>
+      <outline text="Schneier on Security" type="rss" xmlUrl="https://www.schneier.com/feed/atom/" tier="1" kind="blog"></outline>
+      <outline text="Seth Larson" type="rss" xmlUrl="https://sethmlarson.dev/feed" tier="1" kind="blog"></outline>
+      <outline text="Synacktiv" type="rss" xmlUrl="https://www.synacktiv.com/en/feed/lastblog.xml" tier="1" kind="research"></outline>
+      <outline text="tl;dr sec" type="rss" xmlUrl="https://rss.beehiiv.com/feeds/xgTKUmMmUm.xml" tier="1" kind="newsletter"></outline>
+      <outline text="Trail of Bits" type="rss" xmlUrl="https://blog.trailofbits.com/feed/" tier="1" kind="research"></outline>
+      <outline text="watchTowr Labs" type="rss" xmlUrl="https://labs.watchtowr.com/rss/" tier="1" kind="research"></outline>
+      <outline text="William Woodruff" type="rss" xmlUrl="https://blog.yossarian.net/feed.xml" tier="1" kind="blog"></outline>
+      <outline text="CERT-FR alertes" type="rss" xmlUrl="https://www.cert.ssi.gouv.fr/alerte/feed/" tier="2" kind="news" lang="fr"></outline>
+      <outline text="CERT-FR CTI" type="rss" xmlUrl="https://www.cert.ssi.gouv.fr/cti/feed/" tier="2" kind="news" lang="fr"></outline>
+      <outline text="Citizen Lab" type="rss" xmlUrl="https://citizenlab.ca/feed/" tier="2" kind="research"></outline>
+      <outline text="CloudSecList" type="rss" xmlUrl="https://cloudseclist.com/feed.xml" tier="2" kind="newsletter"></outline>
+      <outline text="Datadog Security Labs" type="rss" xmlUrl="https://securitylabs.datadoghq.com/rss/feed.xml" tier="2" kind="research"></outline>
+      <outline text="Google Online Security Blog" type="rss" xmlUrl="https://security.googleblog.com/feeds/posts/default" tier="2" kind="blog"></outline>
+      <outline text="Kali Linux" type="rss" xmlUrl="https://www.kali.org/rss.xml" tier="2" kind="blog"></outline>
+      <outline text="Krebs on Security" type="rss" xmlUrl="https://krebsonsecurity.com/feed/" tier="2" kind="blog"></outline>
+      <outline text="Kubernetes CVE feed" type="rss" xmlUrl="https://kubernetes.io/docs/reference/issues-security/official-cve-feed/feed.xml" tier="2" kind="news"></outline>
+      <outline text="Lexfo" type="rss" xmlUrl="https://blog.lexfo.fr/feeds/all.atom.xml" tier="2" kind="research" lang="fr"></outline>
+      <outline text="Next" type="rss" xmlUrl="https://next.ink/feed/" tier="2" kind="news" lang="fr"></outline>
+      <outline text="Open Policy Agent" type="rss" xmlUrl="https://www.openpolicyagent.org/blog/rss.xml" tier="2" kind="blog"></outline>
+      <outline text="Orange Tsai" type="rss" xmlUrl="https://blog.orange.tw/atom.xml" tier="2" kind="research"></outline>
+      <outline text="Securelist" type="rss" xmlUrl="https://securelist.com/feed/" tier="2" kind="research"></outline>
+      <outline text="Sekoia TDR" type="rss" xmlUrl="https://blog.sekoia.io/feed/" tier="2" kind="research" lang="fr"></outline>
+      <outline text="Sigstore Blog" type="rss" xmlUrl="https://blog.sigstore.dev/index.xml" tier="2" kind="blog"></outline>
+      <outline text="Soatok" type="rss" xmlUrl="https://soatok.blog/feed/" tier="2" kind="blog"></outline>
+      <outline text="Socket Research" type="rss" xmlUrl="https://socket.dev/api/blog/feed.atom" tier="2" kind="research"></outline>
+      <outline text="this week in security" type="rss" xmlUrl="https://this.weekinsecurity.com/rss/" tier="2" kind="newsletter"></outline>
+      <outline text="Zero Day Initiative" type="rss" xmlUrl="https://www.zerodayinitiative.com/blog?format=rss" tier="2" kind="research"></outline>
+      <outline text="CERT-FR actualités" type="rss" xmlUrl="https://www.cert.ssi.gouv.fr/actualite/feed/" tier="3" kind="news" lang="fr"></outline>
+      <outline text="Cisco Talos" type="rss" xmlUrl="https://blog.talosintelligence.com/rss/" tier="3" kind="research"></outline>
+      <outline text="LeMagIT sécurité" type="rss" xmlUrl="https://www.lemagit.fr/rss/ContentSyndication.xml" tier="3" kind="news" lang="fr"></outline>
+      <outline text="OpenSSF" type="rss" xmlUrl="https://openssf.org/feed/" tier="3" kind="blog"></outline>
+      <outline text="oss-security" type="rss" xmlUrl="https://seclists.org/rss/oss-sec.rss" tier="3" kind="news"></outline>
+      <outline text="Qualys Threat Research" type="rss" xmlUrl="https://blog.qualys.com/feed" tier="3" kind="research"></outline>
+      <outline text="SANS Internet Storm Center" type="rss" xmlUrl="https://isc.sans.edu/rssfeed_full.xml" tier="3" kind="research"></outline>
+      <outline text="Unit 42" type="rss" xmlUrl="https://unit42.paloaltonetworks.com/feed/" tier="3" kind="research"></outline>
+      <outline text="Wiz Research" type="rss" xmlUrl="https://www.wiz.io/feed/rss.xml" tier="3" kind="research"></outline>
+      <outline text="Zataz" type="rss" xmlUrl="https://www.zataz.com/feed/" tier="3" kind="news" lang="fr"></outline>
+    </outline>
+    <outline text="Dev · langages" section="dev">
+      <outline text="Andrew Gallant (burntsushi)" type="rss" xmlUrl="https://blog.burntsushi.net/index.xml" tier="1" kind="blog"></outline>
+      <outline text="antirez" type="rss" xmlUrl="https://antirez.com/rss" tier="1" kind="blog"></outline>
+      <outline text="Anton Zhiyanov" type="rss" xmlUrl="https://antonz.org/feed.xml" tier="1" kind="blog"></outline>
+      <outline text="Armin Ronacher" type="rss" xmlUrl="https://lucumr.pocoo.org/feed.atom" tier="1" kind="blog"></outline>
+      <outline text="Bob Nystrom" type="rss" xmlUrl="https://journal.stuffwithstuff.com/atom.xml" tier="1" kind="blog"></outline>
+      <outline text="Chris Wellons (null program)" type="rss" xmlUrl="https://nullprogram.com/feed/" tier="1" kind="blog"></outline>
+      <outline text="Computer Enhance (Casey Muratori)" type="rss" xmlUrl="https://www.computerenhance.com/feed" tier="1" kind="newsletter"></outline>
+      <outline text="Dan Luu" type="rss" xmlUrl="https://danluu.com/atom.xml" tier="1" kind="blog"></outline>
+      <outline text="Daniel Lemire" type="rss" xmlUrl="https://lemire.me/blog/feed/" tier="1" kind="blog"></outline>
+      <outline text="Eli Bendersky" type="rss" xmlUrl="https://eli.thegreenplace.net/feeds/all.atom.xml" tier="1" kind="blog"></outline>
+      <outline text="fasterthanlime" type="rss" xmlUrl="https://fasterthanli.me/index.xml" tier="1" kind="blog"></outline>
+      <outline text="Hillel Wayne" type="rss" xmlUrl="https://buttondown.com/hillelwayne/rss" tier="1" kind="blog"></outline>
+      <outline text="Jamie Brandon" type="rss" xmlUrl="https://www.scattered-thoughts.net/rss.xml" tier="1" kind="blog"></outline>
+      <outline text="Justine Tunney" type="rss" xmlUrl="https://justine.lol/rss.xml" tier="1" kind="blog"></outline>
+      <outline text="Laurence Tratt" type="rss" xmlUrl="https://tratt.net/laurie/blog/blog.rss" tier="1" kind="blog"></outline>
+      <outline text="matklad" type="rss" xmlUrl="https://matklad.github.io/feed.xml" tier="1" kind="blog"></outline>
+      <outline text="Niko Matsakis (Baby Steps)" type="rss" xmlUrl="https://smallcultfollowing.com/babysteps/index.xml" tier="1" kind="blog"></outline>
+      <outline text="Rain (sunshowers)" type="rss" xmlUrl="https://sunshowers.io/index.xml" tier="1" kind="blog"></outline>
+      <outline text="Ralf Jung" type="rss" xmlUrl="https://www.ralfj.de/blog/feed.xml" tier="1" kind="blog"></outline>
+      <outline text="Russ Cox" type="rss" xmlUrl="https://research.swtch.com/feed.atom" tier="1" kind="blog"></outline>
+      <outline text="Rust Blog" type="rss" xmlUrl="https://blog.rust-lang.org/feed.xml" tier="1" kind="blog"></outline>
+      <outline text="Steve Klabnik" type="rss" xmlUrl="https://steveklabnik.com/feed.xml" tier="1" kind="blog"></outline>
+      <outline text="The Go Blog" type="rss" xmlUrl="https://go.dev/blog/feed.atom" tier="1" kind="blog"></outline>
+      <outline text="This Week in Rust" type="rss" xmlUrl="https://this-week-in-rust.org/atom.xml" tier="1" kind="newsletter"></outline>
+      <outline text="Thorsten Ball (Register Spill)" type="rss" xmlUrl="https://registerspill.thorstenball.com/feed" tier="1" kind="blog"></outline>
+      <outline text="Tristan Hume" type="rss" xmlUrl="https://thume.ca/atom.xml" tier="1" kind="blog"></outline>
+      <outline text="Andrew Kelley" type="rss" xmlUrl="https://andrewkelley.me/rss.xml" tier="2" kind="blog"></outline>
+      <outline text="Andy Wingo" type="rss" xmlUrl="https://wingolog.org/feed/atom" tier="2" kind="blog"></outline>
+      <outline text="corrode" type="rss" xmlUrl="https://corrode.dev/rss.xml" tier="2" kind="newsletter"></outline>
+      <outline text="David Larlet" type="rss" xmlUrl="https://larlet.fr/david/log/" tier="2" kind="blog" lang="fr"></outline>
+      <outline text="Golang Weekly" type="rss" xmlUrl="https://cprss.s3.amazonaws.com/golangweekly.com.xml" tier="2" kind="newsletter"></outline>
+      <outline text="Ink &amp; Switch" type="rss" xmlUrl="https://www.inkandswitch.com/index.xml" tier="2" kind="blog"></outline>
+      <outline text="Inside Rust" type="rss" xmlUrl="https://blog.rust-lang.org/inside-rust/feed.xml" tier="2" kind="blog"></outline>
+      <outline text="Jonas Hietala" type="rss" xmlUrl="https://www.jonashietala.se/feed.xml" tier="2" kind="blog"></outline>
+      <outline text="LLVM Blog" type="rss" xmlUrl="https://blog.llvm.org/index.xml" tier="2" kind="blog"></outline>
+      <outline text="Loris Cro" type="rss" xmlUrl="https://kristoff.it/index.xml" tier="2" kind="blog"></outline>
+      <outline text="Martin Fowler" type="rss" xmlUrl="https://martinfowler.com/feed.atom" tier="2" kind="blog"></outline>
+      <outline text="Matt Keeter" type="rss" xmlUrl="https://www.mattkeeter.com/atom.xml" tier="2" kind="blog"></outline>
+      <outline text="Max Bernstein" type="rss" xmlUrl="https://bernsteinbear.com/feed.xml" tier="2" kind="blog"></outline>
+      <outline text="Nicholas Nethercote" type="rss" xmlUrl="https://nnethercote.github.io/feed.xml" tier="2" kind="blog"></outline>
+      <outline text="OCTO Talks" type="rss" xmlUrl="https://blog.octo.com/feed/" tier="2" kind="blog" lang="fr"></outline>
+      <outline text="Redowan Delowar" type="rss" xmlUrl="https://rednafi.com/index.xml" tier="2" kind="blog"></outline>
+      <outline text="Sean Goedecke" type="rss" xmlUrl="https://www.seangoedecke.com/rss.xml" tier="2" kind="blog"></outline>
+      <outline text="The Pragmatic Engineer" type="rss" xmlUrl="https://newsletter.pragmaticengineer.com/feed" tier="2" kind="newsletter"></outline>
+      <outline text="Will Larson (Irrational Exuberance)" type="rss" xmlUrl="https://lethain.com/feeds/" tier="2" kind="blog"></outline>
+      <outline text="Yoshua Wuyts" type="rss" xmlUrl="https://blog.yoshuawuyts.com/rss.xml" tier="2" kind="blog"></outline>
+      <outline text="Zig devlog" type="rss" xmlUrl="https://ziglang.org/devlog/index.xml" tier="2" kind="blog"></outline>
+      <outline text="Human Coders News" type="rss" xmlUrl="https://news.humancoders.com/items/feed.rss" tier="3" kind="news" lang="fr"></outline>
+      <outline text="Le Hollandais Volant" type="rss" xmlUrl="https://lehollandaisvolant.net/rss.php" tier="3" kind="blog" lang="fr"></outline>
+    </outline>
+    <outline text="IA" section="ia">
+      <outline text="Ahead of AI (Sebastian Raschka)" type="rss" xmlUrl="https://magazine.sebastianraschka.com/feed" tier="1" kind="newsletter"></outline>
+      <outline text="AI as Normal Technology" type="rss" xmlUrl="https://www.normaltech.ai/feed" tier="1" kind="newsletter"></outline>
+      <outline text="Andrej Karpathy" type="rss" xmlUrl="https://karpathy.bearblog.dev/feed/" tier="1" kind="blog"></outline>
+      <outline text="Answer.AI" type="rss" xmlUrl="https://www.answer.ai/index.xml" tier="1" kind="blog"></outline>
+      <outline text="BAIR Blog" type="rss" xmlUrl="https://bair.berkeley.edu/blog/feed.xml" tier="1" kind="research"></outline>
+      <outline text="Ben Recht (arg min)" type="rss" xmlUrl="https://www.argmin.net/feed" tier="1" kind="blog"></outline>
+      <outline text="David Crawshaw" type="rss" xmlUrl="https://crawshaw.io/atom.xml" tier="1" kind="blog"></outline>
+      <outline text="Deep (Learning) Focus" type="rss" xmlUrl="https://cameronrwolfe.substack.com/feed" tier="1" kind="newsletter"></outline>
+      <outline text="Distill-like: Transformer Circuits" type="rss" xmlUrl="https://transformer-circuits.pub/feed.xml" tier="1" kind="research"></outline>
+      <outline text="Drew Breunig" type="rss" xmlUrl="https://www.dbreunig.com/feed.xml" tier="1" kind="blog"></outline>
+      <outline text="Epoch AI" type="rss" xmlUrl="https://epoch.ai/atom.xml" tier="1" kind="research"></outline>
+      <outline text="Eugene Yan" type="rss" xmlUrl="https://eugeneyan.com/rss/" tier="1" kind="blog"></outline>
+      <outline text="fast.ai" type="rss" xmlUrl="https://www.fast.ai/index.xml" tier="1" kind="blog"></outline>
+      <outline text="Geoffrey Litt" type="rss" xmlUrl="https://www.geoffreylitt.com/feed.xml" tier="1" kind="blog"></outline>
+      <outline text="Hamel Husain" type="rss" xmlUrl="https://hamel.dev/index.xml" tier="1" kind="blog"></outline>
+      <outline text="Import AI (Jack Clark)" type="rss" xmlUrl="https://importai.substack.com/feed" tier="1" kind="newsletter"></outline>
+      <outline text="Interconnects (Nathan Lambert)" type="rss" xmlUrl="https://www.interconnects.ai/feed" tier="1" kind="newsletter"></outline>
+      <outline text="Language Models &amp; Co (Jay Alammar)" type="rss" xmlUrl="https://newsletter.languagemodels.co/feed" tier="1" kind="newsletter"></outline>
+      <outline text="Lilian Weng (Lil&#39;Log)" type="rss" xmlUrl="https://lilianweng.github.io/index.xml" tier="1" kind="blog"></outline>
+      <outline text="METR" type="rss" xmlUrl="https://metr.org/feed.xml" tier="1" kind="research"></outline>
+      <outline text="Nicholas Carlini" type="rss" xmlUrl="https://nicholas.carlini.com/writing/feed.xml" tier="1" kind="blog"></outline>
+      <outline text="One Useful Thing (Ethan Mollick)" type="rss" xmlUrl="https://www.oneusefulthing.org/feed" tier="1" kind="newsletter"></outline>
+      <outline text="Sander Dieleman" type="rss" xmlUrl="https://sander.ai/feed.xml" tier="1" kind="blog"></outline>
+      <outline text="Simon Willison" type="rss" xmlUrl="https://simonwillison.net/atom/entries/" tier="1" kind="blog"></outline>
+      <outline text="Understanding AI" type="rss" xmlUrl="https://www.understandingai.org/feed" tier="1" kind="newsletter"></outline>
+      <outline text="Air Street Press" type="rss" xmlUrl="https://press.airstreet.com/feed" tier="2" kind="newsletter"></outline>
+      <outline text="Alignment Forum" type="rss" xmlUrl="https://www.alignmentforum.org/feed.xml" tier="2" kind="research"></outline>
+      <outline text="Apple Machine Learning Research" type="rss" xmlUrl="https://machinelearning.apple.com/rss.xml" tier="2" kind="research"></outline>
+      <outline text="Benedict Evans" type="rss" xmlUrl="https://www.ben-evans.com/benedictevans?format=rss" tier="2" kind="newsletter"></outline>
+      <outline text="ChinAI" type="rss" xmlUrl="https://chinai.substack.com/feed" tier="2" kind="newsletter"></outline>
+      <outline text="Geoffrey Huntley" type="rss" xmlUrl="https://ghuntley.com/rss/" tier="2" kind="blog"></outline>
+      <outline text="Google DeepMind Blog" type="rss" xmlUrl="https://deepmind.google/blog/rss.xml" tier="2" kind="research"></outline>
+      <outline text="Google Research Blog" type="rss" xmlUrl="https://research.google/blog/rss/" tier="2" kind="research"></outline>
+      <outline text="Latent Space" type="rss" xmlUrl="https://www.latent.space/feed" tier="2" kind="newsletter"></outline>
+      <outline text="Mistral AI News" type="rss" xmlUrl="https://mistral.ai/news/rss" tier="2" kind="blog"></outline>
+      <outline text="Olivier Ezratty" type="rss" xmlUrl="https://www.oezratty.net/wordpress/feed/" tier="2" kind="blog" lang="fr"></outline>
+      <outline text="Ollama Blog" type="rss" xmlUrl="https://ollama.com/blog/rss.xml" tier="2" kind="blog"></outline>
+      <outline text="Philipp Schmid" type="rss" xmlUrl="https://www.philschmid.de/rss" tier="2" kind="blog"></outline>
+      <outline text="Redwood Research" type="rss" xmlUrl="https://blog.redwoodresearch.org/feed" tier="2" kind="research"></outline>
+      <outline text="Vicki Boykis" type="rss" xmlUrl="https://vickiboykis.com/index.xml" tier="2" kind="blog"></outline>
+      <outline text="vLLM Blog" type="rss" xmlUrl="https://vllm.ai/blog/atom.xml" tier="2" kind="blog"></outline>
+      <outline text="Zvi Mowshowitz" type="rss" xmlUrl="https://thezvi.substack.com/feed" tier="2" kind="newsletter"></outline>
+      <outline text="Hugging Face Blog" type="rss" xmlUrl="https://huggingface.co/blog/feed.xml" tier="3" kind="blog"></outline>
+      <outline text="Microsoft Research Blog" type="rss" xmlUrl="https://www.microsoft.com/en-us/research/feed/" tier="3" kind="research"></outline>
+      <outline text="OpenAI News" type="rss" xmlUrl="https://openai.com/news/rss.xml" tier="3" kind="news"></outline>
+      <outline text="PyTorch Blog" type="rss" xmlUrl="https://pytorch.org/feed/" tier="3" kind="blog"></outline>
+    </outline>
+    <outline text="Électronique · hardware" section="hard">
+      <outline text="Andrew Zonenberg" type="rss" xmlUrl="https://serd.es/feed.xml" tier="1" kind="blog"></outline>
+      <outline text="bunnie&#39;s blog" type="rss" xmlUrl="https://www.bunniestudios.com/blog/feed/" tier="1" kind="blog"></outline>
+      <outline text="Chips and Cheese" type="rss" xmlUrl="https://chipsandcheese.com/feed/" tier="1" kind="blog"></outline>
+      <outline text="Colin O&#39;Flynn" type="rss" xmlUrl="https://colinoflynn.com/feed/" tier="1" kind="blog"></outline>
+      <outline text="Daniel Estévez" type="rss" xmlUrl="https://destevez.net/feed/" tier="1" kind="blog"></outline>
+      <outline text="IEEE Spectrum (semiconducteurs)" type="rss" xmlUrl="https://spectrum.ieee.org/feeds/topic/semiconductors.rss" tier="1" kind="news"></outline>
+      <outline text="Interrupt (Memfault)" type="rss" xmlUrl="https://interrupt.memfault.com/feed.xml" tier="1" kind="blog"></outline>
+      <outline text="Ken Shirriff" type="rss" xmlUrl="https://www.righto.com/feeds/posts/default" tier="1" kind="blog"></outline>
+      <outline text="lcamtuf" type="rss" xmlUrl="https://lcamtuf.substack.com/feed" tier="1" kind="blog"></outline>
+      <outline text="More Than Moore" type="rss" xmlUrl="https://morethanmoore.substack.com/feed" tier="1" kind="newsletter"></outline>
+      <outline text="SemiAnalysis" type="rss" xmlUrl="https://newsletter.semianalysis.com/feed" tier="1" kind="newsletter"></outline>
+      <outline text="The Chip Letter" type="rss" xmlUrl="https://thechipletter.substack.com/feed" tier="1" kind="newsletter"></outline>
+      <outline text="Tom Verbeure" type="rss" xmlUrl="https://tomverbeure.github.io/feed.xml" tier="1" kind="blog"></outline>
+      <outline text="Vik&#39;s Newsletter" type="rss" xmlUrl="https://www.viksnewsletter.com/feed" tier="1" kind="newsletter"></outline>
+      <outline text="Big Mess o&#39; Wires" type="rss" xmlUrl="https://www.bigmessowires.com/feed/" tier="2" kind="blog"></outline>
+      <outline text="Chipstrat" type="rss" xmlUrl="https://www.chipstrat.com/feed" tier="2" kind="newsletter"></outline>
+      <outline text="Embedded Artistry" type="rss" xmlUrl="https://embeddedartistry.com/feed/" tier="2" kind="blog"></outline>
+      <outline text="Fabricated Knowledge" type="rss" xmlUrl="https://www.fabricatedknowledge.com/feed" tier="2" kind="newsletter"></outline>
+      <outline text="Framboise314" type="rss" xmlUrl="https://www.framboise314.fr/feed/" tier="2" kind="blog" lang="fr"></outline>
+      <outline text="Framework Blog" type="rss" xmlUrl="https://frame.work/blog.rss" tier="2" kind="blog"></outline>
+      <outline text="Hackaday (colonnes)" type="rss" xmlUrl="https://hackaday.com/category/hackaday-columns/feed/" tier="2" kind="news"></outline>
+      <outline text="IEEE Spectrum" type="rss" xmlUrl="https://spectrum.ieee.org/feeds/feed.rss" tier="2" kind="news"></outline>
+      <outline text="KiCad" type="rss" xmlUrl="https://www.kicad.org/blog/index.xml" tier="2" kind="news"></outline>
+      <outline text="Lup Yuen Lee" type="rss" xmlUrl="https://lupyuen.org/rss.xml" tier="2" kind="blog"></outline>
+      <outline text="MiniMachines" type="rss" xmlUrl="https://www.minimachines.net/feed" tier="2" kind="news" lang="fr"></outline>
+      <outline text="OpenWrt releases" type="rss" xmlUrl="https://github.com/openwrt/openwrt/releases.atom" tier="2" kind="release"></outline>
+      <outline text="Raspberry Pi News" type="rss" xmlUrl="https://www.raspberrypi.com/news/feed/" tier="2" kind="news"></outline>
+      <outline text="Semiconductor Engineering" type="rss" xmlUrl="https://semiengineering.com/feed/" tier="2" kind="news"></outline>
+      <outline text="ServeTheHome" type="rss" xmlUrl="https://www.servethehome.com/feed/" tier="2" kind="news"></outline>
+      <outline text="The Embedded Rustacean" type="rss" xmlUrl="https://www.theembeddedrustacean.com/feed" tier="2" kind="newsletter"></outline>
+      <outline text="Zeptobars" type="rss" xmlUrl="https://zeptobars.com/en/rss" tier="2" kind="blog"></outline>
+      <outline text="CNX Software" type="rss" xmlUrl="https://www.cnx-software.com/feed/" tier="3" kind="news"></outline>
+      <outline text="Hackaday" type="rss" xmlUrl="https://hackaday.com/blog/feed/" tier="3" kind="news"></outline>
+      <outline text="Hackster News" type="rss" xmlUrl="https://www.hackster.io/news.atom" tier="3" kind="news"></outline>
+    </outline>
+    <outline text="Sciences" section="sci">
+      <outline text="Asimov Press" type="rss" xmlUrl="https://www.asimov.press/feed" tier="1" kind="newsletter"></outline>
+      <outline text="Asterisk Magazine" type="rss" xmlUrl="https://asteriskmag.com/feed" tier="1" kind="news"></outline>
+      <outline text="Bon Pote" type="rss" xmlUrl="https://bonpote.com/feed/" tier="1" kind="blog" lang="fr"></outline>
+      <outline text="Carbon Brief" type="rss" xmlUrl="https://www.carbonbrief.org/feed/" tier="1" kind="news"></outline>
+      <outline text="CNRS Le Journal" type="rss" xmlUrl="https://lejournal.cnrs.fr/rss" tier="1" kind="news" lang="fr"></outline>
+      <outline text="Construction Physics" type="rss" xmlUrl="https://www.construction-physics.com/feed" tier="1" kind="newsletter"></outline>
+      <outline text="Data Colada" type="rss" xmlUrl="https://datacolada.org/feed" tier="1" kind="blog"></outline>
+      <outline text="Derek Lowe (In the Pipeline)" type="rss" xmlUrl="https://www.science.org/blogs/pipeline/feed" tier="1" kind="blog"></outline>
+      <outline text="Dynomight" type="rss" xmlUrl="https://dynomight.net/feed.xml" tier="1" kind="blog"></outline>
+      <outline text="Experimental History" type="rss" xmlUrl="https://www.experimental-history.com/feed" tier="1" kind="newsletter"></outline>
+      <outline text="Matt Strassler" type="rss" xmlUrl="https://profmattstrassler.com/feed/" tier="1" kind="blog"></outline>
+      <outline text="Our World in Data" type="rss" xmlUrl="https://ourworldindata.org/atom.xml" tier="1" kind="news"></outline>
+      <outline text="Quanta Magazine" type="rss" xmlUrl="https://www.quantamagazine.org/feed/" tier="1" kind="news"></outline>
+      <outline text="Scott Aaronson" type="rss" xmlUrl="https://scottaaronson.blog/?feed=rss2" tier="1" kind="blog"></outline>
+      <outline text="Sustainability by Numbers" type="rss" xmlUrl="https://www.sustainabilitybynumbers.com/feed" tier="1" kind="newsletter"></outline>
+      <outline text="Terence Tao" type="rss" xmlUrl="https://terrytao.wordpress.com/feed/" tier="1" kind="blog"></outline>
+      <outline text="Works in Progress" type="rss" xmlUrl="https://worksinprogress.co/rss.xml" tier="1" kind="newsletter"></outline>
+      <outline text="Andrew Gelman" type="rss" xmlUrl="https://statmodeling.stat.columbia.edu/feed/" tier="2" kind="blog"></outline>
+      <outline text="Astral Codex Ten" type="rss" xmlUrl="https://www.astralcodexten.com/feed" tier="2" kind="newsletter"></outline>
+      <outline text="Binaire" type="rss" xmlUrl="https://www.lemonde.fr/blog/binaire/feed/" tier="2" kind="blog" lang="fr"></outline>
+      <outline text="Centauri Dreams" type="rss" xmlUrl="https://www.centauri-dreams.org/feed/" tier="2" kind="blog"></outline>
+      <outline text="Gil Kalai" type="rss" xmlUrl="https://gilkalai.wordpress.com/feed" tier="2" kind="blog"></outline>
+      <outline text="Images des Mathématiques" type="rss" xmlUrl="https://images.math.cnrs.fr/feed/" tier="2" kind="news" lang="fr"></outline>
+      <outline text="Interstices (Inria)" type="rss" xmlUrl="https://interstices.info/feed/" tier="2" kind="news" lang="fr"></outline>
+      <outline text="John Baez" type="rss" xmlUrl="https://johncarlosbaez.wordpress.com/feed/" tier="2" kind="blog"></outline>
+      <outline text="John D. Cook" type="rss" xmlUrl="https://www.johndcook.com/blog/feed/" tier="2" kind="blog"></outline>
+      <outline text="Knowable Magazine" type="rss" xmlUrl="https://knowablemagazine.org/rss" tier="2" kind="news"></outline>
+      <outline text="Not Even Wrong" type="rss" xmlUrl="https://www.math.columbia.edu/~woit/wordpress/?feed=rss2" tier="2" kind="blog"></outline>
+      <outline text="Quantum Frontiers" type="rss" xmlUrl="https://quantumfrontiers.com/feed/" tier="2" kind="blog"></outline>
+      <outline text="RealClimate" type="rss" xmlUrl="https://www.realclimate.org/index.php/feed/" tier="2" kind="blog"></outline>
+      <outline text="Retraction Watch" type="rss" xmlUrl="https://retractionwatch.com/feed/" tier="2" kind="news"></outline>
+      <outline text="Science News (AAAS)" type="rss" xmlUrl="https://www.science.org/rss/news_current.xml" tier="2" kind="news"></outline>
+      <outline text="Slime Mold Time Mold" type="rss" xmlUrl="https://slimemoldtimemold.com/atom.xml" tier="2" kind="newsletter"></outline>
+      <outline text="The Climate Brink" type="rss" xmlUrl="https://www.theclimatebrink.com/feed" tier="2" kind="newsletter"></outline>
+      <outline text="The Conversation (technologie)" type="rss" xmlUrl="https://theconversation.com/fr/technologie/articles.atom" tier="2" kind="news" lang="fr"></outline>
+      <outline text="The Transmitter" type="rss" xmlUrl="https://www.thetransmitter.org/feed/" tier="2" kind="news"></outline>
+      <outline text="Ça se passe là-haut" type="rss" xmlUrl="https://www.ca-se-passe-la-haut.fr/feeds/posts/default" tier="2" kind="blog" lang="fr"></outline>
+      <outline text="Nature" type="rss" xmlUrl="https://www.nature.com/nature.rss" tier="3" kind="news"></outline>
+      <outline text="Nautilus" type="rss" xmlUrl="https://nautil.us/feed/" tier="3" kind="news"></outline>
+      <outline text="Physics World" type="rss" xmlUrl="https://physicsworld.com/feed/" tier="3" kind="news"></outline>
+      <outline text="Science News" type="rss" xmlUrl="https://www.sciencenews.org/feed" tier="3" kind="news"></outline>
+    </outline>
+    <outline text="Open source" section="oss">
+      <outline text="Framablog" type="rss" xmlUrl="https://framablog.org/feed/" tier="1" kind="blog" lang="fr"></outline>
+      <outline text="selfh.st" type="rss" xmlUrl="https://selfh.st/rss/" tier="1" kind="newsletter"></outline>
+      <outline text="Argo CD releases" type="rss" xmlUrl="https://github.com/argoproj/argo-cd/releases.atom" tier="2" kind="release"></outline>
+      <outline text="Carl Chenet" type="rss" xmlUrl="https://carlchenet.com/feed/" tier="2" kind="blog" lang="fr"></outline>
+      <outline text="Ceph releases" type="rss" xmlUrl="https://github.com/ceph/ceph/tags.atom" tier="2" kind="release"></outline>
+      <outline text="Cilium releases" type="rss" xmlUrl="https://github.com/cilium/cilium/releases.atom" tier="2" kind="release"></outline>
+      <outline text="Console.dev" type="rss" xmlUrl="https://console.dev/reviews/feed.xml" tier="2" kind="newsletter"></outline>
+      <outline text="containerd releases" type="rss" xmlUrl="https://github.com/containerd/containerd/releases.atom" tier="2" kind="release"></outline>
+      <outline text="CoreDNS releases" type="rss" xmlUrl="https://github.com/coredns/coredns/releases.atom" tier="2" kind="release"></outline>
+      <outline text="Flux releases" type="rss" xmlUrl="https://github.com/fluxcd/flux2/releases.atom" tier="2" kind="release"></outline>
+      <outline text="Forgejo" type="rss" xmlUrl="https://forgejo.org/rss.xml" tier="2" kind="news"></outline>
+      <outline text="Garage (Deuxfleurs)" type="rss" xmlUrl="https://garagehq.deuxfleurs.fr/rss.xml" tier="2" kind="release" lang="fr"></outline>
+      <outline text="Git Rev News" type="rss" xmlUrl="https://git.github.io/feed.xml" tier="2" kind="newsletter"></outline>
+      <outline text="Go releases" type="rss" xmlUrl="https://github.com/golang/go/tags.atom" tier="2" kind="release"></outline>
+      <outline text="Grafana releases" type="rss" xmlUrl="https://github.com/grafana/grafana/releases.atom" tier="2" kind="release"></outline>
+      <outline text="Helm releases" type="rss" xmlUrl="https://github.com/helm/helm/releases.atom" tier="2" kind="release"></outline>
+      <outline text="Home Assistant" type="rss" xmlUrl="https://www.home-assistant.io/atom.xml" tier="2" kind="news"></outline>
+      <outline text="k3s releases" type="rss" xmlUrl="https://github.com/k3s-io/k3s/releases.atom" tier="2" kind="release"></outline>
+      <outline text="Kubernetes releases" type="rss" xmlUrl="https://github.com/kubernetes/kubernetes/releases.atom" tier="2" kind="release"></outline>
+      <outline text="Ladybird" type="rss" xmlUrl="https://ladybird.org/posts.rss" tier="2" kind="blog"></outline>
+      <outline text="Let&#39;s Encrypt" type="rss" xmlUrl="https://letsencrypt.org/feed.xml" tier="2" kind="news"></outline>
+      <outline text="Matrix.org" type="rss" xmlUrl="https://matrix.org/blog/feed/" tier="2" kind="news"></outline>
+      <outline text="NLnet news" type="rss" xmlUrl="https://nlnet.nl/feed.atom" tier="2" kind="news"></outline>
+      <outline text="Ollama releases" type="rss" xmlUrl="https://github.com/ollama/ollama/releases.atom" tier="2" kind="release"></outline>
+      <outline text="OpenTofu releases" type="rss" xmlUrl="https://github.com/opentofu/opentofu/releases.atom" tier="2" kind="release"></outline>
+      <outline text="postmarketOS" type="rss" xmlUrl="https://postmarketos.org/blog/feed.atom" tier="2" kind="news"></outline>
+      <outline text="Prometheus releases" type="rss" xmlUrl="https://github.com/prometheus/prometheus/releases.atom" tier="2" kind="release"></outline>
+      <outline text="Rust releases" type="rss" xmlUrl="https://github.com/rust-lang/rust/releases.atom" tier="2" kind="release"></outline>
+      <outline text="Servo" type="rss" xmlUrl="https://servo.org/blog/feed.xml" tier="2" kind="blog"></outline>
+      <outline text="Software Freedom Conservancy" type="rss" xmlUrl="https://sfconservancy.org/feeds/blog/" tier="2" kind="news"></outline>
+      <outline text="Talos releases" type="rss" xmlUrl="https://github.com/siderolabs/talos/releases.atom" tier="2" kind="release"></outline>
+      <outline text="Terminal Trove (new)" type="rss" xmlUrl="https://terminaltrove.com/new.xml" tier="2" kind="news"></outline>
+      <outline text="This Week in GNOME" type="rss" xmlUrl="https://thisweek.gnome.org/index.xml" tier="2" kind="news"></outline>
+      <outline text="This Week in Plasma" type="rss" xmlUrl="https://blogs.kde.org/categories/this-week-in-plasma/index.xml" tier="2" kind="news"></outline>
+      <outline text="VictoriaMetrics releases" type="rss" xmlUrl="https://github.com/VictoriaMetrics/VictoriaMetrics/releases.atom" tier="2" kind="release"></outline>
+      <outline text="GitHub Blog (open source)" type="rss" xmlUrl="https://github.blog/open-source/feed/" tier="3" kind="blog"></outline>
+      <outline text="Journal du hacker" type="rss" xmlUrl="https://www.journalduhacker.net/rss" tier="3" kind="news" lang="fr"></outline>
+      <outline text="Korben" type="rss" xmlUrl="https://korben.info/feed" tier="3" kind="blog" lang="fr"></outline>
+      <outline text="Open Source Initiative" type="rss" xmlUrl="https://opensource.org/feed" tier="3" kind="news"></outline>
+      <outline text="Sebsauvage (liens)" type="rss" xmlUrl="https://sebsauvage.net/links/?do=rss" tier="3" kind="blog" lang="fr"></outline>
+    </outline>
+  </body>
+</opml>

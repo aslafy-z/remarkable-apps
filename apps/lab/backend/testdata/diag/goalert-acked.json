@@ -1,0 +1,14 @@
+{
+ "kind": "goalert",
+ "input": {
+  "alertID": 413,
+  "status": "StatusAcknowledged",
+  "summary": "TargetDown",
+  "createdAt": "2026-12-01T10:00:00Z",
+  "state": {
+   "stepNumber": 0,
+   "repeatCount": 0
+  }
+ },
+ "want": "Acquittée, ouverte depuis 3 j 0 h, étape 1 d'escalade"
+}

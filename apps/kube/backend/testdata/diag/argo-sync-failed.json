@@ -1,0 +1,27 @@
+{
+ "resource": "applications",
+ "object": {
+  "kind": "Application",
+  "metadata": {
+   "name": "n8n",
+   "namespace": "argo-system"
+  },
+  "status": {
+   "sync": {
+    "status": "OutOfSync"
+   },
+   "health": {
+    "status": "Healthy"
+   },
+   "operationState": {
+    "phase": "Failed",
+    "message": "one or more objects failed to apply, reason: admission webhook denied",
+    "finishedAt": "2026-12-04T08:05:00Z"
+   }
+  }
+ },
+ "want": "Sync échoué à 09:05 : one or more objects failed to apply, reason: admission webhook denied",
+ "events": [],
+ "log": "",
+ "status": ""
+}

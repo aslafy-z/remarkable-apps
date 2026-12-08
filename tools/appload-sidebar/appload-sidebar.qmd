@@ -1,0 +1,11 @@
+; Exposes AppLoad's application list as `appLibrary` on the AppLoad view, so
+; the home screen patch (appload-home.qmd) shares the list with the launcher,
+; including after a "Reload" there.
+; Requires the appload and qt-resource-rebuilder xovi extensions.
+
+AFFECT /appload/qml/appload.qml
+    TRAVERSE Rectangle
+        LOCATE BEFORE ALL
+        INSERT { property alias appLibrary: library }
+    END TRAVERSE
+END AFFECT

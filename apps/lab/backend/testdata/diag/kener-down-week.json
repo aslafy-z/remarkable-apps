@@ -1,0 +1,59 @@
+{
+ "kind": "kener",
+ "input": {
+  "name": "Automation",
+  "currentStatus": "DOWN",
+  "uptimeData": [
+   {
+    "ts": 1795824000,
+    "countOfUp": 0,
+    "countOfDown": 1440,
+    "countOfDegraded": 0,
+    "countOfMaintenance": 0
+   },
+   {
+    "ts": 1795910400,
+    "countOfUp": 0,
+    "countOfDown": 1440,
+    "countOfDegraded": 0,
+    "countOfMaintenance": 0
+   },
+   {
+    "ts": 1795996800,
+    "countOfUp": 0,
+    "countOfDown": 1440,
+    "countOfDegraded": 0,
+    "countOfMaintenance": 0
+   },
+   {
+    "ts": 1796083200,
+    "countOfUp": 0,
+    "countOfDown": 1440,
+    "countOfDegraded": 0,
+    "countOfMaintenance": 0
+   },
+   {
+    "ts": 1796169600,
+    "countOfUp": 0,
+    "countOfDown": 1440,
+    "countOfDegraded": 0,
+    "countOfMaintenance": 0
+   },
+   {
+    "ts": 1796256000,
+    "countOfUp": 0,
+    "countOfDown": 1440,
+    "countOfDegraded": 0,
+    "countOfMaintenance": 0
+   },
+   {
+    "ts": 1796342400,
+    "countOfUp": 0,
+    "countOfDown": 1440,
+    "countOfDegraded": 0,
+    "countOfMaintenance": 0
+   }
+  ]
+ },
+ "want": "En panne depuis plus de 7 jours, aucune minute en service"
+}

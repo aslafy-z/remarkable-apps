@@ -1,0 +1,8 @@
+<RCC>
+    <qresource>
+        <file>ui/main.qml</file>
+        <file>ui/DrawingCanvas.qml</file>
+        <file>ui/ResultPanel.qml</file>
+        <file>ui/BarButton.qml</file>
+    </qresource>
+</RCC>

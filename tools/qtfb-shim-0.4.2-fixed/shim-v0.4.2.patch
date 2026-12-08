@@ -1,0 +1,33 @@
+diff --git a/shim/src/input-shim.cpp b/shim/src/input-shim.cpp
+index 3e46e33..d3b5d6d 100644
+--- a/shim/src/input-shim.cpp
++++ b/shim/src/input-shim.cpp
+@@ -117,6 +117,12 @@ static void pollInputUpdates() {
+             // Did we get a packet?
+             char state_a;
+ 
++            // Apps that only read the touchscreen get pen contacts as finger touches.
++            static const bool penAsTouch = getenv("QTFB_SHIM_PEN_AS_TOUCH") != NULL && strcmp(getenv("QTFB_SHIM_PEN_AS_TOUCH"), "0") != 0;
++            if(penAsTouch && (message.userInput.inputType & 0xF0) == INPUT_PEN_PRESS) {
++                message.userInput.inputType -= INPUT_PEN_PRESS - INPUT_TOUCH_PRESS;
++            }
++
+             int xTranslate, yTranslate, dTranslate;
+             switch(shimInputType) {
+                 case SHIM_INPUT_RM1:
+@@ -179,6 +185,7 @@ static void pollInputUpdates() {
+                     state_a = 1;
+                     pushToAll(QUEUE_TOUCH, evt(EV_ABS, ABS_MT_SLOT, 1));
+                     pushToAll(QUEUE_TOUCH, evt(EV_ABS, ABS_MT_TRACKING_ID, 50));
++                    pushToAll(QUEUE_TOUCH, evt(EV_ABS, ABS_MT_PRESSURE, 100));
+                     goto sendpos;
+                 case INPUT_TOUCH_RELEASE:
+                     state_a = 0;
+@@ -419,6 +426,7 @@ int inputShimIoctl(int fd, unsigned long request, char *ptr, int (*realIoctl)(in
+             unsigned long *bits = (unsigned long*) ptr;
+             SETBIT(EV_ABS, bits);
+             SETBIT(EV_REL, bits);
++            SETBIT(EV_KEY, bits);
+         }
+ 
+         if (cmdDir == _IOC_READ && cmdType == 'E' && cmdNr == (0x20 + EV_ABS)) {

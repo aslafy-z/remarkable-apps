@@ -1,0 +1,35 @@
+{
+ "resource": "pods",
+ "status": "Terminating",
+ "object": {
+  "kind": "Pod",
+  "metadata": {
+   "name": "web-1",
+   "namespace": "media",
+   "deletionTimestamp": "2026-12-04T09:30:00Z",
+   "finalizers": [
+    "kubernetes.io/pvc-protection"
+   ]
+  },
+  "spec": {
+   "nodeName": "orion",
+   "containers": [
+    {
+     "name": "app",
+     "image": "ghcr.io/acme/web:1.2",
+     "resources": {
+      "limits": {
+       "memory": "256Mi"
+      }
+     }
+    }
+   ]
+  },
+  "status": {
+   "phase": "Running"
+  }
+ },
+ "want": "Suppression bloquée depuis 30 min, finalizers : kubernetes.io/pvc-protection",
+ "events": [],
+ "log": ""
+}

@@ -1,0 +1,66 @@
+{"titre":"Le gué des lavandières","texte":"Un ruisseau large et peu profond coule sous un pont de pierre bossu. Des draps oubliés sèchent sur une corde que personne ne vient décrocher.","sorties":{"n":"Une route blanche monte vers trois moulins immobiles.","e":"Des pas mouillés filent vers un verger clos.","o":"Le bruit d'un atelier de tonnelier, quelque part derrière les saules."},"lore":"Ici, l'eau rend chaque nuit ce qu'on lui a confié la veille."}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" data-titre="Le gué des lavandières">
+<g id="d-horizon" data-desc="Des collines basses ferment l'horizon, douces comme des dos de bêtes endormies.">
+<path d="M0 470 C90 448 170 452 250 464 C330 476 380 440 470 436 C560 432 610 462 700 458 C790 454 880 430 1000 446" stroke="#000" stroke-width="2" fill="none"/>
+<path d="M120 455 C150 430 190 428 220 452" stroke="#000" stroke-width="1" fill="none"/>
+<path d="M760 452 C790 424 840 420 870 440" stroke="#000" stroke-width="1" fill="none"/>
+</g>
+<g id="d-sortie-n" data-desc="Une route blanche serpente jusqu'aux collines.">
+<path d="M478 436 C470 452 456 470 476 494" stroke="#000" stroke-width="2" fill="none"/>
+<path d="M496 436 C494 456 506 474 548 496" stroke="#000" stroke-width="2" fill="none"/>
+<path d="M556 404 L556 436 M548 412 L564 412 M552 404 L560 420 M560 404 L552 420" stroke="#000" stroke-width="1" fill="none"/>
+<path d="M598 410 L598 438 M590 416 L606 416 M594 408 L602 424 M602 408 L594 424" stroke="#000" stroke-width="1" fill="none"/>
+</g>
+<g id="d-ruisseau" data-desc="Le ruisseau est si clair qu'on voit les galets ronds du fond, tous tournés dans le même sens.">
+<path d="M0 640 C120 610 230 628 330 616 C420 606 470 592 560 600 C680 610 760 630 1000 610" stroke="#000" stroke-width="3" fill="none"/>
+<path d="M0 760 C140 744 260 768 380 752 C500 736 600 748 720 760 C820 770 900 752 1000 748" stroke="#000" stroke-width="3" fill="none"/>
+<path d="M60 680 C90 676 120 684 150 680 M240 700 C280 694 320 704 350 698 M640 690 C680 684 720 694 760 688 M820 720 C850 716 880 722 910 718" stroke="#000" stroke-width="1" fill="none"/>
+<path d="M120 728 C140 724 160 730 180 726 M470 722 C500 716 530 726 560 720 M690 734 C710 730 730 736 750 732" stroke="#000" stroke-width="1" fill="none"/>
+</g>
+<g id="o-pont" data-nom="Le pont bossu" data-desc="Un pont d'une seule arche, si bombé qu'on ne voit pas l'autre rive avant d'être au sommet.">
+<path d="M300 612 C330 520 470 500 520 500 C570 500 700 520 730 612" stroke="#000" stroke-width="3" fill="none"/>
+<path d="M300 612 L300 660 M730 612 L730 660" stroke="#000" stroke-width="3" fill="none"/>
+<path d="M360 660 C380 600 450 574 515 574 C580 574 650 600 670 660" stroke="#000" stroke-width="3" fill="none"/>
+<path d="M330 560 C380 512 470 494 520 494 C570 494 660 512 702 560" stroke="#000" stroke-width="2" fill="none"/>
+<path d="M398 600 L412 612 M440 584 L446 600 M492 576 L494 592 M546 576 L544 592 M596 584 L590 600 M636 600 L622 612" stroke="#000" stroke-width="2" fill="none"/>
+<path d="M372 640 L384 628 M380 650 L394 636 M640 636 L652 648 M648 626 L660 638" stroke="#000" stroke-width="1" fill="none"/>
+<path d="M380 672 C420 666 460 676 500 670 M540 670 C580 664 620 674 650 668" stroke="#000" stroke-width="1" fill="none"/>
+</g>
+<g id="o-saule" data-nom="Le vieux saule" data-desc="Ses branches trempent dans l'eau comme des doigts qui cherchent quelque chose au fond.">
+<path d="M140 620 C146 560 132 500 150 440 M170 620 C168 560 184 500 172 440" stroke="#000" stroke-width="3" fill="none"/>
+<path d="M150 440 C110 400 60 410 40 450 M160 436 C160 380 200 350 240 362 M172 440 C220 410 270 430 286 470" stroke="#000" stroke-width="2" fill="none"/>
+<path d="M44 450 C40 500 52 560 60 620 M80 420 C76 480 90 540 92 610 M120 400 C112 470 118 540 112 600 M200 370 C206 440 196 520 210 600 M240 366 C252 430 246 500 262 580 M282 466 C290 510 284 560 296 610" stroke="#000" stroke-width="1" fill="none"/>
+<path d="M150 520 L162 512 M152 540 L164 532 M152 560 L166 552" stroke="#000" stroke-width="1" fill="none"/>
+</g>
+<g id="o-draps" data-nom="Les draps oubliés" data-desc="Trois draps blancs sèchent sur une corde ; l'un d'eux porte la forme d'un corps qui n'y est plus.">
+<path d="M770 470 L776 600 M950 476 L944 600" stroke="#000" stroke-width="3" fill="none"/>
+<path d="M772 486 C830 506 890 506 948 490" stroke="#000" stroke-width="1" fill="none"/>
+<path d="M786 490 L782 560 C796 566 808 562 820 568 L824 498" stroke="#000" stroke-width="2" fill="none"/>
+<path d="M838 500 L834 584 C852 590 870 584 886 592 L888 502" stroke="#000" stroke-width="2" fill="none"/>
+<path d="M902 500 L900 556 C912 560 924 556 934 562 L936 494" stroke="#000" stroke-width="2" fill="none"/>
+<path d="M852 520 C860 530 866 546 860 566 M870 522 C864 534 862 548 868 570" stroke="#000" stroke-width="1" fill="none"/>
+</g>
+<g id="o-panier" data-nom="Le panier de linge" data-desc="Un panier d'osier posé sur une pierre plate, plein de linge encore tiède.">
+<path d="M560 840 C560 900 600 920 660 920 C720 920 760 900 760 840" stroke="#000" stroke-width="3" fill="none"/>
+<path d="M550 840 C600 826 720 826 770 840 C720 852 600 852 550 840" stroke="#000" stroke-width="2" fill="none"/>
+<path d="M600 800 C620 770 700 770 720 800" stroke="#000" stroke-width="2" fill="none"/>
+<path d="M580 860 C640 872 700 872 750 860 M576 884 C640 898 700 898 748 884 M594 904 C640 914 690 914 728 904" stroke="#000" stroke-width="1" fill="none"/>
+<path d="M600 852 L606 912 M640 856 L642 918 M680 856 L680 918 M720 852 L716 912" stroke="#000" stroke-width="1" fill="none"/>
+<path d="M590 834 C610 818 640 816 660 830 C680 816 712 818 728 832" stroke="#000" stroke-width="1" fill="none"/>
+<path d="M500 930 C560 944 760 944 820 926" stroke="#000" stroke-width="2" fill="none"/>
+</g>
+<g id="d-rive" data-desc="Une rive d'herbe rase où des galets plats attendent qu'on s'agenouille.">
+<path d="M0 820 C80 800 200 812 300 830 C380 844 440 836 520 824" stroke="#000" stroke-width="2" fill="none"/>
+<path d="M60 860 C80 850 110 852 120 864 C100 872 76 872 60 860 M200 880 C226 868 258 872 266 886 C240 894 214 892 200 880" stroke="#000" stroke-width="2" fill="none"/>
+<path d="M30 900 L36 884 M44 904 L52 886 M330 870 L334 852 M344 874 L352 856 M880 860 L884 842 M894 864 L902 846" stroke="#000" stroke-width="1" fill="none"/>
+</g>
+<g id="d-sortie-e" data-desc="Des pas mouillés s'éloignent sur la rive vers la droite.">
+<path d="M840 800 C880 796 940 792 1000 790 M846 830 C890 826 950 824 1000 824" stroke="#000" stroke-width="2" fill="none"/>
+<ellipse cx="900" cy="810" rx="8" ry="4" fill="#000"/>
+<ellipse cx="950" cy="806" rx="8" ry="4" fill="#000"/>
+</g>
+<g id="d-sortie-o" data-desc="Un sentier entre les roseaux file vers la gauche.">
+<path d="M0 560 C40 566 70 576 100 590 M0 592 C30 596 60 604 84 618" stroke="#000" stroke-width="2" fill="none"/>
+<path d="M20 540 C24 520 22 500 28 486 M34 544 C40 522 44 506 40 490" stroke="#000" stroke-width="1" fill="none"/>
+</g>
+</svg>

@@ -1,0 +1,14 @@
+<RCC>
+    <qresource>
+        <file>ui/main.qml</file>
+        <file>ui/StoryList.qml</file>
+        <file>ui/Reader.qml</file>
+        <file>ui/HnButton.qml</file>
+        <file>ui/RailButton.qml</file>
+        <file>ui/Rail.qml</file>
+        <file>ui/FeedPicker.qml</file>
+        <file>ui/TapArea.qml</file>
+        <file>ui/ShareView.qml</file>
+        <file>ui/qrcode.js</file>
+    </qresource>
+</RCC>

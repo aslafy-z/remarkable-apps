@@ -1,0 +1,8 @@
+{
+    "name": "GitHub",
+    "id": "github",
+    "entry": "/ui/main.qml",
+    "loadsBackend": true,
+    "supportsScaling": true,
+    "canHaveMultipleFrontends": false
+}

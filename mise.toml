@@ -1,0 +1,4 @@
+# Shared settings for every app: mise loads this file when a task runs from
+# apps/<name>, so scripts find the device helpers in tools/.
+[env]
+RM_TOOLS = "{{config_root}}/tools"

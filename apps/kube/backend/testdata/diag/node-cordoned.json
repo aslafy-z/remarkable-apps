@@ -1,0 +1,24 @@
+{
+ "resource": "nodes",
+ "status": "Ready,SchedulingDisabled",
+ "object": {
+  "kind": "Node",
+  "metadata": {
+   "name": "vega"
+  },
+  "spec": {
+   "unschedulable": true
+  },
+  "status": {
+   "conditions": [
+    {
+     "type": "Ready",
+     "status": "True"
+    }
+   ]
+  }
+ },
+ "want": "Cordonné (SchedulingDisabled)",
+ "events": [],
+ "log": ""
+}

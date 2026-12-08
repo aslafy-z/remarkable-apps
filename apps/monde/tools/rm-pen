@@ -1,0 +1,45 @@
+#!/usr/bin/env bash
+# Draws one pen stroke on the reMarkable 2 through the digitizer
+# (/dev/input/event1), in screen pixels: rm-pen X1 Y1 X2 Y2 [X3 Y3 ...].
+# Events are streamed with real timing (hover, contact, ~60 points per
+# second, lift), so Qt sees a stylus like a hand-held one. Test helper for
+# the pen paths of AppLoad apps; needs the screen lock (rm-lock).
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+(( $# >= 4 && $# % 2 == 0 )) || { sed -n '2,6p' "$0"; exit 2; }
+"${RM_TOOLS:-$(cd "$(dirname "$0")/../../.." && pwd)/tools}/rm-lock" renew
+python3 -u - "$@" <<'PY' | ssh -o BatchMode=yes "$host" 'cat > /dev/input/event1'
+import struct, sys, time
+a = list(map(int, sys.argv[1:]))
+pts = list(zip(a[0::2], a[1::2]))
+W, H, MAXX, MAXY = 1404, 1872, 20966, 15725
+ev = lambda t, c, v: struct.pack("<IIHHi", 0, 0, t, c, v)
+def raw(x, y):
+    # The digitizer is rotated: raw X runs bottom to top, raw Y left to right.
+    return MAXX - int(y * MAXX / H), int(x * MAXY / W)
+def emit(b):
+    sys.stdout.buffer.write(b); sys.stdout.buffer.flush()
+def pos(x, y, extra=b""):
+    rx, ry = raw(x, y)
+    return ev(3, 0, rx) + ev(3, 1, ry) + extra + ev(0, 0, 0)
+# Densify to about 6 px per step.
+path = [pts[0]]
+for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+    n = max(1, int(max(abs(x1 - x0), abs(y1 - y0)) / 6))
+    path += [(x0 + (x1 - x0) * i / n, y0 + (y1 - y0) * i / n) for i in range(1, n + 1)]
+x, y = path[0]
+emit(ev(1, 0x140, 1) + pos(x, y, ev(3, 0x19, 40)))          # hover in
+time.sleep(0.15)
+emit(pos(x, y, ev(3, 0x19, 0)))
+time.sleep(0.05)
+emit(ev(1, 0x14a, 1) + pos(x, y, ev(3, 0x18, 2200)))        # contact
+for x, y in path[1:]:
+    time.sleep(0.016)
+    emit(pos(x, y, ev(3, 0x18, 2200)))
+time.sleep(0.05)
+emit(ev(1, 0x14a, 0) + pos(x, y, ev(3, 0x18, 0)))           # lift
+time.sleep(0.1)
+emit(pos(x, y, ev(3, 0x19, 40)))
+time.sleep(0.1)
+emit(ev(1, 0x140, 0) + ev(0, 0, 0))                          # out of range
+PY

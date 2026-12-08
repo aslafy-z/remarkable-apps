@@ -1,0 +1,35 @@
+<RCC>
+    <qresource>
+        <file>ui/main.qml</file>
+        <file>ui/Home.qml</file>
+        <file>ui/Search.qml</file>
+        <file>ui/SearchPen.qml</file>
+        <file>ui/Results.qml</file>
+        <file>ui/ObjectView.qml</file>
+        <file>ui/Logs.qml</file>
+        <file>ui/Events.qml</file>
+        <file>ui/Explain.qml</file>
+        <file>ui/Confirm.qml</file>
+        <file>ui/Machine.qml</file>
+        <file>ui/Upgrade.qml</file>
+        <file>ui/Etcd.qml</file>
+        <file>ui/Sites.qml</file>
+        <file>ui/Header.qml</file>
+        <file>ui/Page.qml</file>
+        <file>ui/Status.qml</file>
+        <file>ui/Label.qml</file>
+        <file>ui/Rail.qml</file>
+        <file>ui/RailButton.qml</file>
+        <file>ui/TapArea.qml</file>
+        <file>ui/SwipeArea.qml</file>
+        <file>ui/ShapeIcon.qml</file>
+        <file>ui/Hatch.qml</file>
+        <file>ui/Chip.qml</file>
+        <file>ui/Tile.qml</file>
+        <file>ui/EventRow.qml</file>
+        <file>ui/Keyboard.qml</file>
+        <file>ui/Key.qml</file>
+        <file>ui/ItemRow.qml</file>
+        <file>ui/DrawingCanvas.qml</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,48 @@
+[tasks.test]
+description = "Lint the QML and run the logic and UI tests"
+env = { QT_QPA_PLATFORM = "offscreen", QML_XHR_ALLOW_FILE_READ = "1" }
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+bins="$(qmake6 -query QT_INSTALL_BINS)"
+# The screenshot tests write here.
+mkdir -p shots
+"$bins/qmllint" ui/*.qml
+"$bins/qmltestrunner" -input tests
+"""
+
+[tasks.shots]
+description = "Render the views at the tablet resolution into shots/"
+env = { QT_QPA_PLATFORM = "offscreen", QT_QUICK_BACKEND = "software", QML_XHR_ALLOW_FILE_READ = "1", HUBLOT_SHOTS = "shots" }
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p shots
+"$(qmake6 -query QT_INSTALL_BINS)/qmltestrunner" -input tests/tst_app.qml
+"""
+
+[tasks.fetch]
+description = "Download the source data into a new data-src/<timestamp> directory"
+run = "scripts/fetch.sh"
+
+[tasks.data]
+description = "Build ui/data from a downloaded directory: mise run data -- data-src/<timestamp>"
+run = "python3 -I scripts/prepare.py"
+
+[tasks.build]
+description = "Build the AppLoad application directory in build/hublot"
+run = "scripts/build.sh"
+
+[tasks.deploy]
+description = "Install the app on the tablet (RM_HOST, RESTART=1 to restart the UI)"
+depends = ["build"]
+run = "scripts/deploy.sh"
+
+[tasks.logs]
+description = "Follow the AppLoad and QML logs of the tablet"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+ssh "$host" journalctl -u xochitl -f -n 200 | grep --line-buffered -iE 'hublot|appload|qml'
+"""

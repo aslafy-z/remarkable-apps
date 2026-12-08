@@ -1,0 +1,19 @@
+<RCC>
+    <qresource>
+        <file>ui/Main.qml</file>
+        <file>ui/Card.qml</file>
+        <file>ui/Pip.qml</file>
+        <file>ui/Rail.qml</file>
+        <file>ui/RailButton.qml</file>
+        <file>ui/TapArea.qml</file>
+        <file>ui/EdgeClose.qml</file>
+        <file>ui/Engine.js</file>
+        <file>ui/Solver.js</file>
+        <file>ui/Layout.js</file>
+        <file>ui/Deals.js</file>
+        <file>ui/suits/spade.svg</file>
+        <file>ui/suits/heart.svg</file>
+        <file>ui/suits/club.svg</file>
+        <file>ui/suits/diamond.svg</file>
+    </qresource>
+</RCC>

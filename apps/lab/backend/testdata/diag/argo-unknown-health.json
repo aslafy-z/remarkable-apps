@@ -1,0 +1,21 @@
+{
+ "kind": "argocd",
+ "input": {
+  "metadata": {
+   "name": "n8n",
+   "namespace": "argo-system"
+  },
+  "spec": {},
+  "status": {
+   "sync": {
+    "status": "Synced"
+   },
+   "health": {
+    "status": "Unknown",
+    "message": ""
+   },
+   "resources": []
+  }
+ },
+ "want": "Unknown"
+}

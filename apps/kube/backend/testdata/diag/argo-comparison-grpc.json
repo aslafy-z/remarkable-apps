@@ -1,0 +1,28 @@
+{
+ "resource": "applications",
+ "status": "",
+ "events": [],
+ "log": "",
+ "object": {
+  "kind": "Application",
+  "metadata": {
+   "name": "coredns-south",
+   "namespace": "argo-system"
+  },
+  "status": {
+   "sync": {
+    "status": "Unknown"
+   },
+   "health": {
+    "status": "Healthy"
+   },
+   "conditions": [
+    {
+     "type": "ComparisonError",
+     "message": "Failed to load target state: failed to generate manifest for source 1 of 1: rpc error: code = Unknown desc = failed to resolve revision \"sha256:953d97b0ef27a8ac7b2c7ecb9bbe3b68a2ac253195814f8f64d006446667a211\": not found"
+    }
+   ]
+  }
+ },
+ "want": "ComparisonError : failed to resolve revision \"sha256:…\": not found"
+}

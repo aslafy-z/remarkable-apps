@@ -1,0 +1,346 @@
+ok	50	2026-12-01	infra	1	blog	Kubernetes Blog	https://kubernetes.io/feed.xml	
+ok	10	2026-11-22	infra	1	newsletter	Last Week in Kubernetes Development	https://lwkd.info/feed.xml	
+ok	54	2026-12-02	infra	1	blog	Ivan Velichko (iximiuz)	https://labs.iximiuz.com/feed.atom	
+ok	20	2026-10-08	infra	1	blog	Charity Majors	https://charity.wtf/feed/	
+ok	20	2026-12-03	infra	1	blog	Cloudflare Blog	https://blog.cloudflare.com/rss/	
+ok	40	2026-11-23	infra	1	blog	Fly.io Blog	https://fly.io/feed.xml	
+ok	15	2026-12-03	infra	2	blog	Tailscale Blog	https://tailscale.com/blog/index.xml	
+ok	10	2026-11-30	infra	2	blog	Netflix TechBlog	https://netflixtechblog.com/feed	
+ok	5	2026-11-30	infra	1	newsletter	SRE Weekly	https://sreweekly.com/feed/	
+ok	10	2026-12-03	infra	3	blog	Grafana Labs Blog	https://grafana.com/blog/index.xml	
+ok	1		infra	1	blog	Marc Brooker	https://brooker.co.za/blog/rss.xml	
+ok	10	2026-11-19	infra	1	blog	Lorin Hochstein (Surfing Complexity)	https://surfingcomplexity.blog/atom.xml	
+ok	10	2026-11-05	infra	2	blog	Dropbox Tech	https://dropbox.tech/feed	
+ok	8	2026-07-14	infra	2	blog	Slack Engineering	https://slack.engineering/feed/	
+ok	10	2026-12-02	infra	2	blog	GitHub Engineering	https://github.blog/engineering/feed/	
+ok	9	2026-12-02	infra	2	blog	Meta Engineering	https://engineering.fb.com/feed/	
+ok	20	2026-11-27	infra	1	blog	Jeff Geerling	https://www.jeffgeerling.com/blog.xml	
+ok	6	2026-12-03	hard	2	news	ServeTheHome	https://www.servethehome.com/feed/	
+ok	20	2026-12-02	infra	2	news	Proxmox announcements	https://forum.proxmox.com/forums/announcements.7/index.rss	
+ok	10	2026-12-01	infra	1	blog	Xe Iaso	https://xeiaso.net/blog.rss	
+ok	1024	2026-12-03	infra	1	blog	Ivan Pepelnjak (ipSpace)	https://blog.ipspace.net/atom.xml	
+ok	30	2026-12-03	infra	2	blog	APNIC Blog	https://blog.apnic.net/feed/	
+ok	15	2026-12-03	infra	2	blog	RIPE Labs	https://labs.ripe.net/atom.xml	
+ok	10	2026-11-09	infra	2	blog	Argo Project Blog	https://blog.argoproj.io/feed	
+ok	50	2026-10-26	infra	2	blog	Flux Blog	https://fluxcd.io/blog/index.xml	
+ok	20	2026-11-23	infra	2	blog	Cilium Blog	https://cilium.io/blog/rss.xml	
+ok	50	2026-11-24	infra	2	blog	Sidero Labs (Talos)	https://www.siderolabs.com/feed	
+ok	1		infra	2	blog	Ceph Blog	https://ceph.io/en/news/blog/feed.xml	
+ok	30	2026-12-03	infra	2	blog	Planet PostgreSQL	https://planet.postgresql.org/rss20.xml	
+ok	25	2026-11-24	infra	1	blog	Murat Demirbas (Metadata)	https://muratbuffalo.blogspot.com/feeds/posts/default	
+ok	12	2026-12-01	infra	1	blog	Aphyr (Jepsen)	https://aphyr.com/posts.atom	
+ok	1		infra	1	blog	Phil Eaton	https://notes.eatonphil.com/rss.xml	
+ok	55	2026-11-06	infra	1	blog	Mitchell Hashimoto	https://mitchellh.com/feed.xml	
+ok	244	2026-12-03	infra	2	blog	VictoriaMetrics Blog	https://victoriametrics.com/index.xml	
+ok	10	2026-10-07	infra	1	blog	Martin Kleppmann	https://feeds.feedburner.com/martinkl?format=xml	
+ok	15	2026-12-03	linux	1	news	LWN.net	https://lwn.net/headlines/rss	
+ok	10	2026-02-06	linux	1	blog	Brendan Gregg	https://www.brendangregg.com/blog/rss.xml	
+ok	20	2026-09-27	linux	1	blog	Julia Evans	https://jvns.ca/atom.xml	
+ok	1	2026-05-09	linux	2	blog	Chris Siebenmann (Wandering Thoughts)	https://utcc.utoronto.ca/~cks/space/blog/?atom	
+ok	10	2026-11-18	linux	1	blog	Daniel Stenberg	https://daniel.haxx.se/blog/feed/	
+ok	10	2026-10-21	linux	2	news	Arch Linux news	https://archlinux.org/feeds/news/	
+ok	25	2026-12-03	linux	3	news	NixOS announcements	https://discourse.nixos.org/c/announcements/8.rss	
+ok	32	2026-11-23	linux	1	blog	Drew DeVault	https://drewdevault.com/blog/index.xml	
+ok	25	2026-07-06	linux	1	blog	Matthew Garrett	https://mjg59.dreamwidth.org/data/rss	
+ok	29	2026-02-16	linux	1	blog	Greg Kroah-Hartman	http://www.kroah.com/log/index.rss	
+ok	10	2026-12-03	linux	3	blog	The Old New Thing	https://devblogs.microsoft.com/oldnewthing/feed	
+ok	30	2026-11-07	linux	1	blog	Asahi Linux	https://asahilinux.org/blog/index.xml	
+ok	33	2026-12-01	linux	3	news	kernel.org releases	https://www.kernel.org/feeds/all.atom.xml	
+ok	15	2026-12-03	linux	1	news	LinuxFr.org	https://linuxfr.org/news.atom	fr
+ok	15	2026-11-25	linux	1	blog	Julio Merino (jmmv.dev)	https://jmmv.dev/feed.xml	
+ok	146	2026-08-21	linux	1	blog	Fabien Sanglard	https://fabiensanglard.net/rss.xml	
+ok	15	2026-09-06	linux	1	blog	Michael Stapelberg	https://michael.stapelberg.ch/feed.xml	
+ok	10	2026-11-18	linux	2	blog	Igalia	https://www.igalia.com/feed.xml	
+ok	9	2026-05-31	dev	1	blog	Justine Tunney	https://justine.lol/rss.xml	
+ok	20	2026-11-29	linux	2	blog	eBPF.io Blog	https://ebpf.io/blog/rss.xml	
+ok	755	2026-12-03	linux	2	blog	Collabora News	https://www.collabora.com/feed	
+ok	10		linux	2	news	FreeBSD news	https://www.freebsd.org/news/feed.xml	
+ok	9	2026-12-03	linux	2	news	OpenBSD Journal	https://undeadly.org/cgi?action=rss	
+ok	10	2026-12-02	secu	2	blog	Krebs on Security	https://krebsonsecurity.com/feed/	
+ok	10	2026-12-03	secu	1	blog	Schneier on Security	https://www.schneier.com/feed/atom/	
+ok	10	2026-11-23	secu	1	research	Google Project Zero	https://googleprojectzero.blogspot.com/feeds/posts/default	
+ok	20	2026-12-01	secu	1	research	Trail of Bits	https://blog.trailofbits.com/feed/	
+ok	40	2026-12-02	secu	1	research	PortSwigger Research	https://portswigger.net/research/rss	
+ok	15	2026-12-03	secu	1	newsletter	Risky Bulletin	https://news.risky.biz/rss/	
+ok	20	2026-12-03	secu	1	newsletter	tl;dr sec	https://rss.beehiiv.com/feeds/xgTKUmMmUm.xml	
+ok	10	2026-10-11	secu	1	blog	Matthew Green	https://blog.cryptographyengineering.com/atom.xml	
+ok	10	2026-12-02	secu	1	blog	Filippo Valsorda	https://words.filippo.io/rss/	
+ok	37	2026-12-02	secu	1	blog	Latacora	https://www.latacora.com/blog/index.xml	
+ok	20	2026-12-02	secu	2	blog	Soatok	https://soatok.blog/feed/	
+ok	10	2026-12-02	secu	2	research	Citizen Lab	https://citizenlab.ca/feed/	
+ok	15	2026-11-05	secu	1	research	watchTowr Labs	https://labs.watchtowr.com/rss/	
+ok	25	2026-04-23	secu	2	blog	Google Online Security Blog	https://security.googleblog.com/feeds/posts/default	
+ok	1	2022-05-26	secu	2	blog	MSRC Blog	https://msrc.microsoft.com/feed	
+ok	15	2026-12-03	secu	3	news	oss-security	https://seclists.org/rss/oss-sec.rss	
+ok	10	2026-12-03	secu	3	research	SANS Internet Storm Center	https://isc.sans.edu/rssfeed_full.xml	
+ok	15	2026-12-03	secu	3	research	Unit 42	https://unit42.paloaltonetworks.com/feed/	
+ok	15	2026-12-03	secu	3	research	Cisco Talos	https://blog.talosintelligence.com/rss/	
+ok	10	2026-12-03	secu	2	research	Securelist	https://securelist.com/feed/	
+ok	740	2026-12-03	secu	3	research	Wiz Research	https://www.wiz.io/feed/rss.xml	
+ok	30	2026-12-01	secu	2	research	Datadog Security Labs	https://securitylabs.datadoghq.com/rss/feed.xml	
+ok	10	2026-11-30	secu	3	blog	OpenSSF	https://openssf.org/feed/	
+ok	25	2026-11-26	secu	1	blog	Halvar Flake	https://addxorrol.blogspot.com/feeds/posts/default	
+ok	20	2026-11-18	secu	2	research	Zero Day Initiative	https://www.zerodayinitiative.com/blog?format=rss	
+ok	30		secu	1	research	Synacktiv	https://www.synacktiv.com/en/feed/lastblog.xml	
+ok	40	2026-12-02	secu	2	news	CERT-FR alertes	https://www.cert.ssi.gouv.fr/alerte/feed/	fr
+ok	15	2026-11-30	secu	1	research	Quarkslab	https://blog.quarkslab.com/feeds/all.atom.xml	
+ok	1		secu	1	research	Doyensec	https://blog.doyensec.com/atom.xml	
+ok	10	2026-12-03	secu	2	research	Socket Research	https://socket.dev/api/blog/feed.atom	
+ok	10	2026-12-02	secu	3	research	Qualys Threat Research	https://blog.qualys.com/feed	
+ok	20	2026-11-30	hard	1	blog	lcamtuf	https://lcamtuf.substack.com/feed	
+ok	15		secu	2	blog	Sigstore Blog	https://blog.sigstore.dev/index.xml	
+ok	10	2026-11-10	dev	1	blog	The Go Blog	https://go.dev/blog/feed.atom	
+ok	10	2026-11-27	dev	1	blog	Rust Blog	https://blog.rust-lang.org/feed.xml	
+ok	10	2026-11-23	dev	2	blog	Inside Rust	https://blog.rust-lang.org/inside-rust/feed.xml	
+ok	4	2026-12-02	dev	1	newsletter	This Week in Rust	https://this-week-in-rust.org/atom.xml	
+ok	4	2026-11-27	dev	2	newsletter	Golang Weekly	https://cprss.s3.amazonaws.com/golangweekly.com.xml	
+ok	25	2025-12-31	dev	1	blog	fasterthanlime	https://fasterthanli.me/index.xml	
+ok	128	2026-11-02	dev	1	blog	Dan Luu	https://danluu.com/atom.xml	
+ok	30	2026-11-19	dev	1	blog	Hillel Wayne	https://buttondown.com/hillelwayne/rss	
+ok	30	2026-11-20	dev	2	blog	Martin Fowler	https://martinfowler.com/feed.atom	
+ok	20	2026-12-03	dev	2	newsletter	The Pragmatic Engineer	https://newsletter.pragmaticengineer.com/feed	
+ok	10	2026-10-29	dev	1	blog	matklad	https://matklad.github.io/feed.xml	
+ok	24	2026-01-19	dev	1	blog	Russ Cox	https://research.swtch.com/feed.atom	
+ok	5	2026-11-21	dev	1	blog	Eli Bendersky	https://eli.thegreenplace.net/feeds/all.atom.xml	
+ok	10	2026-11-28	dev	1	blog	Armin Ronacher	https://lucumr.pocoo.org/feed.atom	
+ok	20	2026-11-21	dev	1	blog	Thorsten Ball (Register Spill)	https://registerspill.thorstenball.com/feed	
+ok	188	2026-09-20	dev	1	blog	Jamie Brandon	https://www.scattered-thoughts.net/rss.xml	
+ok	17	2026-10-24	dev	2	blog	Zig devlog	https://ziglang.org/devlog/index.xml	
+ok	45	2026-09-23	dev	2	blog	Loris Cro	https://kristoff.it/index.xml	
+ok	8	2026-11-27	dev	1	blog	Chris Wellons (null program)	https://nullprogram.com/feed/	
+ok	354	2026-10-30	dev	1	blog	Niko Matsakis (Baby Steps)	https://smallcultfollowing.com/babysteps/index.xml	
+ok	10	2026-01-24	dev	1	blog	Bob Nystrom	https://journal.stuffwithstuff.com/atom.xml	
+ok	12	2026-11-27	dev	2	blog	Will Larson (Irrational Exuberance)	https://lethain.com/feeds/	
+ok	30	2026-12-01	dev	2	blog	Sean Goedecke	https://www.seangoedecke.com/rss.xml	
+ok	40	2026-11-30	dev	1	blog	Daniel Lemire	https://lemire.me/blog/feed/	
+ok	20	2026-12-03	dev	1	newsletter	Computer Enhance (Casey Muratori)	https://www.computerenhance.com/feed	
+ok	12	2026-03-12	dev	1	blog	Ralf Jung	https://www.ralfj.de/blog/feed.xml	
+ok	304	2026-11-30	dev	2	blog	LLVM Blog	https://blog.llvm.org/index.xml	
+ok	100	2026-07-28	dev	1	blog	antirez	https://antirez.com/rss	
+ok	53	2026-11-01	dev	1	blog	Tristan Hume	https://thume.ca/atom.xml	
+ok	113	2026-11-11	dev	2	blog	Ink & Switch	https://www.inkandswitch.com/index.xml	
+ok	309	2026-09-11	dev	2	blog	Jonas Hietala	https://www.jonashietala.se/feed.xml	
+ok	20	2026-09-21	dev	1	blog	Steve Klabnik	https://steveklabnik.com/feed.xml	
+ok	39	2026-07-31	dev	2	blog	Andrew Kelley	https://andrewkelley.me/rss.xml	
+ok	53	2026-07-04	ia	1	blog	Lilian Weng (Lil'Log)	https://lilianweng.github.io/index.xml	
+ok	20	2026-11-15	ia	1	newsletter	Ahead of AI (Sebastian Raschka)	https://magazine.sebastianraschka.com/feed	
+ok	10	2026-10-31	ia	1	blog	Andrej Karpathy	https://karpathy.bearblog.dev/feed/	
+ok	20	2026-12-02	ia	1	newsletter	Interconnects (Nathan Lambert)	https://www.interconnects.ai/feed	
+ok	20	2026-11-30	ia	1	newsletter	Import AI (Jack Clark)	https://importai.substack.com/feed	
+ok	10	2026-12-02	ia	1	research	BAIR Blog	https://bair.berkeley.edu/blog/feed.xml	
+ok	100	2026-12-03	ia	2	research	Google Research Blog	https://research.google/blog/rss/	
+ok	100	2026-12-01	ia	2	research	Google DeepMind Blog	https://deepmind.google/blog/rss.xml	
+ok	1444	2026-12-03	ia	3	news	OpenAI News	https://openai.com/news/rss.xml	
+ok	926	2026-12-03	ia	3	blog	Hugging Face Blog	https://huggingface.co/blog/feed.xml	
+ok	215	2026-11-22	ia	1	blog	Eugene Yan	https://eugeneyan.com/rss/	
+ok	20	2026-10-20	ia	1	blog	Hamel Husain	https://hamel.dev/index.xml	
+ok	15	2026-11-29	ia	1	blog	Simon Willison	https://simonwillison.net/atom/entries/	
+ok	20	2026-12-03	ia	2	newsletter	Latent Space	https://www.latent.space/feed	
+ok	20	2026-12-03	ia	2	newsletter	Zvi Mowshowitz	https://thezvi.substack.com/feed	
+ok	20	2026-11-30	ia	1	newsletter	One Useful Thing (Ethan Mollick)	https://www.oneusefulthing.org/feed	
+ok	50	2026-12-03	ia	1	research	Epoch AI	https://epoch.ai/atom.xml	
+ok	20	2026-11-23	ia	1	newsletter	AI as Normal Technology	https://www.normaltech.ai/feed	
+ok	20	2026-09-03	ia	2	newsletter	Benedict Evans	https://www.ben-evans.com/benedictevans?format=rss	
+ok	20	2026-10-29	ia	2	blog	Vicki Boykis	https://vickiboykis.com/index.xml	
+ok	20	2026-11-29	ia	1	blog	fast.ai	https://www.fast.ai/index.xml	
+ok	20	2026-08-19	ia	1	blog	Answer.AI	https://www.answer.ai/index.xml	
+ok	50	2026-12-02	ia	2	blog	vLLM Blog	https://vllm.ai/blog/atom.xml	
+ok	10	2026-12-03	ia	3	blog	PyTorch Blog	https://pytorch.org/feed/	
+ok	20	2026-11-09	ia	1	newsletter	Deep (Learning) Focus	https://cameronrwolfe.substack.com/feed	
+ok	10	2026-12-03	ia	2	research	Apple Machine Learning Research	https://machinelearning.apple.com/rss.xml	
+ok	10	2026-11-30	ia	3	research	Microsoft Research Blog	https://www.microsoft.com/en-us/research/feed/	
+ok	11	2026-07-02	ia	1	blog	Geoffrey Litt	https://www.geoffreylitt.com/feed.xml	
+ok	20	2026-12-02	ia	1	blog	Drew Breunig	https://www.dbreunig.com/feed.xml	
+ok	10	2026-12-03	ia	2	research	Alignment Forum	https://www.alignmentforum.org/feed.xml	
+ok	12	2026-11-16	ia	1	newsletter	Language Models & Co (Jay Alammar)	https://newsletter.languagemodels.co/feed	
+ok	58	2026-12-03	ia	1	research	Distill-like: Transformer Circuits	https://transformer-circuits.pub/feed.xml	
+ok	64	2026-11-16	ia	2	blog	Ollama Blog	https://ollama.com/blog/rss.xml	
+ok	41	2026-11-01	ia	1	blog	Nicholas Carlini	https://nicholas.carlini.com/writing/feed.xml	
+ok	100	2026-12-03	ia	2	blog	Mistral AI News	https://mistral.ai/news/rss	
+ok	7	2026-12-04	hard	3	news	Hackaday	https://hackaday.com/blog/feed/	
+ok	32	2026-12-03	hard	3	news	CNX Software	https://www.cnx-software.com/feed/	
+ok	5	2026-11-27	hard	1	blog	bunnie's blog	https://www.bunniestudios.com/blog/feed/	
+ok	25	2026-11-08	hard	1	blog	Ken Shirriff	https://www.righto.com/feeds/posts/default	
+ok	10	2026-12-02	hard	2	news	Raspberry Pi News	https://www.raspberrypi.com/news/feed/	
+ok	20	2026-11-26	hard	1	blog	Chips and Cheese	https://chipsandcheese.com/feed/	
+ok	220	2026-11-20	hard	1	blog	Interrupt (Memfault)	https://interrupt.memfault.com/feed.xml	
+ok	25	2026-12-03	hard	3	news	Hackster News	https://www.hackster.io/news.atom	
+ok	30	2026-12-03	hard	2	news	IEEE Spectrum	https://spectrum.ieee.org/feeds/feed.rss	
+ok	20	2026-08-13	hard	2	newsletter	Fabricated Knowledge	https://www.fabricatedknowledge.com/feed	
+ok	20	2026-11-03	hard	1	newsletter	The Chip Letter	https://thechipletter.substack.com/feed	
+ok	30	2026-12-03	hard	2	blog	Embedded Artistry	https://embeddedartistry.com/feed/	
+ok	277	2026-04-21	hard	2	blog	Lup Yuen Lee	https://lupyuen.org/rss.xml	
+ok	8	2026-11-19	hard	2	blog	Framework Blog	https://frame.work/blog.rss	
+ok	20	2026-11-17	hard	1	newsletter	More Than Moore	https://morethanmoore.substack.com/feed	
+ok	5	2026-12-02	sci	1	news	Quanta Magazine	https://www.quantamagazine.org/feed/	
+ok	75	2026-12-03	sci	3	news	Nature	https://www.nature.com/nature.rss	
+ok	10		sci	2	news	Science News (AAAS)	https://www.science.org/rss/news_current.xml	
+ok	10	2026-12-03	sci	1	blog	Terence Tao	https://terrytao.wordpress.com/feed/	
+ok	10	2026-12-02	sci	1	blog	Scott Aaronson	https://scottaaronson.blog/?feed=rss2	
+ok	100	2026-12-02	sci	1	blog	Derek Lowe (In the Pipeline)	https://www.science.org/blogs/pipeline/feed	
+ok	20	2026-12-03	sci	2	newsletter	Astral Codex Ten	https://www.astralcodexten.com/feed	
+ok	20	2026-11-24	sci	1	newsletter	Experimental History	https://www.experimental-history.com/feed	
+ok	255	2026-12-03	sci	1	newsletter	Works in Progress	https://worksinprogress.co/rss.xml	
+ok	20	2026-11-28	sci	1	newsletter	Construction Physics	https://www.construction-physics.com/feed	
+ok	1	2026-12-01	sci	1	blog	Matt Strassler	https://profmattstrassler.com/feed/	
+ok	10	2026-12-03	sci	3	news	Nautilus	https://nautil.us/feed/	
+ok	20	2026-12-02	sci	2	news	Knowable Magazine	https://knowablemagazine.org/rss	
+ok	10	2026-12-03	sci	2	news	The Transmitter	https://www.thetransmitter.org/feed/	
+ok	10	2026-12-03	sci	2	blog	Centauri Dreams	https://www.centauri-dreams.org/feed/	
+ok	50	2026-12-03	sci	2	blog	Andrew Gelman	https://statmodeling.stat.columbia.edu/feed/	
+ok	30	2026-12-03	sci	2	blog	John D. Cook	https://www.johndcook.com/blog/feed/	
+ok	10	2026-12-02	sci	1	news	Our World in Data	https://ourworldindata.org/atom.xml	
+ok	12	2026-12-01	sci	1	news	Carbon Brief	https://www.carbonbrief.org/feed/	
+ok	10	2026-12-01	sci	2	blog	RealClimate	https://www.realclimate.org/index.php/feed/	
+ok	10	2026-12-03	sci	2	news	Retraction Watch	https://retractionwatch.com/feed/	
+ok	160	2026-12-03	sci	3	news	Physics World	https://physicsworld.com/feed/	
+ok	20	2026-12-03	sci	3	news	Science News	https://www.sciencenews.org/feed	
+ok	20	2026-11-03	sci	1	newsletter	Asimov Press	https://www.asimov.press/feed	
+ok	10	2026-11-25	sci	2	blog	Not Even Wrong	https://www.math.columbia.edu/~woit/wordpress/?feed=rss2	
+ok	10	2026-11-28	sci	2	blog	Gil Kalai	https://gilkalai.wordpress.com/feed	
+ok	30	2026-11-26	sci	1	blog	Dynomight	https://dynomight.net/feed.xml	
+ok	10	2026-11-30	sci	2	newsletter	Slime Mold Time Mold	https://slimemoldtimemold.com/atom.xml	
+ok	50	2026-12-02	oss	2	news	Terminal Trove (new)	https://terminaltrove.com/new.xml	
+ok	50	2026-12-03	oss	2	newsletter	Console.dev	https://console.dev/reviews/feed.xml	
+ok	10	2026-12-02	oss	3	blog	GitHub Blog (open source)	https://github.blog/open-source/feed/	
+ok	10	2026-12-02	oss	3	news	Open Source Initiative	https://opensource.org/feed	
+ok	10	2026-11-05	oss	2	news	Software Freedom Conservancy	https://sfconservancy.org/feeds/blog/	
+ok	25	2026-11-27	oss	1	newsletter	selfh.st	https://selfh.st/rss/	
+ok	15	2026-12-01	oss	2	news	Matrix.org	https://matrix.org/blog/feed/	
+ok	83	2026-11-02	oss	2	news	Forgejo	https://forgejo.org/rss.xml	
+ok	25	2026-12-03	oss	3	news	Journal du hacker	https://www.journalduhacker.net/rss	fr
+ok	10	2026-11-25	oss	2	release	Kubernetes releases	https://github.com/kubernetes/kubernetes/releases.atom	
+ok	10	2026-12-03	oss	2	release	Cilium releases	https://github.com/cilium/cilium/releases.atom	
+ok	10	2026-12-02	oss	2	release	Argo CD releases	https://github.com/argoproj/argo-cd/releases.atom	
+ok	10	2026-11-20	oss	2	release	Flux releases	https://github.com/fluxcd/flux2/releases.atom	
+ok	10	2026-11-26	oss	2	release	Talos releases	https://github.com/siderolabs/talos/releases.atom	
+ok	10	2026-12-03	oss	2	release	k3s releases	https://github.com/k3s-io/k3s/releases.atom	
+ok	10	2026-12-03	oss	2	release	containerd releases	https://github.com/containerd/containerd/releases.atom	
+ok	10	2026-12-03	oss	2	release	Prometheus releases	https://github.com/prometheus/prometheus/releases.atom	
+ok	10	2026-12-01	oss	2	release	VictoriaMetrics releases	https://github.com/VictoriaMetrics/VictoriaMetrics/releases.atom	
+ok	10	2026-11-30	oss	2	release	OpenTofu releases	https://github.com/opentofu/opentofu/releases.atom	
+ok	10	2026-11-16	oss	2	release	Helm releases	https://github.com/helm/helm/releases.atom	
+ok	10	2026-11-10	oss	2	release	Go releases	https://github.com/golang/go/tags.atom	
+ok	10	2026-11-27	oss	2	release	Rust releases	https://github.com/rust-lang/rust/releases.atom	
+ok	10	2026-11-30	oss	2	release	Grafana releases	https://github.com/grafana/grafana/releases.atom	
+ok	10	2026-12-03	oss	2	release	Ollama releases	https://github.com/ollama/ollama/releases.atom	
+ok	30	2026-11-26	infra	2	blog	Geoff Huston (APNIC)	https://blog.apnic.net/author/geoff-huston/feed/	
+ok	33	2026-12-01	infra	1	blog	Stéphane Bortzmeyer	https://www.bortzmeyer.org/feed-full.atom	fr
+ok	6	2026-11-26	infra	1	blog	Vincent Bernat	https://vincent.bernat.ch/fr/blog/atom.xml	fr
+ok	8	2026-12-03	infra	1	blog	Zwindler	https://blog.zwindler.fr/index.xml	fr
+ok	383	2026-11-30	infra	2	blog	Bert Hubert	https://berthub.eu/articles/index.xml	
+ok	77	2026-03-12	infra	2	blog	Ben Cartwright-Cox	https://blog.benjojo.co.uk/rss.xml	
+ok	10	2026-12-02	infra	2	blog	computer.rip	https://computer.rip/rss.xml	
+ok	35	2026-11-16	infra	2	blog	Oxide Computer	https://oxide.computer/blog/feed	
+ok	100	2026-11-15	infra	2	blog	Stéphane Robert	https://blog.stephane-robert.info/index.xml	fr
+ok	313	2026-11-30	infra	2	blog	ISC (BIND, Kea)	https://www.isc.org/blogs/index.xml	
+ok	15	2026-11-03	infra	2	blog	NLnet Labs	https://blog.nlnetlabs.nl/rss/	
+ok	50	2026-11-29	infra	2	blog	T. Ferdinand	https://tferdinand.net/rss/	fr
+ok	20	2026-12-03	linux	1	news	LWN.net (articles)	https://lwn.net/headlines/Features	
+ok	10	2026-12-02	linux	1	blog	Bootlin	https://bootlin.com/feed/	fr
+ok	59	2026-11-04	linux	2	blog	people.kernel.org	https://people.kernel.org/read/feed/	
+ok	60	2026-11-25	linux	2	news	Planet Kernel	https://planet.kernel.org/rss20.xml	
+ok	10	2026-09-23	linux	2	blog	QEMU	https://www.qemu.org/feed.xml	
+ok	10	2026-12-02	linux	2	blog	Ploum	https://ploum.net/atom_fr.xml	fr
+ok	25	2026-10-16	linux	2	blog	Dave Airlie	https://airlied.blogspot.com/feeds/posts/default	
+ok	341	2026-11-13	linux	2	news	Bits from Debian	https://bits.debian.org/feeds/atom.xml	
+ok	16	2026-12-03	linux	3	newsletter	vermaden	https://vermaden.wordpress.com/feed/	
+ok	15	2026-12-03	linux	3	news	LinuxFr journaux	https://linuxfr.org/journaux.atom	fr
+ok	15	2026-02-21	linux	2	blog	Simon Ser	https://emersion.fr/blog/atom.xml	
+ok	10	2026-12-03	secu	1	blog	Andrew Nesbitt	https://nesbitt.io/feed.xml	
+ok	5	2026-12-01	secu	1	blog	Seth Larson	https://sethmlarson.dev/feed	
+ok	10	2026-08-31	secu	1	blog	William Woodruff	https://blog.yossarian.net/feed.xml	
+ok	10	2026-11-27	secu	1	blog	Rory McCune	https://raesene.github.io/feed.xml	
+ok	10	2026-12-02	secu	1	research	GitHub Security Lab	https://github.blog/security/vulnerability-research/feed/	
+ok	231	2026-10-13	secu	1	research	Embrace The Red	https://embracethered.com/blog/index.xml	
+ok	100	2026-12-02	secu	2	research	Sekoia TDR	https://blog.sekoia.io/feed/	fr
+ok	40	2026-11-12	secu	2	news	CERT-FR CTI	https://www.cert.ssi.gouv.fr/cti/feed/	fr
+ok	40	2026-11-30	secu	3	news	CERT-FR actualités	https://www.cert.ssi.gouv.fr/actualite/feed/	fr
+ok	10	2026-11-15	secu	1	blog	Adam Langley (ImperialViolet)	https://www.imperialviolet.org/iv-rss.xml	
+ok	20	2026-11-05	secu	2	blog	Open Policy Agent	https://www.openpolicyagent.org/blog/rss.xml	
+ok	95	2026-11-05	secu	2	news	Kubernetes CVE feed	https://kubernetes.io/docs/reference/issues-security/official-cve-feed/feed.xml	
+ok	366	2026-11-29	secu	2	newsletter	CloudSecList	https://cloudseclist.com/feed.xml	
+ok	15	2026-11-29	secu	2	newsletter	this week in security	https://this.weekinsecurity.com/rss/	
+ok	101	2026-10-28	secu	2	research	Orange Tsai	https://blog.orange.tw/atom.xml	
+ok	57	2026-09-15	secu	2	research	Lexfo	https://blog.lexfo.fr/feeds/all.atom.xml	fr
+ok	10	2026-12-02	dev	1	blog	Anton Zhiyanov	https://antonz.org/feed.xml	
+ok	15	2026-12-01	dev	2	blog	Redowan Delowar	https://rednafi.com/index.xml	
+ok	26	2026-11-25	dev	1	blog	Rain (sunshowers)	https://sunshowers.io/index.xml	
+ok	10	2026-11-04	dev	2	blog	Nicholas Nethercote	https://nnethercote.github.io/feed.xml	
+ok	15	2026-11-15	dev	1	blog	Andrew Gallant (burntsushi)	https://blog.burntsushi.net/index.xml	
+ok	99	2026-11-18	dev	2	newsletter	corrode	https://corrode.dev/rss.xml	
+ok	10	2026-11-21	dev	2	blog	Max Bernstein	https://bernsteinbear.com/feed.xml	
+ok	100	2026-11-23	dev	2	blog	Matt Keeter	https://www.mattkeeter.com/atom.xml	
+ok	10	2026-11-26	dev	2	blog	Andy Wingo	https://wingolog.org/feed/atom	
+ok	111	2026-12-02	dev	2	blog	Yoshua Wuyts	https://blog.yoshuawuyts.com/rss.xml	
+ok	10	2026-08-23	ia	1	blog	Sander Dieleman	https://sander.ai/feed.xml	
+ok	20	2026-12-01	ia	1	blog	Ben Recht (arg min)	https://www.argmin.net/feed	
+ok	20	2026-11-24	ia	1	newsletter	Understanding AI	https://www.understandingai.org/feed	
+ok	107	2026-12-01	ia	1	research	METR	https://metr.org/feed.xml	
+ok	20	2026-12-02	ia	2	research	Redwood Research	https://blog.redwoodresearch.org/feed	
+ok	20	2026-11-23	ia	2	newsletter	ChinAI	https://chinai.substack.com/feed	
+ok	217	2026-12-01	ia	2	blog	Philipp Schmid	https://www.philschmid.de/rss	
+ok	86	2026-05-07	ia	1	blog	David Crawshaw	https://crawshaw.io/atom.xml	
+ok	20	2026-12-02	ia	2	newsletter	Air Street Press	https://press.airstreet.com/feed	
+ok	20	2026-11-29	ia	2	blog	Olivier Ezratty	https://www.oezratty.net/wordpress/feed/	fr
+ok	15	2026-11-11	ia	2	blog	Geoffrey Huntley	https://ghuntley.com/rss/	
+ok	10	2026-11-28	hard	1	blog	Tom Verbeure	https://tomverbeure.github.io/feed.xml	
+ok	20	2026-11-29	hard	1	newsletter	Vik's Newsletter	https://www.viksnewsletter.com/feed	
+ok	10	2026-12-03	hard	2	news	Semiconductor Engineering	https://semiengineering.com/feed/	
+ok	20	2026-11-22	hard	1	blog	Colin O'Flynn	https://colinoflynn.com/feed/	
+ok	10	2026-11-08	hard	1	blog	Andrew Zonenberg	https://serd.es/feed.xml	
+ok	10	2026-11-24	hard	1	blog	Daniel Estévez	https://destevez.net/feed/	
+ok	20	2026-11-20	hard	2	newsletter	The Embedded Rustacean	https://www.theembeddedrustacean.com/feed	
+ok	16	2026-12-03	hard	2	news	MiniMachines	https://www.minimachines.net/feed	fr
+ok	25	2024-05-01	hard	2	blog	Philip Koopman	https://betterembsw.blogspot.com/feeds/posts/default	
+ok	165	2026-12-01	hard	2	news	KiCad	https://www.kicad.org/blog/index.xml	
+ok	30	2026-12-01	hard	1	news	IEEE Spectrum (semiconducteurs)	https://spectrum.ieee.org/feeds/topic/semiconductors.rss	
+ok	7	2026-12-03	hard	2	news	Hackaday (colonnes)	https://hackaday.com/category/hackaday-columns/feed/	
+ok	20	2026-12-03	hard	2	newsletter	Chipstrat	https://www.chipstrat.com/feed	
+ok	10	2026-12-01	hard	2	blog	Zeptobars	https://zeptobars.com/en/rss	
+ok	6	2026-12-01	hard	2	blog	Big Mess o' Wires	https://www.bigmessowires.com/feed/	
+ok	10	2026-11-23	hard	2	blog	Framboise314	https://www.framboise314.fr/feed/	fr
+ok	10	2026-10-19	hard	2	release	OpenWrt releases	https://github.com/openwrt/openwrt/releases.atom	
+ok	10	2026-12-02	sci	1	news	CNRS Le Journal	https://lejournal.cnrs.fr/rss	fr
+ok	10	2026-12-03	sci	1	blog	Bon Pote	https://bonpote.com/feed/	fr
+ok	10	2026-11-27	sci	2	blog	Binaire	https://www.lemonde.fr/blog/binaire/feed/	fr
+ok	10	2026-11-26	sci	2	news	Images des Mathématiques	https://images.math.cnrs.fr/feed/	fr
+ok	25	2026-12-03	sci	2	news	The Conversation (technologie)	https://theconversation.com/fr/technologie/articles.atom	fr
+ok	20	2026-11-23	sci	1	newsletter	Sustainability by Numbers	https://www.sustainabilitybynumbers.com/feed	
+ok	20	2026-11-29	sci	2	blog	John Baez	https://johncarlosbaez.wordpress.com/feed/	
+ok	10	2026-12-03	sci	2	blog	Quantum Frontiers	https://quantumfrontiers.com/feed/	
+ok	50	2026-11-10	sci	1	blog	Data Colada	https://datacolada.org/feed	
+ok	20	2026-11-30	sci	1	news	Asterisk Magazine	https://asteriskmag.com/feed	
+ok	20	2026-12-02	sci	2	newsletter	The Climate Brink	https://www.theclimatebrink.com/feed	
+ok	10	2026-10-21	oss	2	release	CoreDNS releases	https://github.com/coredns/coredns/releases.atom	
+ok	10	2026-10-28	oss	2	release	Ceph releases	https://github.com/ceph/ceph/tags.atom	
+ok	276	2026-11-27	oss	2	news	This Week in GNOME	https://thisweek.gnome.org/index.xml	
+ok	20	2026-11-28	oss	2	news	This Week in Plasma	https://blogs.kde.org/categories/this-week-in-plasma/index.xml	
+ok	20	2026-12-03	oss	1	blog	Framablog	https://framablog.org/feed/	fr
+ok	357	2026-11-26	oss	2	news	NLnet news	https://nlnet.nl/feed.atom	
+ok	10	2026-11-25	oss	2	blog	Servo	https://servo.org/blog/feed.xml	
+ok	36	2026-11-23	oss	2	blog	Ladybird	https://ladybird.org/posts.rss	
+ok	20	2026-12-03	oss	2	news	Home Assistant	https://www.home-assistant.io/atom.xml	
+ok	141	2026-11-30	oss	2	newsletter	Git Rev News	https://git.github.io/feed.xml	
+ok	14	2026-11-25	oss	2	release	Garage (Deuxfleurs)	https://garagehq.deuxfleurs.fr/rss.xml	fr
+ok	126	2026-12-03	oss	2	news	Let's Encrypt	https://letsencrypt.org/feed.xml	
+ok	114	2026-12-03	oss	2	news	postmarketOS	https://postmarketos.org/blog/feed.atom	
+ok	100	2026-10-14	linux	1	blog	Lennart Poettering	https://0pointer.net/blog/index.rss20	
+ok	20	2026-11-12	dev	1	blog	Laurence Tratt	https://tratt.net/laurie/blog/blog.rss	
+ok	20	2026-11-30	hard	1	newsletter	SemiAnalysis	https://newsletter.semianalysis.com/feed	
+FOUND	5	2026-11-27	dev	2	blog	David Larlet	https://larlet.fr/david/log/	fr
+ok	10	2026-07-21	oss	2	blog	Carl Chenet	https://carlchenet.com/feed/	fr
+ok	10	2026-11-04	secu	2	blog	Kali Linux	https://www.kali.org/rss.xml	
+ok	10	2026-12-04	dev	2	blog	OCTO Talks	https://blog.octo.com/feed/	fr
+ok	10	2026-12-04	secu	3	news	Zataz	https://www.zataz.com/feed/	fr
+ok	15	2026-12-04	infra	2	blog	IT-Connect	https://www.it-connect.fr/feed/	fr
+ok	20	2026-11-29	dev	3	blog	Le Hollandais Volant	https://lehollandaisvolant.net/rss.php	fr
+ok	20	2026-12-04	dev	3	news	Human Coders News	https://news.humancoders.com/items/feed.rss	fr
+ok	20	2026-12-04	infra	3	blog	OVHcloud	https://blog.ovhcloud.com/feed/	fr
+ok	20	2026-12-04	secu	3	news	LeMagIT sécurité	https://www.lemagit.fr/rss/ContentSyndication.xml	fr
+ok	25	2026-11-04	sci	2	blog	Ça se passe là-haut	https://www.ca-se-passe-la-haut.fr/feeds/posts/default	fr
+ok	25	2026-11-12	sci	2	news	Interstices (Inria)	https://interstices.info/feed/	fr
+ok	40	2026-12-04	oss	3	blog	Korben	https://korben.info/feed	fr
+ok	50	2026-12-03	oss	3	blog	Sebsauvage (liens)	https://sebsauvage.net/links/?do=rss	fr
+ok	50	2026-12-04	secu	2	news	Next	https://next.ink/feed/	fr
+ok	9	2026-11-25	infra	2	blog	WeScale	https://blog.wescale.fr/rss.xml	fr

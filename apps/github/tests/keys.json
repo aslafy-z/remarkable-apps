@@ -1,0 +1,19 @@
+{
+    "inbox": {"op": "list", "list": "inbox", "filter": "", "state": "open", "repo": "", "query": "", "page": 1, "per": 15},
+    "review": {"op": "list", "list": "pulls", "filter": "review", "state": "open", "repo": "", "query": "", "page": 1, "per": 15},
+    "mine": {"op": "list", "list": "pulls", "filter": "created", "state": "open", "repo": "", "query": "", "page": 1, "per": 15},
+    "assigned": {"op": "list", "list": "issues", "filter": "assigned", "state": "open", "repo": "", "query": "", "page": 1, "per": 15},
+    "repos": {"op": "list", "list": "repos", "filter": "", "state": "open", "repo": "", "query": "", "page": 1, "per": 15},
+    "thread": {"op": "thread", "repo": "o/r", "number": 12},
+    "files": {"op": "files", "repo": "o/r", "number": 12},
+    "repo": {"op": "repo", "repo": "o/r", "number": 0},
+    "release": {"op": "release", "repo": "o/r", "query": "v1.0", "number": 0},
+    "trending": {"op": "list", "list": "explore", "filter": "", "state": "open", "repo": "", "query": "", "page": 1, "per": 15},
+    "foryou": {"op": "list", "list": "explore", "filter": "foryou", "state": "open", "repo": "", "query": "", "page": 1, "per": 15},
+    "releases": {"op": "list", "list": "explore", "filter": "releases", "state": "open", "repo": "", "query": "", "page": 1, "per": 15},
+    "lists": {"op": "list", "list": "explore", "filter": "lists", "state": "open", "repo": "", "query": "", "page": 1, "per": 15},
+    "topics": {"op": "list", "list": "explore", "filter": "topics", "state": "open", "repo": "", "query": "", "page": 1, "per": 15},
+    "collections": {"op": "list", "list": "explore", "filter": "collections", "state": "open", "repo": "", "query": "", "page": 1, "per": 15},
+    "topic": {"op": "list", "list": "explore", "filter": "topic", "state": "open", "repo": "", "query": "go", "page": 1, "per": 15},
+    "user": {"op": "list", "list": "explore", "filter": "user", "state": "open", "repo": "", "query": "octocat", "page": 1, "per": 15}
+}

@@ -1,0 +1,8 @@
+{
+    "id": "fost-paris",
+    "name": "FOST Paris",
+    "loadsBackend": false,
+    "entry": "/ui/Main.qml",
+    "supportsScaling": true,
+    "canHaveMultipleFrontends": false
+}

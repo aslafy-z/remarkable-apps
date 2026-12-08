@@ -1,0 +1,8 @@
+{
+    "id": "flipper",
+    "name": "Flipper",
+    "loadsBackend": false,
+    "entry": "/ui/Main.qml",
+    "supportsScaling": true,
+    "canHaveMultipleFrontends": false
+}

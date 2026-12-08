@@ -1,0 +1,72 @@
+#!/usr/bin/env bash
+# Restarts the reMarkable UI safely from the computer: every deploy script
+# calls this instead of "systemctl restart xochitl". See restart-ui.sh for
+# the guards and why they exist.
+#
+# Usage: rm-restart-ui [--wait] [--reboot] [host]
+#   --wait    wait for the restart lock, the screen lock and the 200 s age
+#   --reboot  when AppLoad backends are running (they outlive their apps
+#             and make a UI restart crash xochitl), reboot the tablet
+#             instead, then start xovi again over SSH (no triple press)
+#   host      SSH destination, "root@10.11.99.1" or "10.11.99.1"; default
+#             $RM_HOST, then the tablet's USB address
+# Refuses (exit 6) while another agent holds the screen lock (rm-lock);
+# RM_LOCK_OWNER names the caller, so its own lock does not block it.
+set -euo pipefail
+
+wait=""
+reboot=0
+while [ $# -gt 0 ]; do
+    case "$1" in
+    --wait) wait=--wait ;;
+    --reboot) reboot=1 ;;
+    *) break ;;
+    esac
+    shift
+done
+host="${1:-${RM_HOST:-root@10.11.99.1}}"
+case "$host" in
+*@*) ;;
+*) host="root@$host" ;;
+esac
+
+owner="${RM_LOCK_OWNER:-}"
+[[ "$owner" =~ ^[A-Za-z0-9._-]*$ ]] || { echo "Bad RM_LOCK_OWNER." >&2; exit 2; }
+
+ssh_q() { ssh -o BatchMode=yes -o ConnectTimeout=5 "$host" "$@"; }
+
+rc=0
+ssh "$host" "RM_LOCK_OWNER='$owner' sh -s -- $wait" < "$(dirname "$(readlink -f "$0")")/restart-ui.sh" || rc=$?
+[ "$rc" = 7 ] && [ "$reboot" = 1 ] || exit "$rc"
+
+# The tablet's own lock lives in /tmp and does not survive the reboot, so
+# sessions on this computer serialise on a local one.
+exec 8>"${XDG_RUNTIME_DIR:-/tmp}/rm-reboot.lock"
+flock -w 900 8 || { echo "Another reboot held the lock for 15 min." >&2; exit 3; }
+
+echo "Rebooting the tablet to stop the AppLoad backends."
+ssh_q reboot || true
+sleep 15
+for _ in $(seq 1 36); do
+    ssh_q 'systemctl is-active -q xochitl' 2>/dev/null && break
+    sleep 5
+done
+ssh_q 'systemctl is-active -q xochitl' || { echo "The tablet did not come back within 3 min." >&2; exit 5; }
+
+# Stock UI after boot: no AppLoad, no backend, so this restart is safe.
+ssh_q /home/root/xovi/start >/dev/null 2>&1 || true
+for _ in $(seq 1 30); do
+    ssh_q 'tr "\0" "\n" < /proc/$(pidof xochitl)/environ | grep -q LD_PRELOAD=' 2>/dev/null && break
+    sleep 2
+done
+ssh_q 'tr "\0" "\n" < /proc/$(pidof xochitl)/environ | grep -q LD_PRELOAD=' || {
+    echo "xovi did not come back; triple-press the power button." >&2
+    exit 5
+}
+apps=0
+for _ in $(seq 1 20); do
+    apps=$(ssh_q 'journalctl -u xochitl -b --no-pager -o cat | grep -c "Loaded app root"' || echo 0)
+    [ "$apps" -gt 0 ] && break
+    sleep 1
+done
+echo "Tablet rebooted, xovi started; AppLoad loaded $apps apps."

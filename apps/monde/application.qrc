@@ -1,0 +1,10 @@
+<RCC>
+    <qresource>
+        <file>ui/Main.qml</file>
+        <file>ui/SceneView.qml</file>
+        <file>ui/MapView.qml</file>
+        <file>ui/RailButton.qml</file>
+        <file>ui/Keyboard.qml</file>
+        <file>ui/scene.js</file>
+    </qresource>
+</RCC>

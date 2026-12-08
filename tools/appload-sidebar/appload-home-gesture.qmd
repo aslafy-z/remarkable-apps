@@ -1,0 +1,43 @@
+; Gestures to leave a fullscreen AppLoad application:
+;   - four-finger tap: closes the application and returns to the navigator;
+;   - one-finger swipe down from the top edge, of any length: shows the window
+;     bar with the close button for a few seconds.
+; AppLoad's built-in swipe only fires when the finger is released between
+; roughly 1 cm and 4 cm from the top edge.
+;
+; Requires the appload and qt-resource-rebuilder xovi extensions, and
+; HomeGesture.qml installed at the path used below. The detector lives in its
+; own file because window.qml imports QtQuick 2.5, which has no pointer
+; handlers. Without that file the gestures are absent and applications still
+; start.
+
+AFFECT /appload/qml/window.qml
+    TRAVERSE FocusScope > Rectangle#mainWindowView
+        LOCATE AFTER ALL
+        INSERT {
+            Loader {
+                id: appLoadHomeGesture
+                anchors.fill: parent
+                z: 1000
+                active: root.fullscreen
+                source: "file:///home/root/xovi/exthome/appload-home-gesture/HomeGesture.qml"
+            }
+
+            Connections {
+                target: appLoadHomeGesture.item
+
+                function onFourFingerTap() {
+                    console.log("[appload-home-gesture] four-finger tap, closing " + root.appName);
+                    coord.close();
+                    root.closed();
+                    root.stopUnderlying();
+                }
+
+                function onTopSwipe() {
+                    console.log("[appload-home-gesture] swipe from the top, showing the window bar");
+                    root.swipeFromTheTop();
+                }
+            }
+        }
+    END TRAVERSE
+END AFFECT

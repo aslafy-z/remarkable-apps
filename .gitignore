@@ -1,0 +1,49 @@
+# Build output and generated AppLoad bundles
+build/
+output/
+*.rcc
+/apps/*/backend/entry
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+
+# Downloaded or generated datasets (see README, "Data that is not in the repository")
+data-src/
+/apps/voie/ui/data/
+/apps/wiki/content/
+*.zim
+*.zim.part
+!/apps/wiki/backend/testdata/*.zim
+
+# Screenshots of device checks can show real data
+/apps/*/shots/
+shots/*.png
+
+# Keys, tokens and personal settings: they belong on the tablet only
+.env
+.env.*
+*.env
+client-id
+clientID
+*-key
+*.key
+*.pem
+*.p12
+*.pfx
+token.json
+credentials.json
+calendars.json
+*.kubeconfig
+*.talosconfig
+secrets.yaml
+*.age
+*.sops.yaml
+
+# Editors and local tooling state
+.superpowers/
+.idea/
+.vscode/
+*.swp
+*.log
+.rm-doc-uuid

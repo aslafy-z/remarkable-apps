@@ -1,0 +1,57 @@
+[tools]
+go = "1.27"
+
+[tasks.test]
+description = "Run the backend and frontend tests"
+depends = ["test:backend", "test:frontend"]
+
+[tasks."test:backend"]
+description = "Run the Go tests"
+dir = "backend"
+run = "go vet ./... && go test ./..."
+
+[tasks."test:frontend"]
+description = "Lint the QML and run its tests against the AppLoad mock"
+env = { QT_QPA_PLATFORM = "offscreen" }
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+bins="$(qmake6 -query QT_INSTALL_BINS)"
+# The screenshot tests write here.
+mkdir -p build/screens
+# The tests keep the UI settings here; start from the defaults.
+rm -f /tmp/esquisse-test-ui.ini
+"$bins/qmllint" -I tests/mock ui/*.qml
+"$bins/qmltestrunner" -import tests/mock -input tests
+"""
+
+[tasks.build]
+description = "Build the AppLoad application directory in build/esquisse"
+run = "scripts/build.sh"
+
+[tasks.deploy]
+description = "Install the application on the tablet (RM_HOST, default root@10.11.99.1)"
+depends = ["build"]
+run = "scripts/deploy.sh"
+
+[tasks.probe]
+description = "One proposal from a saved session, on the tablet: mise run probe -- a|s|b <session.json on the tablet>"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+ssh "$host" ESQUISSE_DEBUG=1 /home/root/xovi/exthome/appload/esquisse/backend/entry cli suggest "$1" "$2"
+"""
+
+[tasks.budget]
+description = "Today's spending on the tablet"
+run = "ssh ${RM_HOST:-root@10.11.99.1} /home/root/xovi/exthome/appload/esquisse/backend/entry cli budget"
+
+[tasks.logs]
+description = "Follow the AppLoad and backend logs of the tablet"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+ssh "$host" journalctl -u xochitl -f -n 200 | grep --line-buffered -iE 'esquisse|appload'
+"""

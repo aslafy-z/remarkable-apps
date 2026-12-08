@@ -1,0 +1,8 @@
+{
+    "name": "Bibliothèque",
+    "id": "library",
+    "entry": "/ui/Main.qml",
+    "loadsBackend": true,
+    "supportsScaling": true,
+    "canHaveMultipleFrontends": false
+}

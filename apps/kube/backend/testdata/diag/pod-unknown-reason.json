@@ -1,0 +1,43 @@
+{
+ "resource": "pods",
+ "status": "Mystery",
+ "object": {
+  "kind": "Pod",
+  "metadata": {
+   "name": "web-1",
+   "namespace": "media"
+  },
+  "spec": {
+   "nodeName": "orion",
+   "containers": [
+    {
+     "name": "app",
+     "image": "ghcr.io/acme/web:1.2",
+     "resources": {
+      "limits": {
+       "memory": "256Mi"
+      }
+     }
+    }
+   ]
+  },
+  "status": {
+   "containerStatuses": [
+    {
+     "name": "app",
+     "image": "x",
+     "state": {
+      "waiting": {
+       "reason": "SandboxChanged",
+       "message": "Pod sandbox changed, it will be killed and re-created."
+      }
+     }
+    }
+   ],
+   "phase": "Running"
+  }
+ },
+ "want": "SandboxChanged : Pod sandbox changed, it will be killed and re-created.",
+ "events": [],
+ "log": ""
+}

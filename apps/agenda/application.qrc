@@ -1,0 +1,19 @@
+<RCC>
+    <qresource>
+        <file>ui/AgendaList.qml</file>
+        <file>ui/Calendars.qml</file>
+        <file>ui/Dates.js</file>
+        <file>ui/DayView.qml</file>
+        <file>ui/DetailPanel.qml</file>
+        <file>ui/main.qml</file>
+        <file>ui/Marker.qml</file>
+        <file>ui/MonthView.qml</file>
+        <file>ui/qrcode.js</file>
+        <file>ui/RailButton.qml</file>
+        <file>ui/Rail.qml</file>
+        <file>ui/SwipeArea.qml</file>
+        <file>ui/TapArea.qml</file>
+        <file>ui/TitleBar.qml</file>
+        <file>ui/WeekView.qml</file>
+    </qresource>
+</RCC>

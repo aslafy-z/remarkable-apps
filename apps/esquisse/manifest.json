@@ -1,0 +1,8 @@
+{
+    "name": "Esquisse",
+    "id": "esquisse",
+    "entry": "/ui/main.qml",
+    "loadsBackend": true,
+    "supportsScaling": true,
+    "canHaveMultipleFrontends": false
+}

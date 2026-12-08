@@ -1,0 +1,27 @@
+[tools]
+go = "1.27"
+
+[tasks.test]
+description = "Vet and run the Go tests, also as 32-bit like the tablet (ATELIER_SHOTS=dir saves screenshots)"
+run = "go vet ./... && go test ./... && GOARCH=386 go test ./internal/..."
+
+[tasks.shots]
+description = "Run the tests and save screenshots of every view in build/shots"
+run = "mkdir -p build/shots && ATELIER_SHOTS=$PWD/build/shots go test ./internal/..."
+
+[tasks.build]
+description = "Build the AppLoad application directory in build/atelier"
+run = "scripts/build.sh"
+
+[tasks.deploy]
+description = "Install the application on the tablet (RM_HOST, default root@10.11.99.1)"
+depends = ["build"]
+run = "scripts/deploy.sh"
+
+[tasks.probe]
+description = "Build the input and latency probe for the tablet (spike/probe)"
+run = "CGO_ENABLED=0 GOOS=linux GOARCH=arm GOARM=7 go build -trimpath -ldflags='-s -w' -o build/probe ./spike/probe"
+
+[tasks.logs]
+description = "Follow Atelier's lines in the tablet's UI log"
+run = "ssh ${RM_HOST:-root@10.11.99.1} journalctl -u xochitl -f -n 100 | grep --line-buffered -E 'atelier|QTFB.*atelier'"

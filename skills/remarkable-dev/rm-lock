@@ -1,0 +1,52 @@
+#!/usr/bin/env bash
+# Takes, renews, releases or shows the tablet screen lock, so only one
+# agent (or the user) drives the screen at a time.
+#
+# Usage: rm-lock take [--wait] | renew | release | status
+#   RM_LOCK_OWNER  who holds it, letters, digits, . _ - (required except
+#                  for status); name it after the app or session
+#   RM_LOCK_TTL    seconds before the lock expires (default 300); every
+#                  rm-tap renews it
+#   RM_HOST        default root@10.11.99.1
+#   --wait         wait up to 15 min for the lock instead of exit 3
+set -euo pipefail
+
+here="$(dirname "$(readlink -f "$0")")"
+host="${RM_HOST:-root@10.11.99.1}"
+case "$host" in
+*@*) ;;
+*) host="root@$host" ;;
+esac
+
+cmd="${1:-}"
+owner="${RM_LOCK_OWNER:-}"
+ttl="${RM_LOCK_TTL:-300}"
+
+if [ "$cmd" != status ]; then
+    [[ "$owner" =~ ^[A-Za-z0-9._-]+$ ]] || {
+        echo "Set RM_LOCK_OWNER (letters, digits, . _ -), e.g. RM_LOCK_OWNER=agenda." >&2
+        exit 2
+    }
+fi
+[[ "$ttl" =~ ^[0-9]+$ ]] || { echo "RM_LOCK_TTL must be seconds." >&2; exit 2; }
+
+run() {
+    ssh -o BatchMode=yes "$host" "sh -s -- $1 ${owner:-none} $ttl" < "$here/screen-lock.sh"
+}
+
+case "$cmd" in
+take)
+    if [ "${2:-}" = --wait ]; then
+        for _ in $(seq 1 180); do
+            run take 2>/dev/null && exit 0
+            sleep 5
+        done
+    fi
+    run take
+    ;;
+renew | release | status) run "$cmd" ;;
+*)
+    sed -n '5,14p' "$0"
+    exit 2
+    ;;
+esac

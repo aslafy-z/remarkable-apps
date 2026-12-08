@@ -1,0 +1,351 @@
+# section	tier	kind	name	feed	[lang]
+infra	1	blog	Kubernetes Blog	https://kubernetes.io/feed.xml
+infra	1	newsletter	Last Week in Kubernetes Development	https://lwkd.info/feed.xml
+infra	1	blog	Ivan Velichko (iximiuz)	https://iximiuz.com/feed.rss
+infra	1	blog	Charity Majors	https://charity.wtf/feed/
+infra	1	blog	Cloudflare Blog	https://blog.cloudflare.com/rss/
+infra	1	blog	Fly.io Blog	https://fly.io/blog/feed.xml
+infra	2	blog	Tailscale Blog	https://tailscale.com/blog/index.xml
+infra	2	blog	Netflix TechBlog	https://netflixtechblog.com/feed
+infra	1	newsletter	SRE Weekly	https://sreweekly.com/feed/
+infra	3	blog	Grafana Labs Blog	https://grafana.com/blog/index.xml
+infra	1	blog	Marc Brooker	https://brooker.co.za/blog/rss.xml
+infra	1	blog	Lorin Hochstein (Surfing Complexity)	https://surfingcomplexity.blog/feed/
+infra	2	blog	Dropbox Tech	https://dropbox.tech/feed
+infra	2	blog	Slack Engineering	https://slack.engineering/feed/
+infra	2	blog	GitHub Engineering	https://github.blog/engineering/feed/
+infra	2	blog	Meta Engineering	https://engineering.fb.com/feed/
+infra	1	blog	rachelbythebay	https://rachelbythebay.com/w/atom.xml
+infra	1	blog	Jeff Geerling	https://www.jeffgeerling.com/blog.xml
+hard	2	news	ServeTheHome	https://www.servethehome.com/feed/
+infra	2	news	Proxmox announcements	https://forum.proxmox.com/forums/announcements.7/index.rss
+infra	1	blog	Xe Iaso	https://xeiaso.net/blog.rss
+infra	1	blog	Ivan Pepelnjak (ipSpace)	https://blog.ipspace.net/atom.xml
+infra	2	blog	APNIC Blog	https://blog.apnic.net/feed/
+infra	2	blog	RIPE Labs	https://labs.ripe.net/rss/
+infra	2	blog	Packet Pushers	https://packetpushers.net/feed/
+infra	2	blog	Argo Project Blog	https://blog.argoproj.io/feed
+infra	2	blog	Flux Blog	https://fluxcd.io/blog/index.xml
+infra	2	blog	Cilium Blog	https://cilium.io/blog/rss.xml
+infra	2	blog	Sidero Labs (Talos)	https://www.siderolabs.com/blog/rss/
+infra	2	blog	Ceph Blog	https://ceph.io/en/news/blog/feed.xml
+infra	2	blog	Planet PostgreSQL	https://planet.postgresql.org/rss20.xml
+infra	1	blog	Murat Demirbas (Metadata)	https://muratbuffalo.blogspot.com/feeds/posts/default
+infra	1	blog	Aphyr (Jepsen)	https://aphyr.com/posts.atom
+infra	1	blog	Phil Eaton	https://notes.eatonphil.com/rss.xml
+infra	1	blog	Mitchell Hashimoto	https://mitchellh.com/feed.xml
+infra	2	blog	VictoriaMetrics Blog	https://victoriametrics.com/blog/index.xml
+infra	1	blog	Martin Kleppmann	https://martin.kleppmann.com/feed.xml
+linux	1	news	LWN.net	https://lwn.net/headlines/rss
+linux	1	blog	Brendan Gregg	https://www.brendangregg.com/blog/rss.xml
+linux	1	blog	Lennart Poettering	https://0pointer.net/blog/index.rss20
+linux	1	blog	Julia Evans	https://jvns.ca/atom.xml
+linux	2	blog	Chris Siebenmann (Wandering Thoughts)	https://utcc.utoronto.ca/~cks/space/blog/?atom
+linux	1	blog	Daniel Stenberg	https://daniel.haxx.se/blog/feed/
+linux	2	news	Arch Linux news	https://archlinux.org/feeds/news/
+linux	3	news	NixOS announcements	https://discourse.nixos.org/c/announcements/8.rss
+linux	1	blog	Drew DeVault	https://drewdevault.com/blog/index.xml
+linux	1	blog	Matthew Garrett	https://mjg59.dreamwidth.org/data/rss
+linux	1	blog	Greg Kroah-Hartman	http://www.kroah.com/log/index.rss
+linux	3	blog	The Old New Thing	https://devblogs.microsoft.com/oldnewthing/feed
+linux	1	blog	Asahi Linux	https://asahilinux.org/index.xml
+linux	3	news	kernel.org releases	https://www.kernel.org/feeds/kdist.xml
+linux	1	news	LinuxFr.org	https://linuxfr.org/news.atom	fr
+linux	1	blog	Ted Unangst (flak)	https://flak.tedunangst.com/rss
+linux	1	blog	Julio Merino (jmmv.dev)	https://jmmv.dev/feed.xml
+linux	1	blog	Fabien Sanglard	https://fabiensanglard.net/rss.xml
+linux	1	blog	Michael Stapelberg	https://michael.stapelberg.ch/feed.xml
+linux	2	blog	Igalia	https://www.igalia.com/feed.xml
+dev	1	blog	Justine Tunney	https://justine.lol/rss.xml
+linux	2	blog	eBPF.io Blog	https://ebpf.io/blog/rss.xml
+linux	2	blog	Collabora News	https://www.collabora.com/feed
+linux	2	news	FreeBSD news	https://www.freebsd.org/news/feed.xml
+linux	2	news	OpenBSD Journal	https://undeadly.org/cgi?action=rss
+secu	2	blog	Krebs on Security	https://krebsonsecurity.com/feed/
+secu	1	blog	Schneier on Security	https://www.schneier.com/feed/atom/
+secu	1	research	Google Project Zero	https://googleprojectzero.blogspot.com/feeds/posts/default
+secu	1	research	Trail of Bits	https://blog.trailofbits.com/feed/
+secu	1	research	PortSwigger Research	https://portswigger.net/research/rss
+secu	1	newsletter	Risky Bulletin	https://news.risky.biz/rss/
+secu	1	newsletter	tl;dr sec	https://tldrsec.com/feed
+secu	1	blog	Matthew Green	https://blog.cryptographyengineering.com/feed/
+secu	1	blog	Filippo Valsorda	https://words.filippo.io/rss/
+secu	1	blog	Latacora	https://www.latacora.com/blog/index.xml
+secu	2	blog	Soatok	https://soatok.blog/feed/
+secu	2	research	Citizen Lab	https://citizenlab.ca/feed/
+secu	1	research	watchTowr Labs	https://labs.watchtowr.com/rss/
+secu	2	blog	Google Online Security Blog	https://security.googleblog.com/feeds/posts/default
+secu	2	blog	MSRC Blog	https://msrc.microsoft.com/blog/feed
+secu	3	news	oss-security	https://seclists.org/rss/oss-sec.rss
+secu	3	research	SANS Internet Storm Center	https://isc.sans.edu/rssfeed_full.xml
+secu	3	research	Unit 42	https://unit42.paloaltonetworks.com/feed/
+secu	3	research	Cisco Talos	https://blog.talosintelligence.com/rss/
+secu	2	research	Securelist	https://securelist.com/feed/
+secu	3	research	Wiz Research	https://www.wiz.io/feed/rss.xml
+secu	2	research	Datadog Security Labs	https://securitylabs.datadoghq.com/rss/feed.xml
+secu	3	blog	OpenSSF	https://openssf.org/feed/
+secu	1	blog	Halvar Flake	https://addxorrol.blogspot.com/feeds/posts/default
+secu	2	research	Zero Day Initiative	https://www.zerodayinitiative.com/blog?format=rss
+secu	1	research	Synacktiv	https://www.synacktiv.com/en/feed/lastblog.xml
+secu	2	news	CERT-FR alertes	https://www.cert.ssi.gouv.fr/alerte/feed/	fr
+secu	1	research	Quarkslab	https://blog.quarkslab.com/feeds/all.rss.xml
+secu	1	research	Doyensec	https://blog.doyensec.com/atom.xml
+secu	2	research	Socket Research	https://socket.dev/api/blog/feed.atom
+secu	3	research	Qualys Threat Research	https://blog.qualys.com/feed
+hard	1	blog	lcamtuf	https://lcamtuf.substack.com/feed
+secu	2	research	Mandiant (Google Threat Intelligence)	https://cloud.google.com/blog/topics/threat-intelligence/rss/
+secu	2	blog	Sigstore Blog	https://blog.sigstore.dev/feed
+dev	1	blog	The Go Blog	https://go.dev/blog/feed.atom
+dev	1	blog	Rust Blog	https://blog.rust-lang.org/feed.xml
+dev	2	blog	Inside Rust	https://blog.rust-lang.org/inside-rust/feed.xml
+dev	1	newsletter	This Week in Rust	https://this-week-in-rust.org/rss.xml
+dev	2	newsletter	Golang Weekly	https://cprss.s3.amazonaws.com/golangweekly.com.xml
+dev	1	blog	fasterthanlime	https://fasterthanli.me/index.xml
+dev	1	blog	Dan Luu	https://danluu.com/atom.xml
+dev	1	blog	Hillel Wayne	https://buttondown.com/hillelwayne/rss
+dev	2	blog	Martin Fowler	https://martinfowler.com/feed.atom
+dev	2	newsletter	The Pragmatic Engineer	https://newsletter.pragmaticengineer.com/feed
+dev	1	blog	matklad	https://matklad.github.io/feed.xml
+dev	1	blog	Russ Cox	https://research.swtch.com/feed.atom
+dev	1	blog	Eli Bendersky	https://eli.thegreenplace.net/feeds/all.atom.xml
+dev	1	blog	Armin Ronacher	https://lucumr.pocoo.org/feed.atom
+dev	1	blog	Thorsten Ball (Register Spill)	https://registerspill.thorstenball.com/feed
+dev	1	blog	Jamie Brandon	https://www.scattered-thoughts.net/rss.xml
+dev	2	blog	Zig devlog	https://ziglang.org/devlog/index.xml
+dev	2	blog	Loris Cro	https://kristoff.it/index.xml
+dev	1	blog	Chris Wellons (null program)	https://nullprogram.com/feed/
+dev	1	blog	Niko Matsakis (Baby Steps)	https://smallcultfollowing.com/babysteps/index.xml
+dev	1	blog	Bob Nystrom	https://journal.stuffwithstuff.com/rss.xml
+dev	2	blog	Will Larson (Irrational Exuberance)	https://lethain.com/feeds/
+dev	2	blog	Sean Goedecke	https://www.seangoedecke.com/rss.xml
+dev	1	blog	Daniel Lemire	https://lemire.me/blog/feed/
+dev	1	newsletter	Computer Enhance (Casey Muratori)	https://www.computerenhance.com/feed
+dev	1	blog	Ralf Jung	https://www.ralfj.de/blog/feed.xml
+dev	2	blog	LLVM Blog	https://blog.llvm.org/index.xml
+dev	1	blog	antirez	http://antirez.com/rss
+dev	1	blog	Tristan Hume	https://thume.ca/atom.xml
+dev	1	blog	Laurence Tratt	https://tratt.net/laurie/blog/blog.rss
+dev	2	blog	Ink & Switch	https://www.inkandswitch.com/index.xml
+dev	2	blog	Jonas Hietala	https://www.jonashietala.se/feed.xml
+dev	1	blog	Steve Klabnik	https://steveklabnik.com/feed.xml
+dev	2	blog	Andrew Kelley	https://andrewkelley.me/rss.xml
+ia	1	blog	Lilian Weng (Lil'Log)	https://lilianweng.github.io/index.xml
+ia	1	newsletter	Ahead of AI (Sebastian Raschka)	https://magazine.sebastianraschka.com/feed
+ia	1	blog	Andrej Karpathy	https://karpathy.bearblog.dev/feed/
+ia	1	newsletter	Interconnects (Nathan Lambert)	https://www.interconnects.ai/feed
+ia	1	newsletter	Import AI (Jack Clark)	https://importai.substack.com/feed
+ia	1	research	BAIR Blog	https://bair.berkeley.edu/blog/feed.xml
+ia	2	research	Google Research Blog	https://research.google/blog/rss/
+ia	2	research	Google DeepMind Blog	https://deepmind.google/blog/rss.xml
+ia	3	news	OpenAI News	https://openai.com/news/rss.xml
+ia	3	blog	Hugging Face Blog	https://huggingface.co/blog/feed.xml
+ia	1	blog	Eugene Yan	https://eugeneyan.com/rss/
+ia	1	blog	Hamel Husain	https://hamel.dev/index.xml
+ia	1	blog	Simon Willison	https://simonwillison.net/atom/entries/
+ia	2	newsletter	Latent Space	https://www.latent.space/feed
+ia	2	newsletter	Zvi Mowshowitz	https://thezvi.substack.com/feed
+ia	1	newsletter	One Useful Thing (Ethan Mollick)	https://www.oneusefulthing.org/feed
+hard	1	newsletter	SemiAnalysis	https://newsletter.semianalysis.com/feed
+ia	1	research	Epoch AI	https://epoch.ai/blog/rss.xml
+ia	1	newsletter	AI as Normal Technology	https://www.normaltech.ai/feed
+ia	2	newsletter	Benedict Evans	https://www.ben-evans.com/benedictevans?format=rss
+ia	2	blog	Vicki Boykis	https://vickiboykis.com/index.xml
+ia	1	blog	fast.ai	https://www.fast.ai/index.xml
+ia	1	blog	Answer.AI	https://www.answer.ai/index.xml
+ia	2	blog	vLLM Blog	https://blog.vllm.ai/feed.xml
+ia	3	blog	PyTorch Blog	https://pytorch.org/feed/
+ia	1	newsletter	Deep (Learning) Focus	https://cameronrwolfe.substack.com/feed
+ia	2	research	Apple Machine Learning Research	https://machinelearning.apple.com/rss.xml
+ia	3	research	Microsoft Research Blog	https://www.microsoft.com/en-us/research/feed/
+ia	1	blog	Geoffrey Litt	https://www.geoffreylitt.com/feed.xml
+ia	1	blog	Drew Breunig	https://www.dbreunig.com/feed.xml
+ia	2	research	Alignment Forum	https://www.alignmentforum.org/feed.xml
+ia	1	newsletter	Language Models & Co (Jay Alammar)	https://newsletter.languagemodels.co/feed
+ia	1	research	Distill-like: Transformer Circuits	https://transformer-circuits.pub/rss.xml
+ia	2	blog	Ollama Blog	https://ollama.com/blog/rss.xml
+ia	1	blog	Nicholas Carlini	https://nicholas.carlini.com/writing/feed.xml
+ia	2	blog	Mistral AI News	https://mistral.ai/news/rss.xml
+hard	3	news	Hackaday	https://hackaday.com/blog/feed/
+hard	3	news	CNX Software	https://www.cnx-software.com/feed/
+hard	1	blog	bunnie's blog	https://www.bunniestudios.com/blog/?feed=rss2
+hard	1	blog	Ken Shirriff	https://www.righto.com/feeds/posts/default
+hard	2	news	Raspberry Pi News	https://www.raspberrypi.com/news/feed/
+hard	1	blog	Chips and Cheese	https://chipsandcheese.com/feed/
+hard	1	blog	Interrupt (Memfault)	https://interrupt.memfault.com/feed.xml
+hard	3	news	Hackster News	https://www.hackster.io/news.atom
+hard	2	news	IEEE Spectrum	https://spectrum.ieee.org/feeds/feed.rss
+hard	2	newsletter	Fabricated Knowledge	https://www.fabricatedknowledge.com/feed
+hard	1	newsletter	The Chip Letter	https://thechipletter.substack.com/feed
+hard	2	blog	Embedded Artistry	https://embeddedartistry.com/feed/
+hard	2	blog	Lup Yuen Lee	https://lupyuen.org/rss.xml
+hard	2	blog	Framework Blog	https://frame.work/blog.rss
+hard	1	newsletter	More Than Moore	https://morethanmoore.substack.com/feed
+sci	1	news	Quanta Magazine	https://www.quantamagazine.org/feed/
+sci	3	news	Nature	https://www.nature.com/nature.rss
+sci	2	news	Science News (AAAS)	https://www.science.org/rss/news_current.xml
+sci	1	blog	Terence Tao	https://terrytao.wordpress.com/feed/
+sci	1	blog	Scott Aaronson	https://scottaaronson.blog/?feed=rss2
+sci	1	blog	Derek Lowe (In the Pipeline)	https://www.science.org/blogs/pipeline/feed
+sci	2	newsletter	Astral Codex Ten	https://www.astralcodexten.com/feed
+sci	1	newsletter	Experimental History	https://www.experimental-history.com/feed
+sci	1	newsletter	Works in Progress	https://worksinprogress.co/feed/
+sci	1	newsletter	Construction Physics	https://www.construction-physics.com/feed
+sci	1	blog	Matt Strassler	https://profmattstrassler.com/feed/
+sci	3	news	Nautilus	https://nautil.us/feed/
+sci	2	news	Knowable Magazine	https://knowablemagazine.org/rss
+sci	2	news	The Transmitter	https://www.thetransmitter.org/feed/
+sci	2	blog	Centauri Dreams	https://www.centauri-dreams.org/feed/
+sci	2	blog	Andrew Gelman	https://statmodeling.stat.columbia.edu/feed/
+sci	2	blog	John D. Cook	https://www.johndcook.com/blog/feed/
+sci	1	news	Our World in Data	https://ourworldindata.org/atom.xml
+sci	1	news	Carbon Brief	https://www.carbonbrief.org/feed/
+sci	2	blog	RealClimate	https://www.realclimate.org/index.php/feed/
+sci	2	news	Retraction Watch	https://retractionwatch.com/feed/
+sci	3	news	Physics World	https://physicsworld.com/feed/
+sci	3	news	Science News	https://www.sciencenews.org/feed
+sci	1	newsletter	Asimov Press	https://www.asimov.press/feed
+sci	2	blog	Not Even Wrong	https://www.math.columbia.edu/~woit/wordpress/?feed=rss2
+sci	2	blog	Gil Kalai	https://gilkalai.wordpress.com/feed/
+sci	1	blog	Dynomight	https://dynomight.net/feed.xml
+sci	2	newsletter	Slime Mold Time Mold	https://slimemoldtimemold.com/feed/
+oss	2	news	Terminal Trove (new)	https://terminaltrove.com/new.xml
+oss	2	newsletter	Console.dev	https://console.dev/rss.xml
+oss	3	blog	GitHub Blog (open source)	https://github.blog/open-source/feed/
+oss	3	news	Open Source Initiative	https://opensource.org/feed
+oss	2	news	Software Freedom Conservancy	https://sfconservancy.org/feeds/blog/
+oss	1	newsletter	selfh.st	https://selfh.st/rss/
+oss	2	news	Matrix.org	https://matrix.org/blog/feed/
+oss	2	news	Forgejo	https://forgejo.org/rss.xml
+oss	3	news	Journal du hacker	https://www.journalduhacker.net/rss	fr
+oss	2	release	Kubernetes releases	https://github.com/kubernetes/kubernetes/releases.atom
+oss	2	release	Cilium releases	https://github.com/cilium/cilium/releases.atom
+oss	2	release	Argo CD releases	https://github.com/argoproj/argo-cd/releases.atom
+oss	2	release	Flux releases	https://github.com/fluxcd/flux2/releases.atom
+oss	2	release	Talos releases	https://github.com/siderolabs/talos/releases.atom
+oss	2	release	k3s releases	https://github.com/k3s-io/k3s/releases.atom
+oss	2	release	containerd releases	https://github.com/containerd/containerd/releases.atom
+oss	2	release	Prometheus releases	https://github.com/prometheus/prometheus/releases.atom
+oss	2	release	VictoriaMetrics releases	https://github.com/VictoriaMetrics/VictoriaMetrics/releases.atom
+oss	2	release	OpenTofu releases	https://github.com/opentofu/opentofu/releases.atom
+oss	2	release	Helm releases	https://github.com/helm/helm/releases.atom
+oss	2	release	Go releases	https://github.com/golang/go/tags.atom
+oss	2	release	Rust releases	https://github.com/rust-lang/rust/releases.atom
+oss	2	release	Grafana releases	https://github.com/grafana/grafana/releases.atom
+oss	2	release	Ollama releases	https://github.com/ollama/ollama/releases.atom
+infra	2	blog	Geoff Huston (APNIC)	https://blog.apnic.net/author/geoff-huston/feed/
+infra	1	blog	Stéphane Bortzmeyer	https://www.bortzmeyer.org/feed-full.atom	fr
+infra	1	blog	Vincent Bernat	https://vincent.bernat.ch/fr/blog/atom.xml	fr
+infra	1	blog	Zwindler	https://blog.zwindler.fr/index.xml	fr
+infra	2	blog	Bert Hubert	https://berthub.eu/articles/index.xml
+infra	2	blog	Ben Cartwright-Cox	https://blog.benjojo.co.uk/rss.xml
+infra	2	blog	computer.rip	https://computer.rip/rss.xml
+infra	2	blog	Oxide Computer	https://oxide.computer/blog/feed
+infra	2	blog	Stéphane Robert	https://blog.stephane-robert.info/index.xml	fr
+infra	2	blog	ISC (BIND, Kea)	https://www.isc.org/blogs/index.xml
+infra	2	blog	NLnet Labs	https://blog.nlnetlabs.nl/rss/
+infra	2	blog	T. Ferdinand	https://tferdinand.net/rss/	fr
+linux	1	news	LWN.net (articles)	https://lwn.net/headlines/Features
+linux	1	blog	Bootlin	https://bootlin.com/feed/	fr
+linux	2	blog	people.kernel.org	https://people.kernel.org/read/feed/
+linux	2	news	Planet Kernel	https://planet.kernel.org/rss20.xml
+linux	2	blog	QEMU	https://www.qemu.org/feed.xml
+linux	2	blog	Ploum	https://ploum.net/atom_fr.xml	fr
+linux	2	blog	Dave Airlie	https://airlied.blogspot.com/feeds/posts/default
+linux	2	news	Bits from Debian	https://bits.debian.org/feeds/atom.xml
+linux	3	newsletter	vermaden	https://vermaden.wordpress.com/feed/
+linux	3	news	LinuxFr journaux	https://linuxfr.org/journaux.atom	fr
+linux	2	blog	Simon Ser	https://emersion.fr/blog/atom.xml
+secu	1	blog	Andrew Nesbitt	https://nesbitt.io/feed.xml
+secu	1	blog	Seth Larson	https://sethmlarson.dev/feed
+secu	1	blog	William Woodruff	https://blog.yossarian.net/feed.xml
+secu	1	blog	Rory McCune	https://raesene.github.io/feed.xml
+secu	1	research	GitHub Security Lab	https://github.blog/security/vulnerability-research/feed/
+secu	1	research	Embrace The Red	https://embracethered.com/blog/index.xml
+secu	2	research	Sekoia TDR	https://blog.sekoia.io/feed/	fr
+secu	2	news	CERT-FR CTI	https://www.cert.ssi.gouv.fr/cti/feed/	fr
+secu	3	news	CERT-FR actualités	https://www.cert.ssi.gouv.fr/actualite/feed/	fr
+secu	1	blog	Adam Langley (ImperialViolet)	https://www.imperialviolet.org/iv-rss.xml
+secu	2	blog	Open Policy Agent	https://www.openpolicyagent.org/blog/rss.xml
+secu	2	news	Kubernetes CVE feed	https://kubernetes.io/docs/reference/issues-security/official-cve-feed/feed.xml
+secu	2	newsletter	CloudSecList	https://cloudseclist.com/feed.xml
+secu	2	newsletter	this week in security	https://this.weekinsecurity.com/rss/
+secu	2	research	Orange Tsai	https://blog.orange.tw/atom.xml
+secu	2	research	Lexfo	https://blog.lexfo.fr/feeds/all.atom.xml	fr
+dev	1	blog	Anton Zhiyanov	https://antonz.org/feed.xml
+dev	2	blog	Redowan Delowar	https://rednafi.com/index.xml
+dev	1	blog	Rain (sunshowers)	https://sunshowers.io/index.xml
+dev	2	blog	Nicholas Nethercote	https://nnethercote.github.io/feed.xml
+dev	1	blog	Andrew Gallant (burntsushi)	https://blog.burntsushi.net/index.xml
+dev	2	newsletter	corrode	https://corrode.dev/rss.xml
+dev	2	blog	Max Bernstein	https://bernsteinbear.com/feed.xml
+dev	2	blog	Matt Keeter	https://www.mattkeeter.com/atom.xml
+dev	2	blog	Andy Wingo	https://wingolog.org/feed/atom
+dev	2	blog	Yoshua Wuyts	https://blog.yoshuawuyts.com/rss.xml
+ia	1	blog	Sander Dieleman	https://sander.ai/feed.xml
+ia	1	blog	Ben Recht (arg min)	https://www.argmin.net/feed
+ia	1	newsletter	Understanding AI	https://www.understandingai.org/feed
+ia	1	research	METR	https://metr.org/feed.xml
+ia	2	research	Redwood Research	https://blog.redwoodresearch.org/feed
+ia	2	newsletter	ChinAI	https://chinai.substack.com/feed
+ia	2	blog	Philipp Schmid	https://www.philschmid.de/rss
+ia	1	blog	David Crawshaw	https://crawshaw.io/atom.xml
+ia	2	newsletter	Air Street Press	https://press.airstreet.com/feed
+ia	2	blog	Olivier Ezratty	https://www.oezratty.net/wordpress/feed/	fr
+ia	2	blog	Geoffrey Huntley	https://ghuntley.com/rss/
+hard	1	blog	Tom Verbeure	https://tomverbeure.github.io/feed.xml
+hard	1	newsletter	Vik's Newsletter	https://www.viksnewsletter.com/feed
+hard	2	news	Semiconductor Engineering	https://semiengineering.com/feed/
+hard	1	blog	Colin O'Flynn	https://colinoflynn.com/feed/
+hard	1	blog	Andrew Zonenberg	https://serd.es/feed.xml
+hard	1	blog	Daniel Estévez	https://destevez.net/feed/
+hard	2	newsletter	The Embedded Rustacean	https://www.theembeddedrustacean.com/feed
+hard	2	news	MiniMachines	https://www.minimachines.net/feed	fr
+hard	2	blog	Philip Koopman	https://betterembsw.blogspot.com/feeds/posts/default
+hard	2	news	KiCad	https://www.kicad.org/blog/index.xml
+hard	1	news	IEEE Spectrum (semiconducteurs)	https://spectrum.ieee.org/feeds/topic/semiconductors.rss
+hard	2	news	Hackaday (colonnes)	https://hackaday.com/category/hackaday-columns/feed/
+hard	2	newsletter	Chipstrat	https://www.chipstrat.com/feed
+hard	2	blog	Zeptobars	https://zeptobars.com/en/rss
+hard	2	blog	Big Mess o' Wires	https://www.bigmessowires.com/feed/
+hard	2	blog	Framboise314	https://www.framboise314.fr/feed/	fr
+hard	2	release	OpenWrt releases	https://github.com/openwrt/openwrt/releases.atom
+sci	1	news	CNRS Le Journal	https://lejournal.cnrs.fr/rss	fr
+sci	1	blog	Bon Pote	https://bonpote.com/feed/	fr
+sci	2	blog	Binaire	https://www.lemonde.fr/blog/binaire/feed/	fr
+sci	2	news	Images des Mathématiques	https://images.math.cnrs.fr/feed/	fr
+sci	2	news	The Conversation (technologie)	https://theconversation.com/fr/technologie/articles.atom	fr
+sci	1	newsletter	Sustainability by Numbers	https://www.sustainabilitybynumbers.com/feed
+sci	2	blog	John Baez	https://johncarlosbaez.wordpress.com/feed/
+sci	2	blog	Quantum Frontiers	https://quantumfrontiers.com/feed/
+sci	1	blog	Data Colada	https://datacolada.org/feed
+sci	1	news	Asterisk Magazine	https://asteriskmag.com/feed
+sci	2	newsletter	The Climate Brink	https://www.theclimatebrink.com/feed
+oss	2	release	CoreDNS releases	https://github.com/coredns/coredns/releases.atom
+oss	2	release	Ceph releases	https://github.com/ceph/ceph/tags.atom
+oss	2	news	This Week in GNOME	https://thisweek.gnome.org/index.xml
+oss	2	news	This Week in Plasma	https://blogs.kde.org/categories/this-week-in-plasma/index.xml
+oss	1	blog	Framablog	https://framablog.org/feed/	fr
+oss	2	news	NLnet news	https://nlnet.nl/feed.atom
+oss	2	blog	Servo	https://servo.org/blog/feed.xml
+oss	2	blog	Ladybird	https://ladybird.org/posts.rss
+oss	2	news	Home Assistant	https://www.home-assistant.io/atom.xml
+oss	2	newsletter	Git Rev News	https://git.github.io/feed.xml
+oss	2	release	Garage (Deuxfleurs)	https://garagehq.deuxfleurs.fr/rss.xml	fr
+oss	2	news	Let's Encrypt	https://letsencrypt.org/feed.xml
+oss	2	news	postmarketOS	https://postmarketos.org/blog/feed.atom
+oss	3	blog	Korben	https://korben.info/feed	fr
+secu	2	news	Next	https://next.ink/feed/	fr
+infra	2	blog	IT-Connect	https://www.it-connect.fr/feed/	fr
+oss	2	blog	Carl Chenet	https://carlchenet.com/feed/	fr
+dev	3	blog	Le Hollandais Volant	https://lehollandaisvolant.net/rss.php	fr
+oss	3	blog	Sebsauvage (liens)	https://sebsauvage.net/links/?do=rss	fr
+dev	2	blog	OCTO Talks	https://blog.octo.com/feed/	fr
+infra	2	blog	WeScale	https://blog.wescale.fr/rss.xml	fr
+secu	3	news	Zataz	https://www.zataz.com/feed/	fr
+sci	2	news	Interstices (Inria)	https://interstices.info/feed/	fr
+sci	2	blog	Ça se passe là-haut	https://www.ca-se-passe-la-haut.fr/feeds/posts/default	fr
+dev	3	news	Human Coders News	https://news.humancoders.com/items/feed.rss	fr
+infra	3	blog	OVHcloud	https://blog.ovhcloud.com/feed/	fr
+secu	3	news	LeMagIT sécurité	https://www.lemagit.fr/rss/ContentSyndication.xml	fr
+dev	2	blog	David Larlet	https://larlet.fr/david/log/	fr
+secu	2	blog	Kali Linux	https://www.kali.org/rss.xml

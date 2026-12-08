@@ -1,0 +1,56 @@
+[tools]
+go = "1.27"
+
+[tasks.test]
+description = "Run the companion's and the frontend's tests"
+depends = ["test:backend", "test:frontend"]
+
+[tasks."test:backend"]
+description = "Run the Go tests"
+dir = "backend"
+run = "go vet ./... && go test ./..."
+
+[tasks."test:frontend"]
+description = "Run the QML tests"
+env = { QT_QPA_PLATFORM = "offscreen" }
+run = '"$(qmake6 -query QT_INSTALL_BINS)/qmltestrunner" -input tests'
+
+[tasks.shots]
+description = "Render every screen on the PC against the mock Immich (build/shots)"
+run = "scripts/shots.sh"
+
+[tasks.build]
+description = "Build the AppLoad application directory in build/photos"
+run = "scripts/build.sh"
+
+[tasks.deploy]
+description = "Install on the tablet (RM_HOST, IMMICH_URL, RM_RESTART=1)"
+depends = ["build"]
+run = "scripts/deploy.sh"
+
+[tasks.probe]
+description = "Check from the tablet that Immich answers (IMMICH_URL)"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+ssh "$host" /home/root/xovi/exthome/appload/photos/backend/entry probe "${IMMICH_URL:-https://photos.home.example}"
+"""
+
+[tasks.pair]
+description = "Pair over SSH without the phone: the API key is read from standard input (IMMICH_URL)"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+ssh "$host" /home/root/xovi/exthome/appload/photos/backend/entry pair "${IMMICH_URL:-https://photos.home.example}"
+"""
+
+[tasks.logs]
+description = "Follow the AppLoad and companion logs of the tablet"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+ssh "$host" journalctl -u xochitl -f -n 200 | grep --line-buffered -iE 'photos|appload|qml'
+"""

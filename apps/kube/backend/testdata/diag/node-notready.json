@@ -1,0 +1,29 @@
+{
+ "resource": "nodes",
+ "status": "NotReady",
+ "object": {
+  "kind": "Node",
+  "metadata": {
+   "name": "lyra"
+  },
+  "spec": {},
+  "status": {
+   "conditions": [
+    {
+     "type": "MemoryPressure",
+     "status": "Unknown"
+    },
+    {
+     "type": "Ready",
+     "status": "Unknown",
+     "reason": "NodeStatusUnknown",
+     "message": "Kubelet stopped posting node status.",
+     "lastTransitionTime": "2026-12-04T09:48:00Z"
+    }
+   ]
+  }
+ },
+ "want": "NotReady (injoignable) depuis 12 min, le kubelet ne donne plus de nouvelles",
+ "events": [],
+ "log": ""
+}

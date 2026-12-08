@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# Holds one finger on the reMarkable 2 touchscreen: rm-hold X Y [seconds].
+# rm-tap sends a whole tap at once; this one keeps the contact down for the
+# given time (default 1) so long-press handlers fire. Needs the screen lock.
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+(( $# >= 2 )) || { sed -n '2,4p' "$0"; exit 2; }
+"${RM_TOOLS:-$(cd "$(dirname "$0")/../../.." && pwd)/tools}/rm-lock" renew
+python3 -u - "$@" <<'PY' | ssh -o BatchMode=yes "$host" 'cat > /dev/input/event2'
+import struct, sys, time
+x, y = int(sys.argv[1]), int(sys.argv[2])
+hold = float(sys.argv[3]) if len(sys.argv) > 3 else 1.0
+H = 1872
+ev = lambda t, c, v: struct.pack("<IIHHi", 0, 0, t, c, v)
+def emit(b):
+    sys.stdout.buffer.write(b); sys.stdout.buffer.flush()
+touch = lambda: ev(3, 0x35, x) + ev(3, 0x36, H - 1 - y) + ev(3, 0x3a, 80) + ev(3, 0x30, 20) + ev(0, 0, 0)
+emit(ev(3, 0x2f, 0) + ev(3, 0x39, 4343) + touch())
+t = 0.0
+while t < hold:
+    time.sleep(0.1); t += 0.1
+    emit(touch())
+emit(ev(3, 0x39, -1) + ev(0, 0, 0))
+PY

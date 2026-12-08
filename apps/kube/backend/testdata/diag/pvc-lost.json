@@ -1,0 +1,20 @@
+{
+ "resource": "persistentvolumeclaims",
+ "status": "Lost",
+ "object": {
+  "kind": "PersistentVolumeClaim",
+  "metadata": {
+   "name": "data",
+   "namespace": "n8n"
+  },
+  "spec": {
+   "volumeName": "pvc-1234"
+  },
+  "status": {
+   "phase": "Lost"
+  }
+ },
+ "want": "PVC perdu : le volume pvc-1234 n'existe plus",
+ "events": [],
+ "log": ""
+}

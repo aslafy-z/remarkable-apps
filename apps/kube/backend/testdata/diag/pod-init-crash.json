@@ -1,0 +1,60 @@
+{
+ "resource": "pods",
+ "status": "Init:CrashLoopBackOff",
+ "object": {
+  "kind": "Pod",
+  "metadata": {
+   "name": "web-1",
+   "namespace": "media"
+  },
+  "spec": {
+   "nodeName": "orion",
+   "containers": [
+    {
+     "name": "app",
+     "image": "ghcr.io/acme/web:1.2",
+     "resources": {
+      "limits": {
+       "memory": "256Mi"
+      }
+     }
+    }
+   ]
+  },
+  "status": {
+   "containerStatuses": [
+    {
+     "name": "app",
+     "image": "x",
+     "state": {
+      "waiting": {
+       "reason": "PodInitializing"
+      }
+     }
+    }
+   ],
+   "initContainerStatuses": [
+    {
+     "name": "migrate",
+     "image": "x",
+     "restartCount": 5,
+     "state": {
+      "waiting": {
+       "reason": "CrashLoopBackOff"
+      }
+     },
+     "lastState": {
+      "terminated": {
+       "reason": "Error",
+       "exitCode": 3
+      }
+     }
+    }
+   ],
+   "phase": "Running"
+  }
+ },
+ "want": "Init migrate : CrashLoopBackOff, exit 3, 5 redémarrages",
+ "events": [],
+ "log": ""
+}

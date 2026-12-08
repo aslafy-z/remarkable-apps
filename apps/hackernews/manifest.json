@@ -1,0 +1,8 @@
+{
+    "name": "Hacker News",
+    "id": "hackernews",
+    "entry": "/ui/main.qml",
+    "loadsBackend": true,
+    "supportsScaling": true,
+    "canHaveMultipleFrontends": false
+}

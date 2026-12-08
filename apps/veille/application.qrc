@@ -1,0 +1,19 @@
+<RCC>
+    <qresource>
+        <file>ui/main.qml</file>
+        <file>ui/StoryList.qml</file>
+        <file>ui/StoryRow.qml</file>
+        <file>ui/Reader.qml</file>
+        <file>ui/DiscoverView.qml</file>
+        <file>ui/StatusView.qml</file>
+        <file>ui/Panel.qml</file>
+        <file>ui/Header.qml</file>
+        <file>ui/Footer.qml</file>
+        <file>ui/SectionHeader.qml</file>
+        <file>ui/HnButton.qml</file>
+        <file>ui/RailButton.qml</file>
+        <file>ui/Rail.qml</file>
+        <file>ui/TapArea.qml</file>
+        <file>ui/Fmt.js</file>
+    </qresource>
+</RCC>

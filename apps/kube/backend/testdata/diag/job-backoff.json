@@ -1,0 +1,26 @@
+{
+ "resource": "jobs",
+ "object": {
+  "kind": "Job",
+  "metadata": {
+   "name": "replication-29933895",
+   "namespace": "musicbrainz"
+  },
+  "spec": {},
+  "status": {
+   "failed": 7,
+   "conditions": [
+    {
+     "type": "Failed",
+     "status": "True",
+     "reason": "BackoffLimitExceeded",
+     "lastTransitionTime": "2026-12-04T05:30:00Z"
+    }
+   ]
+  }
+ },
+ "want": "Échec : limite de tentatives atteinte, 7 pods en échec, à 06:30",
+ "events": [],
+ "log": "",
+ "status": ""
+}

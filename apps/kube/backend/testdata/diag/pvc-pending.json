@@ -1,0 +1,31 @@
+{
+ "resource": "persistentvolumeclaims",
+ "status": "Pending",
+ "object": {
+  "kind": "PersistentVolumeClaim",
+  "metadata": {
+   "name": "data",
+   "namespace": "n8n"
+  },
+  "spec": {
+   "storageClassName": "ceph-block"
+  },
+  "status": {
+   "phase": "Pending"
+  }
+ },
+ "events": [
+  {
+   "type": "Warning",
+   "reason": "ProvisioningFailed",
+   "message": "failed to provision volume with StorageClass \"ceph-block\": rpc error: code = Aborted desc = an operation with the given Volume ID already exists",
+   "count": 21,
+   "lastTimestamp": "2026-12-04T09:58:00Z",
+   "involvedObject": {
+    "kind": "PersistentVolumeClaim"
+   }
+  }
+ ],
+ "want": "PVC non lié (classe ceph-block) : an operation with the given Volume ID already exists (21×)",
+ "log": ""
+}

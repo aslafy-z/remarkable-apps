@@ -1,0 +1,51 @@
+[tools]
+go = "1.27"
+
+[tasks.test]
+description = "Run the companion's and the frontend's tests"
+depends = ["test:backend", "test:frontend"]
+
+[tasks."test:backend"]
+description = "Run the Go tests"
+dir = "backend"
+run = "go vet ./... && go test ./..."
+
+[tasks."test:frontend"]
+description = "Run the QML tests"
+env = { QT_QPA_PLATFORM = "offscreen", QT_FORCE_STDERR_LOGGING = "1" }
+run = '"$(qmake6 -query QT_INSTALL_BINS)/qmltestrunner" -input tests'
+
+[tasks."test:alive"]
+description = "Check that the real companion survives a closed or missing AppLoad socket and a taken port (about 25 s)"
+run = "cd backend && go build -o ../build/entry-pc . && cd .. && tests/alive.sh build/entry-pc"
+
+[tasks.shots]
+description = "Render every screen on the PC against the mock catalog (build/shots)"
+run = "scripts/shots.sh"
+
+[tasks.build]
+description = "Build the AppLoad application directory in build/library"
+run = "scripts/build.sh"
+
+[tasks.deploy]
+description = "Install on the tablet (RM_HOST, RM_RESTART=1 restarts the UI)"
+depends = ["build"]
+run = "scripts/deploy.sh"
+
+[tasks.probe]
+description = "Read a paired catalog from the tablet without the UI (CATALOG id, optional URL)"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+ssh "$host" /home/root/xovi/exthome/appload/library/backend/entry feed "${CATALOG:?set CATALOG}" ${URL:-}
+"""
+
+[tasks.logs]
+description = "Follow the AppLoad and companion logs of the tablet"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+ssh "$host" journalctl -u xochitl -f -n 200 | grep --line-buffered -iE 'library|appload|qml'
+"""

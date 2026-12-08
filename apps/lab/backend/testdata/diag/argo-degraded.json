@@ -1,0 +1,41 @@
+{
+ "kind": "argocd",
+ "input": {
+  "metadata": {
+   "name": "rook-ceph-cluster",
+   "namespace": "argo-system"
+  },
+  "spec": {},
+  "status": {
+   "sync": {
+    "status": "Synced"
+   },
+   "health": {
+    "status": "Degraded",
+    "message": ""
+   },
+   "resources": [
+    {
+     "kind": "Service",
+     "namespace": "rook-ceph",
+     "name": "mgr",
+     "status": "Synced",
+     "health": {
+      "status": "Healthy"
+     }
+    },
+    {
+     "kind": "CephCluster",
+     "namespace": "rook-ceph",
+     "name": "rook-ceph",
+     "status": "Synced",
+     "health": {
+      "status": "Degraded",
+      "message": "HEALTH_WARN 5 osds down"
+     }
+    }
+   ]
+  }
+ },
+ "want": "Degraded : CephCluster rook-ceph/rook-ceph : HEALTH_WARN 5 osds down"
+}

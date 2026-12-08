@@ -1,0 +1,27 @@
+{
+ "resource": "deployments",
+ "object": {
+  "kind": "Deployment",
+  "metadata": {
+   "name": "web",
+   "namespace": "media"
+  },
+  "spec": {
+   "replicas": 2
+  },
+  "status": {
+   "conditions": [
+    {
+     "type": "ReplicaFailure",
+     "status": "True",
+     "reason": "FailedCreate",
+     "message": "pods \"web-1\" is forbidden: exceeded quota: compute"
+    }
+   ]
+  }
+ },
+ "want": "0/2 prêts, FailedCreate : pods \"web-1\" is forbidden: exceeded quota: compute",
+ "events": [],
+ "log": "",
+ "status": ""
+}

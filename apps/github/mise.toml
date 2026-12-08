@@ -1,0 +1,83 @@
+[tools]
+go = "1.27"
+
+[tasks.test]
+description = "Run the backend and frontend tests"
+depends = ["test:backend", "test:frontend"]
+
+[tasks."test:backend"]
+description = "Run the Go tests"
+dir = "backend"
+run = "go vet ./... && go test ./..."
+
+[tasks."test:frontend"]
+description = "Lint the QML and run its tests against the AppLoad mock"
+# File reads let the tests load tests/keys.json, shared with the Go tests.
+env = { QT_QPA_PLATFORM = "offscreen", QML_XHR_ALLOW_FILE_READ = "1" }
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+bins="$(qmake6 -query QT_INSTALL_BINS)"
+# The tests load ui/ from disk; the tablet only sees what application.qrc
+# lists.
+for f in ui/*.qml ui/*.js; do
+    grep -q "<file>$f</file>" application.qrc || { echo "$f is missing from application.qrc" >&2; exit 1; }
+done
+"$bins/qmllint" -I tests/mock ui/*.qml
+"$bins/qmltestrunner" -import tests/mock -input tests/tst_app.qml
+"""
+
+[tasks.shots]
+description = "Render every view to build/shots/*.png"
+env = { QT_QPA_PLATFORM = "offscreen" }
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p build/shots
+"$(qmake6 -query QT_INSTALL_BINS)/qmltestrunner" -import tests/mock -input tests/shots
+"""
+
+[tasks.build]
+description = "Build the AppLoad application directory in build/github"
+run = "scripts/build.sh"
+
+[tasks.deploy]
+description = "Copy the build to the tablet (RM_HOST, default root@10.11.99.1)"
+depends = ["build"]
+run = "scripts/deploy.sh"
+
+[tasks.client-id]
+description = "Set the OAuth App client ID on the tablet: mise run client-id -- <id>"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+id="${1:?usage: mise run client-id -- <client id>}"
+printf '%s\\n' "$id" > client-id
+ssh "$host" "umask 077 && mkdir -p /home/root/.config/github-rm && cat > /home/root/.config/github-rm/clientID" < client-id
+echo "Client ID saved in ./client-id and on the tablet."
+"""
+
+[tasks.probe]
+description = "Print the home counts from the tablet, to check its path to GitHub"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+ssh "${RM_HOST:-root@10.11.99.1}" HOME=/home/root /home/root/xovi/exthome/appload/github/backend/entry cli home
+"""
+
+[tasks.prep]
+description = "Fill the offline pack from the tablet (read-only, needs its network)"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+ssh "${RM_HOST:-root@10.11.99.1}" HOME=/home/root /home/root/xovi/exthome/appload/github/backend/entry cli prep
+"""
+
+[tasks.logs]
+description = "Follow the AppLoad and backend logs of the tablet"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+ssh "${RM_HOST:-root@10.11.99.1}" journalctl -u xochitl -f -n 200 | grep --line-buffered -iE 'github|appload|qml'
+"""

@@ -1,0 +1,61 @@
+{
+ "resource": "pods",
+ "status": "Running",
+ "object": {
+  "kind": "Pod",
+  "metadata": {
+   "name": "web-1",
+   "namespace": "media"
+  },
+  "spec": {
+   "nodeName": "orion",
+   "containers": [
+    {
+     "name": "app",
+     "image": "ghcr.io/acme/web:1.2",
+     "resources": {
+      "limits": {
+       "memory": "256Mi"
+      }
+     }
+    }
+   ]
+  },
+  "status": {
+   "containerStatuses": [
+    {
+     "name": "loki",
+     "image": "x",
+     "ready": false,
+     "state": {
+      "running": {
+       "startedAt": "2026-12-02T10:00:00Z"
+      }
+     }
+    }
+   ],
+   "conditions": [
+    {
+     "type": "Ready",
+     "status": "False",
+     "lastTransitionTime": "2026-12-02T10:00:00Z"
+    }
+   ],
+   "phase": "Running"
+  }
+ },
+ "events": [
+  {
+   "type": "Warning",
+   "reason": "Unhealthy",
+   "message": "Readiness probe failed: HTTP probe failed with statuscode: 503",
+   "count": 18432,
+   "lastTimestamp": "2026-12-04T09:58:00Z",
+   "involvedObject": {
+    "kind": "Pod"
+   }
+  }
+ ],
+ "want": "Pas prêt : sonde readiness en échec, HTTP 503 (18432×)",
+ "log": ""
+}

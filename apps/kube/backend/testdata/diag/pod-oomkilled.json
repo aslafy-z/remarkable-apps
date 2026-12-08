@@ -1,0 +1,50 @@
+{
+ "resource": "pods",
+ "status": "CrashLoopBackOff",
+ "object": {
+  "kind": "Pod",
+  "metadata": {
+   "name": "web-1",
+   "namespace": "media"
+  },
+  "spec": {
+   "nodeName": "orion",
+   "containers": [
+    {
+     "name": "app",
+     "image": "ghcr.io/acme/web:1.2",
+     "resources": {
+      "limits": {
+       "memory": "256Mi"
+      }
+     }
+    }
+   ]
+  },
+  "status": {
+   "containerStatuses": [
+    {
+     "name": "app",
+     "image": "ghcr.io/acme/web:1.2",
+     "restartCount": 3,
+     "state": {
+      "waiting": {
+       "reason": "CrashLoopBackOff"
+      }
+     },
+     "lastState": {
+      "terminated": {
+       "reason": "OOMKilled",
+       "exitCode": 137,
+       "finishedAt": "2026-12-04T09:12:00Z"
+      }
+     }
+    }
+   ],
+   "phase": "Running"
+  }
+ },
+ "want": "OOMKilled 3×, dernier à 10:12, limite 256Mi",
+ "events": [],
+ "log": ""
+}

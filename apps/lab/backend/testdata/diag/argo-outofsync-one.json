@@ -1,0 +1,27 @@
+{
+ "kind": "argocd",
+ "input": {
+  "metadata": {
+   "name": "n8n",
+   "namespace": "argo-system"
+  },
+  "spec": {},
+  "status": {
+   "sync": {
+    "status": "OutOfSync"
+   },
+   "health": {
+    "status": "Healthy",
+    "message": ""
+   },
+   "resources": [
+    {
+     "kind": "Secret",
+     "name": "creds",
+     "status": "OutOfSync"
+    }
+   ]
+  }
+ },
+ "want": "OutOfSync : 1 ressource (1 Secret)"
+}

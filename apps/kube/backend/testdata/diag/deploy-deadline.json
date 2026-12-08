@@ -1,0 +1,31 @@
+{
+ "resource": "deployments",
+ "object": {
+  "kind": "Deployment",
+  "metadata": {
+   "name": "web",
+   "namespace": "media"
+  },
+  "spec": {
+   "replicas": 3
+  },
+  "status": {
+   "readyReplicas": 1,
+   "conditions": [
+    {
+     "type": "Available",
+     "status": "False"
+    },
+    {
+     "type": "Progressing",
+     "status": "False",
+     "reason": "ProgressDeadlineExceeded"
+    }
+   ]
+  }
+ },
+ "want": "1/3 prêts, déploiement bloqué (ProgressDeadlineExceeded)",
+ "events": [],
+ "log": "",
+ "status": ""
+}

@@ -1,0 +1,13 @@
+# Writes the Tailscale state shown on the home screen by TailscaleBadge.qml.
+# Started once a minute by tailscale-home-status.timer; exits right away.
+[Unit]
+Description=Tailscale state for the home screen
+After=tailscaled.service
+ConditionPathExists=/home/root/xovi/exthome/appload-home/tailscale-status
+
+[Service]
+Type=oneshot
+RuntimeDirectory=appload-home
+RuntimeDirectoryPreserve=yes
+Nice=10
+ExecStart=/home/root/xovi/exthome/appload-home/tailscale-status cli home /run/appload-home/tailscale.json

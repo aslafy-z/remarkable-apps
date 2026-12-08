@@ -1,0 +1,8 @@
+{
+    "name": "Lookout",
+    "id": "lookout",
+    "entry": "/ui/main.qml",
+    "loadsBackend": true,
+    "supportsScaling": true,
+    "canHaveMultipleFrontends": false
+}

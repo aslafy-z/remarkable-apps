@@ -1,0 +1,8 @@
+{
+    "name": "Streamline Ledger",
+    "id": "streamline-ledger",
+    "entry": "/ui/Main.qml",
+    "loadsBackend": true,
+    "supportsScaling": true,
+    "canHaveMultipleFrontends": false
+}

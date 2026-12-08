@@ -1,0 +1,47 @@
+[tasks.test]
+description = "Generator and rules tests (node), QML lint and UI tests"
+env = { QT_QPA_PLATFORM = "offscreen", QML_XHR_ALLOW_FILE_READ = "1" }
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+node --test tests/
+bins="$(qmake6 -query QT_INSTALL_BINS)"
+"$bins/qmllint" -I ui ui/*.qml
+"$bins/qmltestrunner" -input tests
+"""
+
+[tasks.bench]
+description = "Time the generators under node"
+run = "node tools/bench.mjs sudoku 20 && node tools/bench.mjs nonogram 20 && node tools/bench.mjs hashi 10"
+
+[tasks.bundle]
+description = "Regenerate the bundled puzzle sets in ui/bundle"
+run = "node tools/bundle.mjs 200"
+
+[tasks.shots]
+description = "Render the views at the tablet resolution into shots/"
+env = { QT_QPA_PLATFORM = "offscreen", QT_QUICK_BACKEND = "software", QML_XHR_ALLOW_FILE_READ = "1" }
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p shots
+"$(qmake6 -query QT_INSTALL_BINS)/qml" tools/shots.qml -- "$PWD/shots"
+"""
+
+[tasks.build]
+description = "Build the AppLoad application directory in build/cassetetes"
+run = "scripts/build.sh"
+
+[tasks.deploy]
+description = "Install the app on the tablet (RM_HOST, RESTART=1 to restart the UI)"
+depends = ["build"]
+run = "scripts/deploy.sh"
+
+[tasks.logs]
+description = "Follow the AppLoad and QML logs of the tablet"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+ssh "$host" journalctl -u xochitl -f -n 200 | grep --line-buffered -iE 'cassetetes|appload|qml'
+"""

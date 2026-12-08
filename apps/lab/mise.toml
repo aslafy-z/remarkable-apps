@@ -1,0 +1,41 @@
+[tools]
+go = "1.27"
+
+[tasks.test]
+description = "Run the companion's and the frontend's tests"
+depends = ["test:backend", "test:frontend"]
+
+[tasks."test:backend"]
+description = "Run the Go tests (every lab service is played by a local fake)"
+dir = "backend"
+run = "go vet ./... && go test ./..."
+
+[tasks."test:frontend"]
+description = "Run the QML tests against the companion in demo mode"
+run = "scripts/test-frontend.sh"
+
+[tasks.shots]
+description = "Render every screen on the PC against the demo companion (build/shots)"
+run = "scripts/shots.sh"
+
+[tasks.build]
+description = "Build the AppLoad application directory in build/lab"
+run = "scripts/build.sh"
+
+[tasks.deploy]
+description = "Install on the tablet (RM_HOST, RM_RESTART=1 to restart the UI)"
+depends = ["build"]
+run = "scripts/deploy.sh"
+
+[tasks.probe]
+description = "Print every view as the tablet sees it, read only (RM_HOST)"
+run = "scripts/probe.sh"
+
+[tasks.logs]
+description = "Follow the AppLoad and companion logs of the tablet"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+ssh "$host" journalctl -u xochitl -f -n 200 | grep --line-buffered -iE 'lab|appload|qml'
+"""

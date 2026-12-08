@@ -1,0 +1,44 @@
+{
+ "resource": "pods",
+ "status": "Error",
+ "log": "ERROR replication failed: upstream returned 502",
+ "object": {
+  "kind": "Pod",
+  "metadata": {
+   "name": "web-1",
+   "namespace": "media"
+  },
+  "spec": {
+   "nodeName": "orion",
+   "containers": [
+    {
+     "name": "app",
+     "image": "ghcr.io/acme/web:1.2",
+     "resources": {
+      "limits": {
+       "memory": "256Mi"
+      }
+     }
+    }
+   ]
+  },
+  "status": {
+   "phase": "Failed",
+   "containerStatuses": [
+    {
+     "name": "replicate",
+     "image": "x",
+     "state": {
+      "terminated": {
+       "reason": "Error",
+       "exitCode": 2,
+       "finishedAt": "2026-12-04T06:12:00Z"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "want": "Terminé en erreur, exit 2 à 07:12, dernière ligne de log : ERROR replication failed: upstream returned 502",
+ "events": []
+}

@@ -1,0 +1,11 @@
+<RCC>
+    <qresource>
+        <file>ui/Main.qml</file>
+        <file>ui/Btn.qml</file>
+        <file>ui/Keyboard.qml</file>
+        <file>ui/RailButton.qml</file>
+        <file>ui/SwipeArea.qml</file>
+        <file>ui/TapArea.qml</file>
+        <file>ui/qrcode.js</file>
+    </qresource>
+</RCC>

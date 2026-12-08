@@ -1,0 +1,9 @@
+{
+ "kind": "kener",
+ "input": {
+  "name": "DNS",
+  "currentStatus": "MAINTENANCE",
+  "uptimeData": []
+ },
+ "want": "En maintenance"
+}

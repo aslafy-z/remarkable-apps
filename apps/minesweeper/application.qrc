@@ -1,0 +1,11 @@
+<RCC>
+    <qresource>
+        <file>ui/Main.qml</file>
+        <file>ui/Cell.qml</file>
+        <file>ui/Logic.js</file>
+        <file>ui/Rail.qml</file>
+        <file>ui/RailButton.qml</file>
+        <file>ui/TapArea.qml</file>
+        <file>ui/EdgeClose.qml</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,28 @@
+<RCC>
+    <qresource>
+        <file>ui/ArtistPage.qml</file>
+        <file>ui/Card.qml</file>
+        <file>ui/CollectionPage.qml</file>
+        <file>ui/Cover.qml</file>
+        <file>ui/Header.qml</file>
+        <file>ui/HomePage.qml</file>
+        <file>ui/IconButton.qml</file>
+        <file>ui/Icon.qml</file>
+        <file>ui/Keyboard.qml</file>
+        <file>ui/LibraryPage.qml</file>
+        <file>ui/ListRow.qml</file>
+        <file>ui/main.qml</file>
+        <file>ui/MiniPlayer.qml</file>
+        <file>ui/NowPlayingPage.qml</file>
+        <file>ui/Paged.qml</file>
+        <file>ui/Pill.qml</file>
+        <file>ui/QueuePage.qml</file>
+        <file>ui/SearchPage.qml</file>
+        <file>ui/Sheet.qml</file>
+        <file>ui/Shelf.qml</file>
+        <file>ui/SwipeArea.qml</file>
+        <file>ui/TabBar.qml</file>
+        <file>ui/TapArea.qml</file>
+        <file>ui/TrackRow.qml</file>
+    </qresource>
+</RCC>

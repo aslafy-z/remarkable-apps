@@ -1,0 +1,8 @@
+{
+    "name": "Voie",
+    "id": "voie",
+    "entry": "/ui/Main.qml",
+    "loadsBackend": false,
+    "supportsScaling": true,
+    "canHaveMultipleFrontends": false
+}

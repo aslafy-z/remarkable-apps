@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect width="256" height="256" fill="white"/>
+  <g font-family="Noto Sans" font-weight="bold" font-size="58" text-anchor="middle">
+    <rect x="20" y="88" width="68" height="80" fill="black"/>
+    <text x="54" y="149" fill="white">M</text>
+    <rect x="96" y="88" width="68" height="80" fill="white" stroke="black" stroke-width="6"/>
+    <circle cx="130" cy="128" r="28" fill="none" stroke="black" stroke-width="7"/>
+    <text x="130" y="149" fill="black">O</text>
+    <rect x="172" y="88" width="68" height="80" fill="#c8c8c8"/>
+    <text x="206" y="149" fill="#6e6e6e">T</text>
+  </g>
+</svg>

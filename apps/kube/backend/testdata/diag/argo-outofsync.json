@@ -1,0 +1,44 @@
+{
+ "resource": "applications",
+ "object": {
+  "kind": "Application",
+  "metadata": {
+   "name": "immich",
+   "namespace": "argo-system"
+  },
+  "status": {
+   "sync": {
+    "status": "OutOfSync"
+   },
+   "health": {
+    "status": "Healthy"
+   },
+   "resources": [
+    {
+     "kind": "Deployment",
+     "name": "server",
+     "status": "OutOfSync"
+    },
+    {
+     "kind": "Deployment",
+     "name": "ml",
+     "status": "OutOfSync"
+    },
+    {
+     "kind": "ConfigMap",
+     "name": "env",
+     "status": "OutOfSync"
+    },
+    {
+     "kind": "Service",
+     "name": "server",
+     "status": "Synced"
+    }
+   ]
+  }
+ },
+ "want": "OutOfSync : 3 ressources (2 Deployment, 1 ConfigMap)",
+ "events": [],
+ "log": "",
+ "status": ""
+}

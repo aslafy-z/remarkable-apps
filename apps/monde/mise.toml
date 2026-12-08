@@ -1,0 +1,55 @@
+[tools]
+go = "1.27"
+
+[tasks.test]
+description = "Run the backend and frontend tests"
+depends = ["test:backend", "test:frontend"]
+
+[tasks."test:backend"]
+description = "Run the Go tests"
+dir = "backend"
+run = "go vet ./... && go test ./..."
+
+[tasks."test:frontend"]
+description = "Lint the QML and run its tests against the AppLoad mock"
+env = { QT_QPA_PLATFORM = "offscreen" }
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+bins="$(qmake6 -query QT_INSTALL_BINS)"
+"$bins/qmllint" -I tests/mock ui/*.qml
+"$bins/qmltestrunner" -import tests/mock -input tests
+"""
+
+[tasks.shots]
+description = "Render every screen with a real scene to /tmp/monde-shots"
+env = { QT_QPA_PLATFORM = "offscreen", QML_XHR_ALLOW_FILE_READ = "1" }
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p /tmp/monde-shots
+"$(qmake6 -query QT_INSTALL_BINS)/qmltestrunner" -import tests/mock -input tools/shots
+"""
+
+[tasks.build]
+description = "Build the AppLoad application directory in build/monde"
+run = "scripts/build.sh"
+
+[tasks.deploy]
+description = "Install the application on the tablet (RM_HOST, default root@10.11.99.1)"
+depends = ["build"]
+run = "scripts/deploy.sh"
+
+[tasks.probe]
+description = 'Run one backend request on the tablet: mise run probe -- creer {"theme":"ville"}'
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+host="${RM_HOST:-root@10.11.99.1}"
+ssh "$host" /home/root/xovi/exthome/appload/monde/backend/entry cli "$@"
+"""
+
+[tasks.usbproxy]
+description = "Test only: let the tablet reach the API over USB (see README)"
+dir = "tools/usbproxy"
+run = "go run . -listen 10.11.99.8:8898"
