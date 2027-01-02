@@ -1,7 +1,7 @@
 module atelier
 
-go 1.24
+go 1.25.0
 
-require golang.org/x/image v0.30.0
+require golang.org/x/image v0.41.0
 
-require golang.org/x/text v0.28.0 // indirect
+require golang.org/x/text v0.37.0 // indirect
